@@ -4,518 +4,224 @@ title: "Industrials Sector Daily Brief: Top Market News for 2026-12-08"
 date: "2026-12-08"
 sector: "Industrials"
 etf: "XLI"
-description: "Today's Industrials sector headlines: 56 stories covering tesla, spacex, merger, news, security. Free daily market intelligence for investors."
+description: "Today's Industrials sector headlines: 23 stories covering says, news, laptops, what, back. Free daily market intelligence for investors."
 keywords: "Industrials, XLI, stock market news, sector news, 2026-12-08, market intelligence, investing news"
 og_title: "Industrials Daily Brief — 2026-12-08"
-og_description: "56 breaking stories in Industrials: China Repeats Vow to Support Stocks, Real Estate, Major 401(k) provider faces multiday outage: How t..., Nvidia lawyer Tim Teter contradicted Jensen Huang ..."
+og_description: "23 breaking stories in Industrials: Laptops in 2026 are all about the haves and the ha..., I Asked My Three Teenagers What They Want For Chri..., Gold, the anti-robot trade?"
 permalink: /2026-12-08/industrials/
 ---
 
 # Industrials Sector Daily Brief
-## 2026-12-08 — 56 Stories
+## 2026-12-08 — 23 Stories
 
-**Today's highlights:** tesla, spacex, merger, news, security
-
----
-
-### 1. China Repeats Vow to Support Stocks, Real Estate
-
-**Source:** [Bloomberg Markets](https://www.bloomberg.com/news/videos/2026-12-08/china-repeats-vow-to-support-stocks-real-estate-video) · 2026-12-08
-> China’s ruling Communist Party Politburo has pledged fresh support for the stock market, the struggling real estate sector and employment ahead of 2027. Bloomberg's Stephen Engle has more. (Source: Bloomberg)
-
-[Read full article →](https://www.bloomberg.com/news/videos/2026-12-08/china-repeats-vow-to-support-stocks-real-estate-video)
+**Today's highlights:** says, news, laptops, what, back
 
 ---
 
-### 2. Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats
+### 1. Laptops in 2026 are all about the haves and the have-nots - The Verge
 
-**Source:** [CNBC Top News](https://www.cnbc.com/2026/12/07/principal-outage-401k-cybersecurity.html) · 2026-12-08
-> In the wake of "suspicious activity," Principal Financial Group took systems offline. Experts explain how to protect a nest egg from cybersecurity threats.
+**Source:** [Google News (Technology)](https://news.google.com/rss/articles/CBMinwFBVV95cUxOZDJHaUNVV2o3RkV1Y1lxTURicUFKSnBYN05uNHYwWG9FUk5HNk9HWTVIMXI1ZmxncV9XOXh1NkU3VklpS2NRYndTS2tVaEhUQWh2ZHRtVjJELS1lZ2FURHdkVU9wTzdDUFl3T1FYSlFTVTBsY2RIRmZLZkhaaGFRSV9LV1ljOU9oeHdLdk1CMlpDenNOWjNDSDhqd1FqMEk?oc=5) · 2026-12-08
+> Laptops in 2026 are all about the haves and the have-nots The Verge The Best Laptops of 2026: What to Buy (and What to Skip) Right Now Geeky Gadgets Laptops in India in 2026: Finding the Right Balance Between Performance and Price Mid-Day Laptops in 2026: What challenges will th…
 
-[Read full article →](https://www.cnbc.com/2026/12/07/principal-outage-401k-cybersecurity.html)
-
----
-
-### 3. Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript
-
-**Source:** [CNBC Top News](https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html) · 2026-12-08
-> Two House committees released the transcript of their interview with Nvidia general counsel Tim Teter, who spoke with them Tuesday about CEO Jensen Huang.
-
-[Read full article →](https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html)
+[Read full article →](https://news.google.com/rss/articles/CBMinwFBVV95cUxOZDJHaUNVV2o3RkV1Y1lxTURicUFKSnBYN05uNHYwWG9FUk5HNk9HWTVIMXI1ZmxncV9XOXh1NkU3VklpS2NRYndTS2tVaEhUQWh2ZHRtVjJELS1lZ2FURHdkVU9wTzdDUFl3T1FYSlFTVTBsY2RIRmZLZkhaaGFRSV9LV1ljOU9oeHdLdk1CMlpDenNOWjNDSDhqd1FqMEk?oc=5)
 
 ---
 
-### 4. Cogent drops 30% after hours on likely bezuclastinib PDUFA delay
+### 2. I Asked My Three Teenagers What They Want For Christmas. These Are The Gifts That Aren’t ‘Chopped’ - HuffPost
 
-**Source:** [Seeking Alpha (Market News)](https://seekingalpha.com/news/4680172-cogent-drops-30-percent-after-hours-likely-bezuclastinib-pdufa-delay?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) · 2026-12-07
+**Source:** [Google News (Technology)](https://news.google.com/rss/articles/CBMilwFBVV95cUxNX3hFY3RzSm56N1lpZ05Kejl2eVFpS3E4TTZ3T2x5X0tQd1NOOFY1MnFzMEJPR0xJazR2WDBCSmtxTlZ0STNldlByVTdSd0toNXZ1NTE3MEhRS191LWVfdE5GWFdzWFdXTHJYZ1VZWXRCZGc3VFZEU1VQRVFwVW14aUNVZ2xsaDNvcGpDaG5FQnZpai13Z0lR?oc=5) · 2026-12-08
+> I Asked My Three Teenagers What They Want For Christmas. These Are The Gifts That Aren’t ‘Chopped’ HuffPost The Best Tech Gifts for Teens, From Practical to Quirky, for Under $100 Lifehacker What to buy teens: Gift ideas they’ll *actually* be excited to open Global News Gift ide…
 
-[Read full article →](https://seekingalpha.com/news/4680172-cogent-drops-30-percent-after-hours-likely-bezuclastinib-pdufa-delay?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-
----
-
-### 5. Taiwan Leveraged ETFs Surge on Retail Demand, Fueling Swings
-
-**Source:** [Bloomberg Markets](https://www.bloomberg.com/news/articles/2026-12-07/taiwan-leveraged-etfs-surge-on-retail-demand-fueling-swings) · 2026-12-07
-> Assets in Taiwan’s leveraged exchange-traded funds have more than quadrupled this year on strong retail demand, raising the risk of heightened stock-market volatility.
-
-[Read full article →](https://www.bloomberg.com/news/articles/2026-12-07/taiwan-leveraged-etfs-surge-on-retail-demand-fueling-swings)
+[Read full article →](https://news.google.com/rss/articles/CBMilwFBVV95cUxNX3hFY3RzSm56N1lpZ05Kejl2eVFpS3E4TTZ3T2x5X0tQd1NOOFY1MnFzMEJPR0xJazR2WDBCSmtxTlZ0STNldlByVTdSd0toNXZ1NTE3MEhRS191LWVfdE5GWFdzWFdXTHJYZ1VZWXRCZGc3VFZEU1VQRVFwVW14aUNVZ2xsaDNvcGpDaG5FQnZpai13Z0lR?oc=5)
 
 ---
 
-### 6. Japan’s Revised Data Show Deeper Contraction on Weaker Exports
+### 3. Gold, the anti-robot trade?
 
-**Source:** [Bloomberg Markets](https://www.bloomberg.com/news/articles/2026-12-07/japan-s-economic-contraction-confirmed-on-weak-net-exports) · 2026-12-07
-> Japan’s economy contracted more sharply than initially estimated in the third quarter, as weaker exports and a larger drag from inventories offset stronger business investment.
+**Source:** [Financial Times Markets](https://www.ft.com/content/6e3db9bd-9a12-46e2-b6b1-bd45ce0feedd?syn-25a6b1a6=1) · 2026-12-08
+> Plus, the demise of the Musk merger and the Jensen bounce
 
-[Read full article →](https://www.bloomberg.com/news/articles/2026-12-07/japan-s-economic-contraction-confirmed-on-weak-net-exports)
-
----
-
-### 7. Uncle Nearest whiskey founders charged in $250 million fraud
-
-**Source:** [CNBC Top News](https://www.cnbc.com/2026/12/07/uncle-nearest-whiskey-fraud-fawn-weaver.html) · 2026-12-07
-> Uncle Nearest co-founders Fawn Weaver and Keith Weaver by 2023 were "simply making up revenue to hit their forecasts," New York federal prosecutors said.
-
-[Read full article →](https://www.cnbc.com/2026/12/07/uncle-nearest-whiskey-fraud-fawn-weaver.html)
+[Read full article →](https://www.ft.com/content/6e3db9bd-9a12-46e2-b6b1-bd45ce0feedd?syn-25a6b1a6=1)
 
 ---
 
-### 8. Tesla and SpaceX end talks over merger that would’ve resulted in largest deal ever - NBC News
+### 4. Back 4 Blood 2 Closed Beta Test appears on SteamDB - Gematsu
 
-**Source:** [Google News (Business)](https://news.google.com/rss/articles/CBMipwFBVV95cUxPZUstOHQtRXdLZDdMOVRvS3NpRVN5aWYzQ05wd0FjZEdzeTlFSkRDREIxQU0tTlpBWnpQLXFhb3RKMG5FSVZOa3dyMS1HQzZBZTNaMUlfTndUcWlaUEtnZTExdW8wREFPN3o2V3NLQ3o1Y2Z0Z3RldUpPalNxMTMzdy1wRUJfSWc0Y2ZUQjVMUDQ3VmpiUVc0Tjd5TlpFcEYyd0J4bTFMbw?oc=5) · 2026-12-07
-> Tesla and SpaceX end talks over merger that would’ve resulted in largest deal ever NBC News Tesla's record $168 billion wipeout erases its entire SpaceX merger run Yahoo Finance Even Elon Musk Can’t Beat the Market: Inside the Collapsed Tesla-SpaceX Merger Barron's SpaceX and Te…
+**Source:** [Google News (Technology)](https://news.google.com/rss/articles/CBMiigFBVV95cUxPMFllbmhuUlNEQUo4VFpWZkRFXzN6bUNNbmlPSWlXWE1WQld3c1BXWWtFVC0tbzh1eF81UUh3N0JpNHRBQmVnaXpQcTBQWFpBdDk5S05XM1ZWWV93SGMtM25ITDdoNzhTUVhsd3RrNmJkQW5keFlQS3dNVWFrNXlvRFFWanlyNTdMNmc?oc=5) · 2026-12-08
+> Back 4 Blood 2 Closed Beta Test appears on SteamDB Gematsu Back 4 Blood 2 Leaks on Steam Ahead of The Game Awards Polygon.com This Left 4 Dead Spiritual Successor Might Be Back For More Blood GameSpot A Back 4 Blood Sequel Might Be In The Works DualShockers Back 4 Blood 2 preps…
 
-[Read full article →](https://news.google.com/rss/articles/CBMipwFBVV95cUxPZUstOHQtRXdLZDdMOVRvS3NpRVN5aWYzQ05wd0FjZEdzeTlFSkRDREIxQU0tTlpBWnpQLXFhb3RKMG5FSVZOa3dyMS1HQzZBZTNaMUlfTndUcWlaUEtnZTExdW8wREFPN3o2V3NLQ3o1Y2Z0Z3RldUpPalNxMTMzdy1wRUJfSWc0Y2ZUQjVMUDQ3VmpiUVc0Tjd5TlpFcEYyd0J4bTFMbw?oc=5)
-
----
-
-### 9. EQT CEO says permitting reforms could spark surge in pipeline construction to meet demand
-
-**Source:** [Seeking Alpha (Market News)](https://seekingalpha.com/news/4680171-eqt-ceo-says-permitting-reforms-could-spark-surge-in-pipeline-construction-to-meet-demand?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) · 2026-12-07
-
-[Read full article →](https://seekingalpha.com/news/4680171-eqt-ceo-says-permitting-reforms-could-spark-surge-in-pipeline-construction-to-meet-demand?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+[Read full article →](https://news.google.com/rss/articles/CBMiigFBVV95cUxPMFllbmhuUlNEQUo4VFpWZkRFXzN6bUNNbmlPSWlXWE1WQld3c1BXWWtFVC0tbzh1eF81UUh3N0JpNHRBQmVnaXpQcTBQWFpBdDk5S05XM1ZWWV93SGMtM25ITDdoNzhTUVhsd3RrNmJkQW5keFlQS3dNVWFrNXlvRFFWanlyNTdMNmc?oc=5)
 
 ---
 
-### 10. A.I. May Threaten Vital Tool for Digital Security, N.S.A. Fears - The New York Times
+### 5. Australia keeps rates at 18-year high in December, pausing hikes as growth slows - CNBC
 
-**Source:** [Google News (Business)](https://news.google.com/rss/articles/CBMieEFVX3lxTE14aGhyVDRxSWljajRxMTA5d1F6WVktcXB0TVBQcVExSFl6RUVPTGk4TmJnWngybXBXQmE4M1dzNlZVREU1LVZuZDNCaWtCM2xXSWtMWTVrYU9nM18wSE5FMHdNelBUUG5TTGNNUGdnU3JhSUI2NEl4Tg?oc=5) · 2026-12-07
-> A.I. May Threaten Vital Tool for Digital Security, N.S.A. Fears The New York Times Joint statement from OpenAI and Anthropic on recent advances in cryptography OpenAI Why you don't need to panic about encryption, but companies do need to prepare for what's coming ABC News - Brea…
+**Source:** [Google News (Business)](https://news.google.com/rss/articles/CBMif0FVX3lxTE5xdGxTQ3d6TzdCaEF4c3huWXJDZWoxcGd0MDhXdTRhSDZ0a1hFVzNhZ09HVjVtM0dMQXVFanZsZ0hzNExEQ2dZTTVuMWl0ZWc1djRSa2RIN3lwV1hPeWR6akxtNS10T3k1RjJWdnpjeHpJOHhxbGU0M1pYRzRtNG_SAYQBQVVfeXFMUGd2ZUh4bVprRWVOXzBXVnZGd0RmazJQVThqR2paZENIelkydV9Wc2hWcFZWT3dwc1J4Y3lOZFNXY2k2U1MwbGZYVlp3U0x2TzlsS3ZaaThUTGlPOXN4RHYtU0o5UmhqRE1UdDA5S3JRbEI1MXpKVDd5MEM4X0dsa1NWVTBH?oc=5) · 2026-12-08
+> Australia keeps rates at 18-year high in December, pausing hikes as growth slows CNBC Reserve Bank of Australia Holds Rates Steady but Remains Vigilant on Inflation WSJ Prepare for pain if Trump's man pulls trigger on interest rates ABC News & Headlines – Australian Broadcasting…
 
-[Read full article →](https://news.google.com/rss/articles/CBMieEFVX3lxTE14aGhyVDRxSWljajRxMTA5d1F6WVktcXB0TVBQcVExSFl6RUVPTGk4TmJnWngybXBXQmE4M1dzNlZVREU1LVZuZDNCaWtCM2xXSWtMWTVrYU9nM18wSE5FMHdNelBUUG5TTGNNUGdnU3JhSUI2NEl4Tg?oc=5)
-
----
-
-### 11. California tech exec ripped apart for ‘tone deaf’ list of her kids’ advantages: ‘Obnoxious’ - New York Post
-
-**Source:** [Google News (Technology)](https://news.google.com/rss/articles/CBMirwFBVV95cUxOVFJCNFZ4MDU0NUJsSFBXbDRjMk1Rc1FraUYwbF8wU1VwdDhlT1I0U1A5VVpsOGxIQlJYSEtGOWJ5b2hkaDhJM19OYlJuUDhKTzU1NE5JUl9Wa0hma1RiYnFrcmIxaHdvVWd1MzlKWWZ4anFZZGRFaWNfZ0ZjNzVOTHQ5SG5oc2RYME0zTjRVbnoyRzFPNVBXSDlOT2tDTGVlRk8wWXNteGhWY2g4N3Nn?oc=5) · 2026-12-07
-> California tech exec ripped apart for ‘tone deaf’ list of her kids’ advantages: ‘Obnoxious’ New York Post
-
-[Read full article →](https://news.google.com/rss/articles/CBMirwFBVV95cUxOVFJCNFZ4MDU0NUJsSFBXbDRjMk1Rc1FraUYwbF8wU1VwdDhlT1I0U1A5VVpsOGxIQlJYSEtGOWJ5b2hkaDhJM19OYlJuUDhKTzU1NE5JUl9Wa0hma1RiYnFrcmIxaHdvVWd1MzlKWWZ4anFZZGRFaWNfZ0ZjNzVOTHQ5SG5oc2RYME0zTjRVbnoyRzFPNVBXSDlOT2tDTGVlRk8wWXNteGhWY2g4N3Nn?oc=5)
+[Read full article →](https://news.google.com/rss/articles/CBMif0FVX3lxTE5xdGxTQ3d6TzdCaEF4c3huWXJDZWoxcGd0MDhXdTRhSDZ0a1hFVzNhZ09HVjVtM0dMQXVFanZsZ0hzNExEQ2dZTTVuMWl0ZWc1djRSa2RIN3lwV1hPeWR6akxtNS10T3k1RjJWdnpjeHpJOHhxbGU0M1pYRzRtNG_SAYQBQVVfeXFMUGd2ZUh4bVprRWVOXzBXVnZGd0RmazJQVThqR2paZENIelkydV9Wc2hWcFZWT3dwc1J4Y3lOZFNXY2k2U1MwbGZYVlp3U0x2TzlsS3ZaaThUTGlPOXN4RHYtU0o5UmhqRE1UdDA5S3JRbEI1MXpKVDd5MEM4X0dsa1NWVTBH?oc=5)
 
 ---
 
-### 12. GTA 6 Fans Want to See Hotels, Changes to Hair and Makeup, and Other Quality of Life Upgrades - IGN
+### 6. EA Says New Iron Man Game ‘May’ Have Been Created With AI, Unsays It, Says It Again - Aftermath
 
-**Source:** [Google News (Technology)](https://news.google.com/rss/articles/CBMiswFBVV95cUxNejJrZ1g0M3paeU5nRHJXWkY5UDdaeDBjY3pUUUhNa2Q5YkZVSVF2aklSVDQtam92TktYUEJGY1VpTENnN1F1YVBHcGR2QWloekUwRXhSMFFDZHVhVXJmSGtDVXpiTDZDX19samZYTDYyaS1ZdC1Sd3lJOFcwOVZueURPRTZxTl96MnpzejhaRVhJN1JsNXp1eTlZT3BtX1Y3akU3QndocF9EN1ZaRVhSUy1qbw?oc=5) · 2026-12-07
-> GTA 6 Fans Want to See Hotels, Changes to Hair and Makeup, and Other Quality of Life Upgrades IGN 7 ways Rockstar Games could make GTA 6 even better, even if it is a 10/10 GAMINGbible GTA 6 Can Recreate A Whole City. It Still Won’t Let You Shoot From Underwater Yahoo Tech 10 Pro…
+**Source:** [Google News (Technology)](https://news.google.com/rss/articles/CBMiZkFVX3lxTFAxTkJnMmdzZHp2U2E1clc3anlFNHpBbmJhVjlldlFkV0V4cllFVy1IRkxlWl9nVEsxOFNtdmxkenVBSGNSLWJCVmRMbWd1c040dWpaQUdySmNZRVowa2o2eVdYRG1mQQ?oc=5) · 2026-12-08
+> EA Says New Iron Man Game ‘May’ Have Been Created With AI, Unsays It, Says It Again Aftermath Marvel's Iron Man Steam Page Says Generative AI "May Have Been Used" TechPowerUp Iron Man AI disclosure returns to Steam after a mysterious disappearance, still says only that it 'may h…
 
-[Read full article →](https://news.google.com/rss/articles/CBMiswFBVV95cUxNejJrZ1g0M3paeU5nRHJXWkY5UDdaeDBjY3pUUUhNa2Q5YkZVSVF2aklSVDQtam92TktYUEJGY1VpTENnN1F1YVBHcGR2QWloekUwRXhSMFFDZHVhVXJmSGtDVXpiTDZDX19samZYTDYyaS1ZdC1Sd3lJOFcwOVZueURPRTZxTl96MnpzejhaRVhJN1JsNXp1eTlZT3BtX1Y3akU3QndocF9EN1ZaRVhSUy1qbw?oc=5)
-
----
-
-### 13. My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?
-
-**Source:** [MarketWatch Top Stories](https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories) · 2026-12-07
-> “We tried emailing his uncle to ask why we didn’t get our money, but he won’t call or email us back.”
-
-[Read full article →](https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories)
+[Read full article →](https://news.google.com/rss/articles/CBMiZkFVX3lxTFAxTkJnMmdzZHp2U2E1clc3anlFNHpBbmJhVjlldlFkV0V4cllFVy1IRkxlWl9nVEsxOFNtdmxkenVBSGNSLWJCVmRMbWd1c040dWpaQUdySmNZRVowa2o2eVdYRG1mQQ?oc=5)
 
 ---
 
-### 14. Airbus delivered 88 planes last month, needs December delivery record to meet full-year target
+### 7. In-N-Out Ordered to Pay More Than $21 Million in Disability Lawsuit - The New York Times
 
-**Source:** [Seeking Alpha (Market News)](https://seekingalpha.com/news/4680168-airbus-delivered-88-planes-last-month-needs-december-delivery-record-to-meet-full-year-target?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) · 2026-12-07
+**Source:** [Google News (Business)](https://news.google.com/rss/articles/CBMijgFBVV95cUxNa09WQTBGZ1VyYVlvbnFlbGctVmpOVkxueElUdzhlRkZKZ2pjMC0tVnRuNUptMzItdnNXNjF6ZzdraDdXN3FFZ0JvM3RKU2xkem4zeTZubmxiemtfd3J1YVdmQ2xrQXhndjludTFGZnEzZkVhbXRrTEo3MGI2ajJRdUpuLUVVdWxmN2NZSnJB?oc=5) · 2026-12-08
+> In-N-Out Ordered to Pay More Than $21 Million in Disability Lawsuit The New York Times California jury awards man $21.1M in disability discrimination case against In-N-Out ABC7 Bay Area Man awarded $21 million in disability lawsuit against In-N-Out Burger Orange County Register…
 
-[Read full article →](https://seekingalpha.com/news/4680168-airbus-delivered-88-planes-last-month-needs-december-delivery-record-to-meet-full-year-target?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-
----
-
-### 15. 'Without Devs, There Are No Games': Rayman Legends Remake Includes Anti-AI Message - Push Square
-
-**Source:** [Google News (Technology)](https://news.google.com/rss/articles/CBMiugFBVV95cUxPUjNsdGxoWVoteWp6bWVIWGRwcGFqRUk1WEZWekY5U2N0TVBJTGlFQzc3XzhVdjBIRldmallJMlUwR25tYW1JT0Z3WE1sOVFvX2ZmajdCWXhIMm1BMnJzb2FrMThSWC1OOS1obzF5WDVkQ0xROU5tN29jOU4xZFMtRGpaWmRQM1NDcXpzWnZzRzJ5YXgwVXlGUElUX1M5WWxUVzRzYUs0TmJpek9kUkR6MXNhTTZkLWpSc2c?oc=5) · 2026-12-07
-> 'Without Devs, There Are No Games': Rayman Legends Remake Includes Anti-AI Message Push Square Someone hid an anti-AI message in Rayman Legends Retold: 'You will never reach the same level of love, soul, and passion in your game' PC Gamer Ubisoft Gets Called Out Inside New Rayma…
-
-[Read full article →](https://news.google.com/rss/articles/CBMiugFBVV95cUxPUjNsdGxoWVoteWp6bWVIWGRwcGFqRUk1WEZWekY5U2N0TVBJTGlFQzc3XzhVdjBIRldmallJMlUwR25tYW1JT0Z3WE1sOVFvX2ZmajdCWXhIMm1BMnJzb2FrMThSWC1OOS1obzF5WDVkQ0xROU5tN29jOU4xZFMtRGpaWmRQM1NDcXpzWnZzRzJ5YXgwVXlGUElUX1M5WWxUVzRzYUs0TmJpek9kUkR6MXNhTTZkLWpSc2c?oc=5)
+[Read full article →](https://news.google.com/rss/articles/CBMijgFBVV95cUxNa09WQTBGZ1VyYVlvbnFlbGctVmpOVkxueElUdzhlRkZKZ2pjMC0tVnRuNUptMzItdnNXNjF6ZzdraDdXN3FFZ0JvM3RKU2xkem4zeTZubmxiemtfd3J1YVdmQ2xrQXhndjludTFGZnEzZkVhbXRrTEo3MGI2ajJRdUpuLUVVdWxmN2NZSnJB?oc=5)
 
 ---
 
-### 16. Trentmann: 23-Hour Trading May Expand Access, but CFOs Expect Most Trading to Stay in Core Hours
+### 8. Vance says Huang 'hasn't been' under investigation for relationship with alleged Chinese spy - ABC News - Breaking News, Latest News and Videos
 
-**Source:** [Bloomberg Markets](https://www.bloomberg.com/news/videos/2026-12-07/trentmann-cfos-expect-trading-to-stay-in-core-hours-video) · 2026-12-07
-> Nina Trentmann, Senior Editor at Bloomberg News, says CFOs are monitoring extended-hours trading but expect most activity to remain during traditional market hours, when liquidity is stronger and trading costs and volatility may be lower. Executives anticipate possible increases…
+**Source:** [Google News (Business)](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNk9YNDJpTnJLWEQ3dU8wWFRiczctaHdyeS00Z0hIZHh1V01qVUFoMDVkNkticmtxc3pSNnR4cGZha3FNdEREY1FudUtNY2dRNXBKQzdwdFI3eWlnUk81UDByMDJWMUVYc1Y3MVF2S2l0LXhBcDFGNkhWeTA1REJuN280QW1tUl9RQ3JxdUxLcExuVmtEZEtnNXZVLUFOUk1SakFxV1h3bVRiZ9IBrwFBVV95cUxPLWllaHlIQTZYYm5HU3pQM3VnSUFUamd3bURzR0JrMllBcl9GQ2lGd2pVWk0yMUVHVENvZlpubXluVUFpX0lPUTA4eVRMRlppa1RqbmExcFR0QVNyZDBPeFU3UzJZeVpqbDlSU0thNVlOMHVfMDZ1VXhId292ckpiMTlibFpoNGt6RTV2ZEN0RmJCOHNTQVJPd2lwX3BEOFdCZDJfaURKbFdHbkw5aFN3?oc=5) · 2026-12-08
+> Vance says Huang 'hasn't been' under investigation for relationship with alleged Chinese spy ABC News - Breaking News, Latest News and Videos Republicans With 2028 Aspirations Splinter Over Nvidia Scandal The New York Times Democrats want to hear from Todd Blanche on Nvidia Poli…
 
-[Read full article →](https://www.bloomberg.com/news/videos/2026-12-07/trentmann-cfos-expect-trading-to-stay-in-core-hours-video)
-
----
-
-### 17. Vance Defends His Role in Huang Reinstatement
-
-**Source:** [Bloomberg Markets](https://www.bloomberg.com/news/videos/2026-12-07/vance-defends-his-role-in-huang-reinstatement-video) · 2026-12-07
-> Vice President JD Vance defended his role in helping Nvidia’s Jensen Huang return to the company amid national security concerns, saying that the embattled CEO was not the target of a federal probe. (Source: Bloomberg)
-
-[Read full article →](https://www.bloomberg.com/news/videos/2026-12-07/vance-defends-his-role-in-huang-reinstatement-video)
+[Read full article →](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNk9YNDJpTnJLWEQ3dU8wWFRiczctaHdyeS00Z0hIZHh1V01qVUFoMDVkNkticmtxc3pSNnR4cGZha3FNdEREY1FudUtNY2dRNXBKQzdwdFI3eWlnUk81UDByMDJWMUVYc1Y3MVF2S2l0LXhBcDFGNkhWeTA1REJuN280QW1tUl9RQ3JxdUxLcExuVmtEZEtnNXZVLUFOUk1SakFxV1h3bVRiZ9IBrwFBVV95cUxPLWllaHlIQTZYYm5HU3pQM3VnSUFUamd3bURzR0JrMllBcl9GQ2lGd2pVWk0yMUVHVENvZlpubXluVUFpX0lPUTA4eVRMRlppa1RqbmExcFR0QVNyZDBPeFU3UzJZeVpqbDlSU0thNVlOMHVfMDZ1VXhId292ckpiMTlibFpoNGt6RTV2ZEN0RmJCOHNTQVJPd2lwX3BEOFdCZDJfaURKbFdHbkw5aFN3?oc=5)
 
 ---
 
-### 18. Dow dumped record amount of likely cancer-causing toxin into air and Mississippi River - The Guardian
+### 9. After GTA 6, Ananta Reveals Enormous Open World in 8 Minutes of PS5 Gameplay - Push Square
 
-**Source:** [Google News (Business)](https://news.google.com/rss/articles/CBMitAFBVV95cUxQazlSOVhNSkxtMDJlQndrWFVJN1FNNnlFUy1JLUlvYnE5Z3RlSXBoLVdNZkFHd01nalpMczVhUnl3RmNVTUt4OEZWNGpNakFPQW1RQVV4LUVLVDlPdl96X2toSTZHQjlFTXlEbFY3UV9kSHRsTEdqWkE3Ri1zeFk4NmxnTTI2Tlo5WUNPZEpCNG44REhuUDhKVF9Zczc2azlIbFQyVkgycmFpMG9rVlhySXFpc3g?oc=5) · 2026-12-07
-> Dow dumped record amount of likely cancer-causing toxin into air and Mississippi River The Guardian REVEALED: Dow quietly dumped record amount of likely cancer-causing toxin into Mississippi River floodlightnews.org Dow’s Hahnville plant released 40 tons of a toxic chemical Bato…
+**Source:** [Google News (Technology)](https://news.google.com/rss/articles/CBMitgFBVV95cUxOUnI0U256ekNtYl9wemhCV0xPYTlvNGkxelYzMzNBYjBzdjQ0dmJSUEc0N3NoQ3k4RmdzbEVYZWw2Z2g2LTdybEZTb19HbVhiT05nMDN5RUMyU1oxOWNpVW1WTGdMYjlTdjA0SGVGc3JXTHdNaTBWeVc3ZEg0SWE0WnMzUkprZExEMUJyMWxvZDlaaUhvMzFOVFNIeEhXNFYyZTIxemNfVzh5TFhtMkpPS1AxN29XQQ?oc=5) · 2026-12-08
+> After GTA 6, Ananta Reveals Enormous Open World in 8 Minutes of PS5 Gameplay Push Square Ananta launches on PS5 January 15, 2027, new gameplay revealed PlayStation.Blog ANANTA Reveals New 8-Minute Trailer, Launches PlayStation 5 Pre-Orders Inven Global Urban-styled anime MMO Ana…
 
-[Read full article →](https://news.google.com/rss/articles/CBMitAFBVV95cUxQazlSOVhNSkxtMDJlQndrWFVJN1FNNnlFUy1JLUlvYnE5Z3RlSXBoLVdNZkFHd01nalpMczVhUnl3RmNVTUt4OEZWNGpNakFPQW1RQVV4LUVLVDlPdl96X2toSTZHQjlFTXlEbFY3UV9kSHRsTEdqWkE3Ri1zeFk4NmxnTTI2Tlo5WUNPZEpCNG44REhuUDhKVF9Zczc2azlIbFQyVkgycmFpMG9rVlhySXFpc3g?oc=5)
-
----
-
-### 19. Bitcoin’s doomsday clock is ticking again. Is the AI encryption scare just a blip, or something worse?
-
-**Source:** [MarketWatch Top Stories](https://www.marketwatch.com/story/bitcoins-doomsday-clock-is-ticking-again-is-the-ai-encryption-scare-just-a-blip-or-something-worse-588195dd?mod=mw_rss_topstories) · 2026-12-07
-> The crypto industry is no stranger to doomsday predictions. Every regulatory crackdown and spectacular implosion of some of its biggest players has set off another round of bitcoin obituaries. Yet each time, it bounced back.
-
-[Read full article →](https://www.marketwatch.com/story/bitcoins-doomsday-clock-is-ticking-again-is-the-ai-encryption-scare-just-a-blip-or-something-worse-588195dd?mod=mw_rss_topstories)
+[Read full article →](https://news.google.com/rss/articles/CBMitgFBVV95cUxOUnI0U256ekNtYl9wemhCV0xPYTlvNGkxelYzMzNBYjBzdjQ0dmJSUEc0N3NoQ3k4RmdzbEVYZWw2Z2g2LTdybEZTb19HbVhiT05nMDN5RUMyU1oxOWNpVW1WTGdMYjlTdjA0SGVGc3JXTHdNaTBWeVc3ZEg0SWE0WnMzUkprZExEMUJyMWxvZDlaaUhvMzFOVFNIeEhXNFYyZTIxemNfVzh5TFhtMkpPS1AxN29XQQ?oc=5)
 
 ---
 
-### 20. ‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?
+### 10. 'Spite Coding' Girlfriend Makes Mission App To Get GTA 6-Obsessed Boyfriends To Do Chores IRL - Kotaku
 
-**Source:** [MarketWatch Top Stories](https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories) · 2026-12-07
-> “Combined, our accounts generate about $4,000 a month in bond and money-market interest.”
+**Source:** [Google News (Technology)](https://news.google.com/rss/articles/CBMivgFBVV95cUxONFNOVFIyMXNaQVBBVkZYVXczTFExb2dPekptUkZWRnRtTWNYazZTNmJCdTVrbktFMmVVeGJRQUFRRHRKNThadnhHZzBfa1NRdXZjUFZIOTJ2VzhJbnpHNEdLOTZSbXZEeVlkTlpDdVJ0NzRFa1R4enhoZW5pSm8wRTEtZ0dJYXN3cUZELXBYVUtFU1czU0UzNkdSelRRMk5jckExLS1aNmliZjI1QjU1c0dYRkhlNkEtb3dZdUVn?oc=5) · 2026-12-07
+> 'Spite Coding' Girlfriend Makes Mission App To Get GTA 6-Obsessed Boyfriends To Do Chores IRL Kotaku GTA 6 Missions App: Send Your Partner on Real-Life Quests IGN GTA 6-Obsessed Boyfriend Gets Real-Life Side Quests From Girlfriend's Custom App OpenCritic GTA VI Web App Turns Rea…
 
-[Read full article →](https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories)
-
----
-
-### 21. SpaceX and Tesla terminate merger talks after valuation clash
-
-**Source:** [CNBC Top News](https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html) · 2026-12-07
-> SpaceX and Tesla ended potential merger talks after their special committees failed to agree on terms, including valuation.
-
-[Read full article →](https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html)
+[Read full article →](https://news.google.com/rss/articles/CBMivgFBVV95cUxONFNOVFIyMXNaQVBBVkZYVXczTFExb2dPekptUkZWRnRtTWNYazZTNmJCdTVrbktFMmVVeGJRQUFRRHRKNThadnhHZzBfa1NRdXZjUFZIOTJ2VzhJbnpHNEdLOTZSbXZEeVlkTlpDdVJ0NzRFa1R4enhoZW5pSm8wRTEtZ0dJYXN3cUZELXBYVUtFU1czU0UzNkdSelRRMk5jckExLS1aNmliZjI1QjU1c0dYRkhlNkEtb3dZdUVn?oc=5)
 
 ---
 
-### 22. Northern Star Rejects Latest Takeover Offer From Gold Fields
+### 11. The Stellar Winners of the 2026 Northern Lights Photographer of the Year - PetaPixel
 
-**Source:** [Bloomberg Markets](https://www.bloomberg.com/news/articles/2026-12-07/northern-star-rejects-sweetened-takeover-bid-from-gold-fields) · 2026-12-07
-> Australia’s biggest gold miner Northern Star Resources Ltd. has rejected a second takeover offer from Gold Fields Ltd., saying the sweetened cash portion was not sufficiently compelling.
+**Source:** [Google News (Technology)](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeTQ2YW94SFFqdGk3SUJucDZjTkdINlBmU3YxYlh0WUJRRHRjZjNteWNTbFF3T2dScDF2TDFRZGwwVnNaQjNXa2YyOFlSX205ZzJJTlFRNFhvejBHT1hlZmZqMVdlREg1NW9GZHRoZWI3czh2Ql9UMG5kSGZCQTZYcTFwd3lYcVZOQjFKdURRcGtFQVlmOXl3cDg1OEwwNGgxa0E4WGRPTklJdw?oc=5) · 2026-12-07
+> The Stellar Winners of the 2026 Northern Lights Photographer of the Year PetaPixel Bad forecasts, long drives and sleepless nights: the stories behind 2026’s best aurora photos Yahoo In Photos: Stunning Northern Lights Images Capture The End Of An Era Forbes Three Kiwi photograp…
 
-[Read full article →](https://www.bloomberg.com/news/articles/2026-12-07/northern-star-rejects-sweetened-takeover-bid-from-gold-fields)
-
----
-
-### 23. Tesla’s stock slides as SpaceX merger talks are called off, but one analyst sees a ‘silver lining’
-
-**Source:** [MarketWatch Top Stories](https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories) · 2026-12-07
-> “Tesla’s shareholders and board likely believe the stock is worth a significant premium to where it currently trades, and they were not willing to accept terms that undervalued it,” one analyst says.
-
-[Read full article →](https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories)
+[Read full article →](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeTQ2YW94SFFqdGk3SUJucDZjTkdINlBmU3YxYlh0WUJRRHRjZjNteWNTbFF3T2dScDF2TDFRZGwwVnNaQjNXa2YyOFlSX205ZzJJTlFRNFhvejBHT1hlZmZqMVdlREg1NW9GZHRoZWI3czh2Ql9UMG5kSGZCQTZYcTFwd3lYcVZOQjFKdURRcGtFQVlmOXl3cDg1OEwwNGgxa0E4WGRPTklJdw?oc=5)
 
 ---
 
-### 24. Consumers expect inflation to ease, but another concern is growing - Fox Business
+### 12. Rayman Legends Retold players find hidden audio criticizing AI use in games - Nintendo Everything
 
-**Source:** [Google News (Business)](https://news.google.com/rss/articles/CBMilgFBVV95cUxNWVVVek9BOGZuSmtLcXZLNXc3aFc4dUJUMVhCd29aRklUd0pQUGFrNFRaaE1pc1lkN2dLbEZIcXA5N0NZTXM3eUlFdExZdTZHRzlGNXNaS1Z6SnFvblZ1aG1KRW1oMnBRRUdUUVFyZjNfb0trYzQ1NW53b3ZDMk4ySTJ5X0JlYkpqWlM3R1BVMk5LX1ZUTXfSAZsBQVVfeXFMTXNjeUw0OS1aSkxzaG5WcHVjdUw5M0QtN0l1S09DMjUwM3lRUHZaMHNQaHJZRUJnV21CcVg0RWxtcHBaWThUSGZFcC1nNm02amc1cEJtUElneTduWGEyeUZyQlhkUUszMi1iT1lzZEZtVjkxbWxwbm1sM3lfRXlnaktBTkM5bWUzcDNoejViWHUzcThucndQZVl3QTQ?oc=5) · 2026-12-07
-> Consumers expect inflation to ease, but another concern is growing Fox Business Americans' inflation and employment outlooks improve Axios NY Fed finds moderating expected inflation and anxiety over finances Reuters Consumers’ Inflation Expectations Dip, New York Fed Survey Find…
+**Source:** [Google News (Technology)](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOX1JDNDZQZDNIbTVOZkNuOWxmSXRSWEptZFVfcHRiOEJPU1lKY3EtSVdUZlQwMkVZMEJvUi1tTkc5NW1sNlV4cUZkM09oLTJhenl5TUtndmZ3VExicE9ydkNwTGIwSUl6ak5COGR1M3pBbzB6S28xQV9XOExpTE5QeTQ1TDZ6c2U1R01VYmZla01zRFdwam55ekgtdGVadjBWelB4b2dOQjVKTzA?oc=5) · 2026-12-07
+> Rayman Legends Retold players find hidden audio criticizing AI use in games Nintendo Everything Rayman Cheat Code Reveals Dev Easter Egg Slamming AI Kotaku Someone hid an anti-AI message in Rayman Legends Retold: 'You will never reach the same level of love, soul, and passion in…
 
-[Read full article →](https://news.google.com/rss/articles/CBMilgFBVV95cUxNWVVVek9BOGZuSmtLcXZLNXc3aFc4dUJUMVhCd29aRklUd0pQUGFrNFRaaE1pc1lkN2dLbEZIcXA5N0NZTXM3eUlFdExZdTZHRzlGNXNaS1Z6SnFvblZ1aG1KRW1oMnBRRUdUUVFyZjNfb0trYzQ1NW53b3ZDMk4ySTJ5X0JlYkpqWlM3R1BVMk5LX1ZUTXfSAZsBQVVfeXFMTXNjeUw0OS1aSkxzaG5WcHVjdUw5M0QtN0l1S09DMjUwM3lRUHZaMHNQaHJZRUJnV21CcVg0RWxtcHBaWThUSGZFcC1nNm02amc1cEJtUElneTduWGEyeUZyQlhkUUszMi1iT1lzZEZtVjkxbWxwbm1sM3lfRXlnaktBTkM5bWUzcDNoejViWHUzcThucndQZVl3QTQ?oc=5)
-
----
-
-### 25. Trump officials issue a ban on synthetic kratom but spare plant favored by supplement industry - AP News
-
-**Source:** [Google News (Business)](https://news.google.com/rss/articles/CBMimAFBVV95cUxQXzVLZnVsTFYxRnVuS0dGTmZZTzMtMUQ0OXQ0ZDJxdk44LTFHSFNCN1NQdEUySV9EYWhtMUxEalYxMW9ua0NmRFNoYTI0LU04cjNHNEx2Ujk2Z1AtQ0tNazJpZTZ5d1lfUTRHcmthaFJQWjhnV3hnc1FkZm1KRlJ0Rk5zcmdfQTMzMnRpY09TMHJjbzJEVzYyQw?oc=5) · 2026-12-07
-> Trump officials issue a ban on synthetic kratom but spare plant favored by supplement industry AP News DOJ, HHS Announce Temporary Schedule I Controls for Enhanced 7-OH and Related Opioids HHS.gov Maine considers restricting sales of concentrated kratom derivatives like 7-OH The…
-
-[Read full article →](https://news.google.com/rss/articles/CBMimAFBVV95cUxQXzVLZnVsTFYxRnVuS0dGTmZZTzMtMUQ0OXQ0ZDJxdk44LTFHSFNCN1NQdEUySV9EYWhtMUxEalYxMW9ua0NmRFNoYTI0LU04cjNHNEx2Ujk2Z1AtQ0tNazJpZTZ5d1lfUTRHcmthaFJQWjhnV3hnc1FkZm1KRlJ0Rk5zcmdfQTMzMnRpY09TMHJjbzJEVzYyQw?oc=5)
+[Read full article →](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOX1JDNDZQZDNIbTVOZkNuOWxmSXRSWEptZFVfcHRiOEJPU1lKY3EtSVdUZlQwMkVZMEJvUi1tTkc5NW1sNlV4cUZkM09oLTJhenl5TUtndmZ3VExicE9ydkNwTGIwSUl6ak5COGR1M3pBbzB6S28xQV9XOExpTE5QeTQ1TDZ6c2U1R01VYmZla01zRFdwam55ekgtdGVadjBWelB4b2dOQjVKTzA?oc=5)
 
 ---
 
-### 26. China’s Cheap Money Draws Iron Ore Giant to Panda Bond Market
+### 13. Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats - CNBC
 
-**Source:** [Bloomberg Markets](https://www.bloomberg.com/news/articles/2026-12-07/china-s-cheap-money-prompts-mining-giant-fortescue-to-sell-bond) · 2026-12-07
-> Fortescue Ltd. has spent the past two decades selling iron ore to China. Now, it’s increasingly turning to its biggest customer for funding, too.
+**Source:** [Google News (Business)](https://news.google.com/rss/articles/CBMifEFVX3lxTE05ekpNaWZpdHpJTFNFUEM1WlpOT0s4aGY2S0l5MTBtUG4yLVpXczgzUVNqYjZkSmVnOEdjR09ZRkNiX0QtcFk3VV9TaEZua01yZDJmT2ZXdWljNDJXaW9jUnJoakxZbXI5Z1dCV1VBTm1LVmljb0JiUU40MTbSAYIBQVVfeXFMTk1BMlFsaW1GUDBQNWpfSllDUWh2QXZRbU1TNGtWSTFxZXBZZXRkZjFIQ2dWcFVLVGpfSkp6Z3RwajZjWVdPV2pFMWJWX3JrcUhldVh5MkF1aDBQMkhKOGcyN1VsSzNrQ21rR0MxQ1R2eWFGVGdVdUdHOWVRQlBmQ1p5UQ?oc=5) · 2026-12-07
+> Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats CNBC 401(k) provider outage leaves retirement savers locked out of accounts. What to know. Yahoo Finance Principal Financial system problem locks 401(k) users out of their acco…
 
-[Read full article →](https://www.bloomberg.com/news/articles/2026-12-07/china-s-cheap-money-prompts-mining-giant-fortescue-to-sell-bond)
-
----
-
-### 27. Talmadge Bridge lane closures delayed until Tuesday because of weather - WJCL
-
-**Source:** [Google News (Business)](https://news.google.com/rss/articles/CBMigAFBVV95cUxQb2FVNGNEdU5YUW9BY3IzZGlBMVdtaG1UU1dVVzZkclpuekdMcnFGV1NaY015dkJrdC1nc2JxbElyT1lvS2xGMHNWZmNILW5Wd1k5UER2RWZYS3R1N3NtRjBmMllyVlA5eVNaNThXa0JGaTZnNFRHYlBCaUZOdFFTVg?oc=5) · 2026-12-07
-> Talmadge Bridge lane closures delayed until Tuesday because of weather WJCL Traffic reminder: Talmadge Bridge lane closures start Monday, Dec. 7 WTOC Mayor Johnson points to ferries as bridge closures begin WJCL Savannah postpones Talmadge Bridge lane closures to Tuesday Yahoo T…
-
-[Read full article →](https://news.google.com/rss/articles/CBMigAFBVV95cUxQb2FVNGNEdU5YUW9BY3IzZGlBMVdtaG1UU1dVVzZkclpuekdMcnFGV1NaY015dkJrdC1nc2JxbElyT1lvS2xGMHNWZmNILW5Wd1k5UER2RWZYS3R1N3NtRjBmMllyVlA5eVNaNThXa0JGaTZnNFRHYlBCaUZOdFFTVg?oc=5)
+[Read full article →](https://news.google.com/rss/articles/CBMifEFVX3lxTE05ekpNaWZpdHpJTFNFUEM1WlpOT0s4aGY2S0l5MTBtUG4yLVpXczgzUVNqYjZkSmVnOEdjR09ZRkNiX0QtcFk3VV9TaEZua01yZDJmT2ZXdWljNDJXaW9jUnJoakxZbXI5Z1dCV1VBTm1LVmljb0JiUU40MTbSAYIBQVVfeXFMTk1BMlFsaW1GUDBQNWpfSllDUWh2QXZRbU1TNGtWSTFxZXBZZXRkZjFIQ2dWcFVLVGpfSkp6Z3RwajZjWVdPV2pFMWJWX3JrcUhldVh5MkF1aDBQMkhKOGcyN1VsSzNrQ21rR0MxQ1R2eWFGVGdVdUdHOWVRQlBmQ1p5UQ?oc=5)
 
 ---
 
-### 28. Overwatch confirms a collaboration with Bethesda's Fallout series, right in time for the shooter's new robot detective hero - Eurogamer.net
+### 14. U.S. stock exchanges now trade 23 hours a day — but three-quarters of Wall Street traders oppose it - Yahoo Finance
 
-**Source:** [Google News (Technology)](https://news.google.com/rss/articles/CBMidEFVX3lxTE03S0RxeElRcW1QdS1WWkZEbkhkeTQ0Yy1HWldYc0FPTzVFTlNnYVpVdnN1VS1RZl90RG9kT1VoZmZzWDF0aGEySGJCQTM2WGRZZ1RMQzU5Um9XTGVKR2V0ek9SQVZTZWpraXlJaVhTVVI5Nmtr?oc=5) · 2026-12-07
-> Overwatch confirms a collaboration with Bethesda's Fallout series, right in time for the shooter's new robot detective hero Eurogamer.net Overwatch teases new crossover with Fallout Polygon.com Overwatch season 6 puts Competitive 6v6 role queue on a four-week clock Digg Overwatc…
+**Source:** [Google News (Business)](https://news.google.com/rss/articles/CBMilwFBVV95cUxOMzdZVVJCM0tLX19Od2Y0ZXJ4cUxjSDVPU29TUzRLN3lubGlzUmVkbUZURVhrM0RxX3dzNzZKNTI4ZGRxbmx4cnVTWFU3enFRczFpWXJHTS1TNENseDRrWVpfcGljWGNnYjlueUU3a2R6VGhUX1AxT3hkZ1pIQzc2OVFGak1aZjRvLU9RYmtZT19pX3Z0eVA0?oc=5) · 2026-12-07
+> U.S. stock exchanges now trade 23 hours a day — but three-quarters of Wall Street traders oppose it Yahoo Finance How 23-hour stock trading works, and what Wall Street is learning from the rollout Yahoo Finance Technology Is Enabling an Always-On Economy WSJ Wall Street is no lo…
 
-[Read full article →](https://news.google.com/rss/articles/CBMidEFVX3lxTE03S0RxeElRcW1QdS1WWkZEbkhkeTQ0Yy1HWldYc0FPTzVFTlNnYVpVdnN1VS1RZl90RG9kT1VoZmZzWDF0aGEySGJCQTM2WGRZZ1RMQzU5Um9XTGVKR2V0ek9SQVZTZWpraXlJaVhTVVI5Nmtr?oc=5)
-
----
-
-### 29. Bitcoin volatility surpasses FTX collapse turmoil
-
-**Source:** [CNBC Top News](https://www.cnbc.com/2026/12/07/bitcoin-volatility-surpasses-ftx-collapse-turmoil.html) · 2026-12-07
-> Bitcoin volatility surpasses FTX collapse; here's where the biggest traders see it going next
-
-[Read full article →](https://www.cnbc.com/2026/12/07/bitcoin-volatility-surpasses-ftx-collapse-turmoil.html)
+[Read full article →](https://news.google.com/rss/articles/CBMilwFBVV95cUxOMzdZVVJCM0tLX19Od2Y0ZXJ4cUxjSDVPU29TUzRLN3lubGlzUmVkbUZURVhrM0RxX3dzNzZKNTI4ZGRxbmx4cnVTWFU3enFRczFpWXJHTS1TNENseDRrWVpfcGljWGNnYjlueUU3a2R6VGhUX1AxT3hkZ1pIQzc2OVFGak1aZjRvLU9RYmtZT19pX3Z0eVA0?oc=5)
 
 ---
 
-### 30. Kalshi traders caught holding ‘worthless’ Tesla-SpaceX merger tickets after deal talks fail
+### 15. GTA 6 Appears to Be Hiding a Giant Mystery Inside of One of Its Songs - IGN
 
-**Source:** [CNBC Top News](https://www.cnbc.com/2026/12/07/tesla-spacex-merger-talks-kalshi-odds.html) · 2026-12-07
-> Kalshi traders placed a 55% chance that a merger between SpaceX and Tesla will happen before 2028 despite SEC filings showing such talks have terminated.
+**Source:** [Google News (Technology)](https://news.google.com/rss/articles/CBMipwFBVV95cUxQM01VOG40ZkRxUnh5X3lCWTJDeEVCcUtOYmJoVmNMUURhaWlWNUhZcnFuNWFXNmVnSjZKWVdRcjF1NEluMHhvLWNydXJNdWUwR2RvT200VHdBMW02SVRjYXRJZ29fSkxjLVpHZ0ZCVTVYWkpkNkFmcDBoSGRDRjMwbmdZYlpPUlN4X1c5bHM1alhfaGxyUHhuY0pFY3R5eXZjUkNsQWRsQQ?oc=5) · 2026-12-07
+> GTA 6 Appears to Be Hiding a Giant Mystery Inside of One of Its Songs IGN ‘GTA VI’ players discover a creepy hidden message on the radio — but what does it mean? Entertainment Weekly GTA 6 Has a Giant Conspiracy Involving Aliens, Abductions, and a Mysterious 'Gliding Man' IGN Th…
 
-[Read full article →](https://www.cnbc.com/2026/12/07/tesla-spacex-merger-talks-kalshi-odds.html)
+[Read full article →](https://news.google.com/rss/articles/CBMipwFBVV95cUxQM01VOG40ZkRxUnh5X3lCWTJDeEVCcUtOYmJoVmNMUURhaWlWNUhZcnFuNWFXNmVnSjZKWVdRcjF1NEluMHhvLWNydXJNdWUwR2RvT200VHdBMW02SVRjYXRJZ29fSkxjLVpHZ0ZCVTVYWkpkNkFmcDBoSGRDRjMwbmdZYlpPUlN4X1c5bHM1alhfaGxyUHhuY0pFY3R5eXZjUkNsQWRsQQ?oc=5)
 
 ---
 
-### 31. Fawn Weaver Indicted in $250 Million Uncle Nearest Fraud Case - Forbes
+### 16. Fawn Weaver Indicted in $250 Million Uncle Nearest Fraud Case - Forbes
 
 **Source:** [Google News (Business)](https://news.google.com/rss/articles/CBMizwFBVV95cUxQWWp4N1VUejV3TGs4Rk9lQTRWVkdtQTBjNVN0YVNweWZ5Rk5OTllRT1hITHNKTWdndUlub1A0XzY2ZWxTenQtZDNQZElBLUpBRmIyMGptMkZWa0F3cTdRSnV3bGx5cG1KVTNGZWJlMUcwaHdVejQwcFE3d1hHaGZ2bk4tNG4zSXRwUGtaNTZIUVdzNUtRR3BxajFCQkxnV2ktQXNrRFNSZHo4cGkzTW15LVdtRk9DSTV1OW9kZ1plZDNnX2txNUlPNnk1LUJWcjA?oc=5) · 2026-12-07
-> Fawn Weaver Indicted in $250 Million Uncle Nearest Fraud Case Forbes Founder of Uncle Nearest, an Embattled Whiskey Company, Is Arrested The New York Times Uncle Nearest whiskey founders charged in $250 million fraud CNBC Founders of Tennessee whiskey brand charged in $250m frau…
+> Fawn Weaver Indicted in $250 Million Uncle Nearest Fraud Case Forbes Uncle Nearest whiskey founders charged in $250 million fraud CNBC Founder of Uncle Nearest, an Embattled Whiskey Company, Is Arrested The New York Times Uncle Nearest whiskey founders arrested in DFW and Georgi…
 
 [Read full article →](https://news.google.com/rss/articles/CBMizwFBVV95cUxQWWp4N1VUejV3TGs4Rk9lQTRWVkdtQTBjNVN0YVNweWZ5Rk5OTllRT1hITHNKTWdndUlub1A0XzY2ZWxTenQtZDNQZElBLUpBRmIyMGptMkZWa0F3cTdRSnV3bGx5cG1KVTNGZWJlMUcwaHdVejQwcFE3d1hHaGZ2bk4tNG4zSXRwUGtaNTZIUVdzNUtRR3BxajFCQkxnV2ktQXNrRFNSZHo4cGkzTW15LVdtRk9DSTV1OW9kZ1plZDNnX2txNUlPNnk1LUJWcjA?oc=5)
 
 ---
 
-### 32. Micron Stock Is Waiting on Buybacks. What Happens When They Come. - Barron's
+### 17. Stranger Than Heaven PS5 Demo Seemingly Incoming, 'Major Announcement' Planned for 17th December - Push Square
 
-**Source:** [Google News (Business)](https://news.google.com/rss/articles/CBMieEFVX3lxTFBwVkxmdlRDaWtteHlJci1mSmZoWWM0WkNlVWlQVG5yUEpZdzNXQ3g4VUwybEE2aHprVVhRZXBscTk3XzI1TW9BTlVVaElaM1FZMUxEbjFGVHAxRUpTZnFNUWZHZm94cUtwYjdKZFJBM0NLaS1aSUFDWQ?oc=5) · 2026-12-07
-> Micron Stock Is Waiting on Buybacks. What Happens When They Come. Barron's Bernstein Slashes Micron Rating, Sees Limited Upside From New Buybacks, Pricing Yahoo Finance Micron Gets Cut As Memory Boom Peaks: Bernstein Benzinga Micron's CEO Just Delivered Great News to Investors.…
+**Source:** [Google News (Technology)](https://news.google.com/rss/articles/CBMizgFBVV95cUxNRElMQlBBc1d4NmxkblcwSmQwSUlITUNfaVFJQ1dsUFA2TW94NWpJQnluSzhmRHNzNDZjQWZRR29DdXVZOTdyeURfWkRqYmJCaGF0SnJUTTBTT194Y2xFRWJwTE1Kc2N2ak1XaW5XZi0xbWxGUTZEc3dBeldoMm13aGVvaDFIV1hoQ3VubE1uLS1QMUk4OUhFS0tlZzhpdmFNSGNFenZ1RFQtVTdOOEN3N2RNWlgwbExUOWE4S2RjMEk4akdPTkVQWkRHOEZYdw?oc=5) · 2026-12-07
+> Stranger Than Heaven PS5 Demo Seemingly Incoming, 'Major Announcement' Planned for 17th December Push Square Stranger Than Heaven Game Reveals Final Story Trailer, Teases Major Announcement on December 17 Anime News Network I'm So Excited For Stranger Than Heaven's Musical Manag…
 
-[Read full article →](https://news.google.com/rss/articles/CBMieEFVX3lxTFBwVkxmdlRDaWtteHlJci1mSmZoWWM0WkNlVWlQVG5yUEpZdzNXQ3g4VUwybEE2aHprVVhRZXBscTk3XzI1TW9BTlVVaElaM1FZMUxEbjFGVHAxRUpTZnFNUWZHZm94cUtwYjdKZFJBM0NLaS1aSUFDWQ?oc=5)
-
----
-
-### 33. Bride’s Sister Threatens to Skip Wedding Unless Her Husband Is Invited, Despite His Repeated Jokes About the Couple’s Marriage at Family Gatherings - Yahoo
-
-**Source:** [Google News (Technology)](https://news.google.com/rss/articles/CBMisgFBVV95cUxOZUtreXdjc0xwZXpNOG1yWHBEOTk4NVNYR0VlVkJLWTF0QTlYSHB1NVMyeWZWcnpXRkNjZGJRUFZVVnV4YlBGS1NfNGdzN0hkXzE1VXNUeTdQOEFoZW4wbEI4MHpDRmhucGJ4U1JsUG5nVHp3T2ttdTUxY25PeVgzZDFsVnFVcmJvbkNkWFJTMDRYZWRLTlVxZDgzM3c2dEc5RTU2RmVOWnh3TVd0Z1VGRmtn?oc=5) · 2026-12-07
-> Bride’s Sister Threatens to Skip Wedding Unless Her Husband Is Invited, Despite His Repeated Jokes About the Couple’s Marriage at Family Gatherings Yahoo
-
-[Read full article →](https://news.google.com/rss/articles/CBMisgFBVV95cUxOZUtreXdjc0xwZXpNOG1yWHBEOTk4NVNYR0VlVkJLWTF0QTlYSHB1NVMyeWZWcnpXRkNjZGJRUFZVVnV4YlBGS1NfNGdzN0hkXzE1VXNUeTdQOEFoZW4wbEI4MHpDRmhucGJ4U1JsUG5nVHp3T2ttdTUxY25PeVgzZDFsVnFVcmJvbkNkWFJTMDRYZWRLTlVxZDgzM3c2dEc5RTU2RmVOWnh3TVd0Z1VGRmtn?oc=5)
+[Read full article →](https://news.google.com/rss/articles/CBMizgFBVV95cUxNRElMQlBBc1d4NmxkblcwSmQwSUlITUNfaVFJQ1dsUFA2TW94NWpJQnluSzhmRHNzNDZjQWZRR29DdXVZOTdyeURfWkRqYmJCaGF0SnJUTTBTT194Y2xFRWJwTE1Kc2N2ak1XaW5XZi0xbWxGUTZEc3dBeldoMm13aGVvaDFIV1hoQ3VubE1uLS1QMUk4OUhFS0tlZzhpdmFNSGNFenZ1RFQtVTdOOEN3N2RNWlgwbExUOWE4S2RjMEk4akdPTkVQWkRHOEZYdw?oc=5)
 
 ---
 
-### 34. The PlayStation 5 is back in stock - The Verge
+### 18. Xbox now lets you sign in with a Google or Apple account - The Verge
 
-**Source:** [Google News (Technology)](https://news.google.com/rss/articles/CBMifkFVX3lxTE1xLTVQR2FRcXlaOTBiNk80RGxJeUhKb0dyVWdYZXZ2TkNOWGdES09jcUgyOE0zS1RSRVdmNzhReUs0ZXZ2S3NGUE56amNPMWxPQjlHWF9NM1pmemJVOVJfa2pmdWlBZHctcjZjVlg4eVBaMUVvZXpjck1KM2JBUQ?oc=5) · 2026-12-07
-> The PlayStation 5 is back in stock The Verge RAM Scarcity and GTA 6 Have Sony Doing Something Unprecedented ExtremeTech Even Refurbished PS5s Need a Pre-Order Now TechPowerUp I'm tracking PS5 and PS5 Pro stock live — where to buy consoles in the US and the UK today TechRadar Gra…
+**Source:** [Google News (Technology)](https://news.google.com/rss/articles/CBMihgFBVV95cUxOQXJONFpGaG1JYzJWV2prY01sczl5UDFQS1hvV19jSDVkX2oyVlNpTWRIb3dFY1ZKOFM5NHdHVFVZRlAtajAtRjJMa0dVSXdjRnRPV1RpVXQ1ckZXYUJPX2podHQzY0pLNnNMR3lfemRCRlNSYXQ3UE1iVzF6c3pZZ3NzbEkzUQ?oc=5) · 2026-12-07
+> Xbox now lets you sign in with a Google or Apple account The Verge Faster, Simpler Ways to Sign In with XBOX XBOX Wire Xbox announces Apple Account support for new account sign-ups 9to5Mac Xbox Announces Two New Ways To Create And Sign Into Accounts Pure Xbox You can finally cre…
 
-[Read full article →](https://news.google.com/rss/articles/CBMifkFVX3lxTE1xLTVQR2FRcXlaOTBiNk80RGxJeUhKb0dyVWdYZXZ2TkNOWGdES09jcUgyOE0zS1RSRVdmNzhReUs0ZXZ2S3NGUE56amNPMWxPQjlHWF9NM1pmemJVOVJfa2pmdWlBZHctcjZjVlg4eVBaMUVvZXpjck1KM2JBUQ?oc=5)
-
----
-
-### 35. California plastic surgeon showcases staggering results of 60-year-old’s $150K facelift - Yahoo
-
-**Source:** [Google News (Technology)](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZEc3UlR4Z1BSSU9Fa1JYc2NNd1RWd3V2bERXa09mbWJDcnJ3U0hjakgwRzJfMkNGTjdNQTdyeWdBN2pSbXJvR0tCWEVBYnlfMUNWbng5SWRMYVY4NUQzaV94emxicWhCNnVTTmRnQmpKcjJhWHRMQkZJNW9FeDg1MmtwbU9MSVZVTmxGRE53QW5RUHlacDE4TUxpRTNJMGkzS1R5c2tMYlEzZzJpazJSaVNSLVZETlljUGw1X2wwUnFaZw?oc=5) · 2026-12-07
-> California plastic surgeon showcases staggering results of 60-year-old’s $150K facelift Yahoo
-
-[Read full article →](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZEc3UlR4Z1BSSU9Fa1JYc2NNd1RWd3V2bERXa09mbWJDcnJ3U0hjakgwRzJfMkNGTjdNQTdyeWdBN2pSbXJvR0tCWEVBYnlfMUNWbng5SWRMYVY4NUQzaV94emxicWhCNnVTTmRnQmpKcjJhWHRMQkZJNW9FeDg1MmtwbU9MSVZVTmxGRE53QW5RUHlacDE4TUxpRTNJMGkzS1R5c2tMYlEzZzJpazJSaVNSLVZETlljUGw1X2wwUnFaZw?oc=5)
+[Read full article →](https://news.google.com/rss/articles/CBMihgFBVV95cUxOQXJONFpGaG1JYzJWV2prY01sczl5UDFQS1hvV19jSDVkX2oyVlNpTWRIb3dFY1ZKOFM5NHdHVFVZRlAtajAtRjJMa0dVSXdjRnRPV1RpVXQ1ckZXYUJPX2podHQzY0pLNnNMR3lfemRCRlNSYXQ3UE1iVzF6c3pZZ3NzbEkzUQ?oc=5)
 
 ---
 
-### 36. Why oil prices have plunged 20% while the Strait of Hormuz is still blocked - Business Insider
+### 19. UK Charts: Rayman Makes An Honest Start, But It's Not Enough To Trouble The Big Boys - Nintendo Life
 
-**Source:** [Google News (Business)](https://news.google.com/rss/articles/CBMilgFBVV95cUxOX3JmTHM2TFlmS0sybGY1aXZhNGpnR0dNXzFmUl9XX3VDZVNFVnRRUmdwZ3lSU0haV1QtTE5qUlZrSjcwcFV2SDczaktuTnBfRHQ5ZTVMTl9PWGxMejEyTFgyYi1WaEZaTDFlaC1TZGU1djNJanJWSVlzLUdabmc1Qzc5MWVzQTVVMHI1NmUtUUdPQ2R5SGc?oc=5) · 2026-12-07
-> Why oil prices have plunged 20% while the Strait of Hormuz is still blocked Business Insider Oil Holds Three-Day Drop as Ample Supply Outweighs Ship Attacks Bloomberg.com Oil Prices Pare Gains as Traders Weigh Renewed Middle East Supply Concerns WSJ Oil is still flowing from the…
+**Source:** [Google News (Technology)](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNejljeUNhOFNMMl9ieEJ0NjRyQTJtVUhjMV9aZVY2d1Jfc21MdEEzUE8yUURYNk1uYXpsZERyLWhRWmhXZE5CQk5qS3ozd01RdDFORlBUQjhucEt1cDJWeTJVYUkxZFdhQzVqSUx4NUtuM29nbzlhcTRhN1JQOEVHVnR3RDJXcjc4enAzOWNIejN2V1B4QThpa2k0TXVNZTM0WldHLVJBejQ4MHpuQjR6YWhRX0xmVVlQcmEwN05TbUY?oc=5) · 2026-12-07
+> UK Charts: Rayman Makes An Honest Start, But It's Not Enough To Trouble The Big Boys Nintendo Life Rayman Legends Retold review – where else are you going to find an ogre doing the Macarena? The Guardian Rayman Legends Retold Update Improves Switch 2 Performance, Here Are The Fu…
 
-[Read full article →](https://news.google.com/rss/articles/CBMilgFBVV95cUxOX3JmTHM2TFlmS0sybGY1aXZhNGpnR0dNXzFmUl9XX3VDZVNFVnRRUmdwZ3lSU0haV1QtTE5qUlZrSjcwcFV2SDczaktuTnBfRHQ5ZTVMTl9PWGxMejEyTFgyYi1WaEZaTDFlaC1TZGU1djNJanJWSVlzLUdabmc1Qzc5MWVzQTVVMHI1NmUtUUdPQ2R5SGc?oc=5)
-
----
-
-### 37. Gen-AI "may have been used" in EA's Iron Man, the game's confusing Steam disclosure says - Eurogamer.net
-
-**Source:** [Google News (Technology)](https://news.google.com/rss/articles/CBMicEFVX3lxTE9vSWNnZ0hZeUFaUFJ2TGlGMllsMHJmYmRBZkNTTXYwaGVYNm5mbXR0SFFkRWkzWTBYczF2eEw0eHNROVlETWlXdmI4Z2V1eGdsQ0I4ZkE1U2VZbVN5VGZHTUpfWndqczlnOWFhYnpaRmw?oc=5) · 2026-12-07
-> Gen-AI "may have been used" in EA's Iron Man, the game's confusing Steam disclosure says Eurogamer.net Iron Man AI disclosure appears on Steam listing, is removed just a couple hours later PC Gamer Marvel's Iron Man Steam Page Says Generative AI "May Have Been Used" TechPowerUp…
-
-[Read full article →](https://news.google.com/rss/articles/CBMicEFVX3lxTE9vSWNnZ0hZeUFaUFJ2TGlGMllsMHJmYmRBZkNTTXYwaGVYNm5mbXR0SFFkRWkzWTBYczF2eEw0eHNROVlETWlXdmI4Z2V1eGdsQ0I4ZkE1U2VZbVN5VGZHTUpfWndqczlnOWFhYnpaRmw?oc=5)
+[Read full article →](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNejljeUNhOFNMMl9ieEJ0NjRyQTJtVUhjMV9aZVY2d1Jfc21MdEEzUE8yUURYNk1uYXpsZERyLWhRWmhXZE5CQk5qS3ozd01RdDFORlBUQjhucEt1cDJWeTJVYUkxZFdhQzVqSUx4NUtuM29nbzlhcTRhN1JQOEVHVnR3RDJXcjc4enAzOWNIejN2V1B4QThpa2k0TXVNZTM0WldHLVJBejQ4MHpuQjR6YWhRX0xmVVlQcmEwN05TbUY?oc=5)
 
 ---
 
-### 38. Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious - Ars Technica
-
-**Source:** [Google News (Technology)](https://news.google.com/rss/articles/CBMitAFBVV95cUxQMkMtUkNqOVJrQ2tCd01tS19OcXdMZmRtNUdTSTMzLWNVdy0wQnl4OUtNakhtWmc0MDI0Mm1vN0xZQWd0UGhybWlLTFJ3Ym9GQ29HZWhjdU84R25kSm4xVklLWVdXNFlBSmxZUHRtVlNBZUdoN3Zjc0Z1QmFXRlItbXBJQ1ROTFVOMFprME42WTlncUV4SXNqMjRfT29pZHlBVXl2SXhoQjJSbjB4NE41enJQOFg?oc=5) · 2026-12-07
-> Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious Ars Technica Crusader Kings 3 Game Director Used AI To Write Silk And Silver DLC Content And It Turned Out Badly Kotaku Crusader Kings III director admits AI-assisted writing shipped without a secon…
-
-[Read full article →](https://news.google.com/rss/articles/CBMitAFBVV95cUxQMkMtUkNqOVJrQ2tCd01tS19OcXdMZmRtNUdTSTMzLWNVdy0wQnl4OUtNakhtWmc0MDI0Mm1vN0xZQWd0UGhybWlLTFJ3Ym9GQ29HZWhjdU84R25kSm4xVklLWVdXNFlBSmxZUHRtVlNBZUdoN3Zjc0Z1QmFXRlItbXBJQ1ROTFVOMFprME42WTlncUV4SXNqMjRfT29pZHlBVXl2SXhoQjJSbjB4NE41enJQOFg?oc=5)
-
----
-
-### 39. Leaked Motorola Razr Flex Foldable Copies iPhone Duo Design - Gizmodo
-
-**Source:** [Google News (Technology)](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5XV2gxdVRhdVlla0tEeWx3cGpIaFdjTFl5M25SaWIwYnZneXU2Yld2dXJUcVhvYi1WQk1hOW9CVkl1anF0S0dOVzdOYS05dk8zNjl6ajk5MVhfXzZRRnpoMmNoSkE?oc=5) · 2026-12-07
-> Leaked Motorola Razr Flex Foldable Copies iPhone Duo Design Gizmodo Exclusive: Motorola Razr Flex 27 Foldable Shown in 48 Official Renders Android Headlines Motorola Razr Flex 27 leaks in new set of images - GSMArena.com news GSMArena.com Our best look yet at Motorola’s upcoming…
-
-[Read full article →](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5XV2gxdVRhdVlla0tEeWx3cGpIaFdjTFl5M25SaWIwYnZneXU2Yld2dXJUcVhvYi1WQk1hOW9CVkl1anF0S0dOVzdOYS05dk8zNjl6ajk5MVhfXzZRRnpoMmNoSkE?oc=5)
-
----
-
-### 40. Wall Street begins trading 23 hours a day, 5 days a week - NBC News
-
-**Source:** [Google News (Business)](https://news.google.com/rss/articles/CBMipgFBVV95cUxQMWZ0bWVRX3UxT3AwbWMweWFjQzdYbmVNZVp4WVI0WUZKTnAtNTNNT3ZwMjA0QjdvWEttTUdGclZET0phRkpRVWZVSmtYZU41NGUwTWtZSkZWS0J4bkM0b091QzZ4UGF4UWxXd0lZOEZEb3d2Z0JXc0FiMm1uUXowcnRveUtCLUc2YTcxUTc5NGxDU3dHdDh2cFNST0dRUDlZWWpvZlJn?oc=5) · 2026-12-07
-> Wall Street begins trading 23 hours a day, 5 days a week NBC News Wall Street drops as AI growth worries mount, Tesla tumbles Reuters It's called '23/5' — and it marks a big change for stocks in the U.S. NPR How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnigh…
-
-[Read full article →](https://news.google.com/rss/articles/CBMipgFBVV95cUxQMWZ0bWVRX3UxT3AwbWMweWFjQzdYbmVNZVp4WVI0WUZKTnAtNTNNT3ZwMjA0QjdvWEttTUdGclZET0phRkpRVWZVSmtYZU41NGUwTWtZSkZWS0J4bkM0b091QzZ4UGF4UWxXd0lZOEZEb3d2Z0JXc0FiMm1uUXowcnRveUtCLUc2YTcxUTc5NGxDU3dHdDh2cFNST0dRUDlZWWpvZlJn?oc=5)
-
----
-
-### 41. Lula needs to do much more to save the Brazilian Amazon
-
-**Source:** [Financial Times Markets](https://www.ft.com/content/8ab3d901-fc07-4932-beac-461e5328a607) · 2026-12-07
-> He may have reversed some damage done by Bolsonaro but will need to act more aggressively to face down a hostile Congress
-
-[Read full article →](https://www.ft.com/content/8ab3d901-fc07-4932-beac-461e5328a607)
-
----
-
-### 42. Reddit tightens teens’ access to chat, mature content, and more - TechCrunch
-
-**Source:** [Google News (Technology)](https://news.google.com/rss/articles/CBMipAFBVV95cUxPRTlaWGJGRzh5Q2FNZnBVQzg0UkU2WC1uWTh3NThqTHV6ZmR0ZmRSaTluMGxQZmVmZ25TOXRqcXdtNDBvMGhEbXJfVTZKU2Z2Mk5Oem9EbTlsdGVMeVMxc0sta0UweXNialpldHZubkIyc3pEZTJlTEVyblVHTEZJSUxHYU5RSUVDcEpteXhPTGFZU0dzbjRTZUtwb1ozN2huYXNkMQ?oc=5) · 2026-12-07
-> Reddit tightens teens’ access to chat, mature content, and more TechCrunch Expanding Safeguards for Teens on Reddit Reddit Inc Homepage Reddit is now using age prediction globally The Verge Reddit Is Expanding Age Verification And Working On Parental Controls Engadget Reddit Age…
-
-[Read full article →](https://news.google.com/rss/articles/CBMipAFBVV95cUxPRTlaWGJGRzh5Q2FNZnBVQzg0UkU2WC1uWTh3NThqTHV6ZmR0ZmRSaTluMGxQZmVmZ25TOXRqcXdtNDBvMGhEbXJfVTZKU2Z2Mk5Oem9EbTlsdGVMeVMxc0sta0UweXNialpldHZubkIyc3pEZTJlTEVyblVHTEZJSUxHYU5RSUVDcEpteXhPTGFZU0dzbjRTZUtwb1ozN2huYXNkMQ?oc=5)
-
----
-
-### 43. DOJ investigates Alice Huang over potential foreign agent violations, CBS says
-
-**Source:** [CNBC Top News](https://www.cnbc.com/2026/12/07/doj-alice-huang-nvidia-ai-security.html) · 2026-12-07
-> The U.S. Justice Department is investigating former Megaspeed executive Alice Huang over possible foreign agent violations, CBS reported.
-
-[Read full article →](https://www.cnbc.com/2026/12/07/doj-alice-huang-nvidia-ai-security.html)
-
----
-
-### 44. Mercedes staff agree to work more without extra pay to keep German factories open
-
-**Source:** [CNBC Top News](https://www.cnbc.com/2026/12/07/mercedes-mbg-deal-autos-germany-volkswagen.html) · 2026-12-07
-> Mercedes-Benz workers agreed to work an extra 2.5 hours a week without pay under a tentative deal to keep the automaker’s German factories open.
-
-[Read full article →](https://www.cnbc.com/2026/12/07/mercedes-mbg-deal-autos-germany-volkswagen.html)
-
----
-
-### 45. How to get bulletproof cars in GTA 6 and stay protected from gunfire - GamesRadar+
+### 20. How to get bulletproof cars in GTA 6 and stay protected from gunfire - GamesRadar+
 
 **Source:** [Google News (Technology)](https://news.google.com/rss/articles/CBMifkFVX3lxTFBHdzVOckF4d1NKUEQ0eVdoSXk2NXZLWl9RVTJDMGN0Q3QzQUdxa3oyZUZraVpBRkxycVVEa1R6a1NZZEYtSk4tWlNHMzZjeUJEWDluNXdQOFY0aklXRXdsNGhNbS1yOFJKRTF3TXQxakJnR3h0Vm1LQWxZbmdvQQ?oc=5) · 2026-12-07
-> How to get bulletproof cars in GTA 6 and stay protected from gunfire GamesRadar+ Is There a Bullet Proof Car in GTA 6? Where to Find the Devil’s Rope Gauntlet VICE How to Get the Gauntlet Hellfire IGN Where to find the Bravado Gauntlet Hellfire in GTA 6 Polygon.com GTA 6 Has a S…
+> How to get bulletproof cars in GTA 6 and stay protected from gunfire GamesRadar+ Tsunami Zorrusso GTA 6 Location – How to Get the Bullet Proof Supercar VICE All Bulletproof Car Locations In GTA 6 & Where To Find Them Insider Gaming GTA 6: Bravado Gauntlet Hellfire vehicle locati…
 
 [Read full article →](https://news.google.com/rss/articles/CBMifkFVX3lxTFBHdzVOckF4d1NKUEQ0eVdoSXk2NXZLWl9RVTJDMGN0Q3QzQUdxa3oyZUZraVpBRkxycVVEa1R6a1NZZEYtSk4tWlNHMzZjeUJEWDluNXdQOFY0aklXRXdsNGhNbS1yOFJKRTF3TXQxakJnR3h0Vm1LQWxZbmdvQQ?oc=5)
 
 ---
 
-### 46. iPhone 20 Pro Rumored to Get Major Durability Improvements - MacRumors
+### 21. New PlayStation Console Unveiled Alongside Release Date - ScreenRant
 
-**Source:** [Google News (Technology)](https://news.google.com/rss/articles/CBMigAFBVV95cUxNZXl6dk9NY2dNaHl1NHF1ck5Cb1Jpb2FrQ1NPTFVwcXRUbmlDZkpSSjdONU85UTZyZEtZazM1NC1JZHdHaUZtZ2Z4U1FNNENQSk13OElPTjMzZ0hfZTNwQWxRVXVMTXBLRzVJVjRiWkxmVkJ4VlV5cTA4dUR4Z0dpaQ?oc=5) · 2026-12-07
-> iPhone 20 Pro Rumored to Get Major Durability Improvements MacRumors Next year’s iPhone Pro adding titanium with two benefits, per leak 9to5Mac I hope Apple has trouble getting quad-curved displays for the iPhone 20 Pro, too PhoneArena iPhone 20 Pro Max Leaks Point to Quad-Curve…
+**Source:** [Google News (Technology)](https://news.google.com/rss/articles/CBMic0FVX3lxTE9CV3dTd1lIQW9MbkVYak5zX2liV1JJc1NEMXhaQzdEVExKSm5RWV9KOHZJeEw3Qk40bENmN0dDbXd3NzBrTGtJdHozRU9YaWh1YmMzdU1xWmRaaTVjOFI5Z3FBUjZpRno5VlVKOXNweDEteGc?oc=5) · 2026-12-07
+> New PlayStation Console Unveiled Alongside Release Date ScreenRant PlayStation Portal update brings cloud streaming for child accounts, redesigned quick menu, more PlayStation.Blog PlayStation Portal hardware update makes best improvement yet - and makes it an ideal Christmas gi…
 
-[Read full article →](https://news.google.com/rss/articles/CBMigAFBVV95cUxNZXl6dk9NY2dNaHl1NHF1ck5Cb1Jpb2FrQ1NPTFVwcXRUbmlDZkpSSjdONU85UTZyZEtZazM1NC1JZHdHaUZtZ2Z4U1FNNENQSk13OElPTjMzZ0hfZTNwQWxRVXVMTXBLRzVJVjRiWkxmVkJ4VlV5cTA4dUR4Z0dpaQ?oc=5)
-
----
-
-### 47. Glencore boss: case for Rio Tinto mega-merger ‘hasn’t changed’
-
-**Source:** [Financial Times Markets](https://www.ft.com/content/3fc10956-d09c-4292-a029-633850b6dcad?syn-25a6b1a6=1) · 2026-12-07
-> Chief executive Gary Nagle was unable to seal a combination with rival this year but says ‘underlying thesis’ for tie-up remains
-
-[Read full article →](https://www.ft.com/content/3fc10956-d09c-4292-a029-633850b6dcad?syn-25a6b1a6=1)
+[Read full article →](https://news.google.com/rss/articles/CBMic0FVX3lxTE9CV3dTd1lIQW9MbkVYak5zX2liV1JJc1NEMXhaQzdEVExKSm5RWV9KOHZJeEw3Qk40bENmN0dDbXd3NzBrTGtJdHozRU9YaWh1YmMzdU1xWmRaaTVjOFI5Z3FBUjZpRno5VlVKOXNweDEteGc?oc=5)
 
 ---
 
-### 48. Lula’s Spending Curbs, Bank and Tech Taxes Disappoint Investors
-
-**Source:** [Bloomberg Markets](https://www.bloomberg.com/news/articles/2026-12-07/lula-plans-tighter-spending-caps-as-brazil-debt-rises) · 2026-12-07
-> President Luiz Inácio Lula da Silva’s government proposed tighter limits on spending growth and higher taxes on banks and big tech companies in a fiscal package that left investors skeptical about its ability to rein in Brazil’s mounting debt.
-
-[Read full article →](https://www.bloomberg.com/news/articles/2026-12-07/lula-plans-tighter-spending-caps-as-brazil-debt-rises)
-
----
-
-### 49. Apple might add this iPhone Duo feature to more devices, leak says - 9to5Mac
-
-**Source:** [Google News (Technology)](https://news.google.com/rss/articles/CBMif0FVX3lxTFBOS19aYmNHXzlWcmlrUkpIamRBaThZY3FaV1ZwTjV0LU9iRFF3TjVyNXJaYldhSHNCaFJYSVFuMFJGYUFIc01BRm96dHhqTVh3MUl2Y2NueDQyM0JoamNLdVNHQ1o2T0puLXFuRlJKRk9MejBUeHdXM09wMm1sOVU?oc=5) · 2026-12-07
-> Apple might add this iPhone Duo feature to more devices, leak says 9to5Mac Apple Tests Faster Apple Watch Unlock for iPhones With Face ID, Code Suggests The Mac Observer Apple solved one of the iPhone Duo’s biggest issues. Here’s how to set it up Macworld A handy iPhone Duo feat…
-
-[Read full article →](https://news.google.com/rss/articles/CBMif0FVX3lxTFBOS19aYmNHXzlWcmlrUkpIamRBaThZY3FaV1ZwTjV0LU9iRFF3TjVyNXJaYldhSHNCaFJYSVFuMFJGYUFIc01BRm96dHhqTVh3MUl2Y2NueDQyM0JoamNLdVNHQ1o2T0puLXFuRlJKRk9MejBUeHdXM09wMm1sOVU?oc=5)
-
----
-
-### 50. WoW: Forever’s First Big Balancing Pass Hugely Nerfs One Class and Buffs Another - Polygon.com
-
-**Source:** [Google News (Technology)](https://news.google.com/rss/articles/CBMigAFBVV95cUxQVXJOZVY0TVROY0xIeEtTcmVhT3hCUHJSUUd0THF1NUNSZzkxcWtaTEplU19jQ2I5Ykpzd2lWdmVjQXp6QVh4S2tSSzNIM1JPM2llQkVuaTlxb2ZiMGFBUnNCcjdHMnhWVmdDanVKOTFsd2xqNk1kZ3JKRElDSG9PWg?oc=5) · 2026-12-07
-> WoW: Forever’s First Big Balancing Pass Hugely Nerfs One Class and Buffs Another Polygon.com WoW: Forever's sweeping changes to health values are a massive shake-up to the entire game, despite being thrown into a random 'hotfix' on a Tuesday PC Gamer WoW: Forever gives Hunters a…
-
-[Read full article →](https://news.google.com/rss/articles/CBMigAFBVV95cUxQVXJOZVY0TVROY0xIeEtTcmVhT3hCUHJSUUd0THF1NUNSZzkxcWtaTEplU19jQ2I5Ykpzd2lWdmVjQXp6QVh4S2tSSzNIM1JPM2llQkVuaTlxb2ZiMGFBUnNCcjdHMnhWVmdDanVKOTFsd2xqNk1kZ3JKRElDSG9PWg?oc=5)
-
----
-
-### 51. December's Holiday Sales Kick Off With Steep Discounts on 2026 Video Games and More - IGN
+### 22. December's Holiday Sales Kick Off With Steep Discounts on 2026 Video Games and More - IGN
 
 **Source:** [Google News (Technology)](https://news.google.com/rss/articles/CBMijwFBVV95cUxPNVBleHRPOXZ6a0FPaU5kWWVmTmVNREt6QW16VU9xTGNBVHN0c0sxNjRPSjVrR2FZUFpIcEUzYXQ0VXhJSUJRZ0MxekRRNXdkTWhMWVdiRGlOaV9Pa1pHTGpNYlpyVEZCM1JOX1NaMXoxd1RNbkhnRzMzWjJmdy11b2duWGhRX1NqSUJFWk0xOA?oc=5) · 2026-12-07
-> December's Holiday Sales Kick Off With Steep Discounts on 2026 Video Games and More IGN Amazon and Best Buy are running ‘buy two get one free’ video game sales The Verge Assassin’s Creed Black Flag Resynced and Madden NFL 27 Drop to $29.99 at Best Buy FullCleared New buy 2, get…
+> December's Holiday Sales Kick Off With Steep Discounts on 2026 Video Games and More IGN Best Buy's 12 Days of Gaming is live: Here's what's on sale for Day 1 Yahoo Tech Assassin’s Creed Black Flag Resynced and Madden NFL 27 Drop to $29.99 at Best Buy FullCleared Best Buy 12 Days…
 
 [Read full article →](https://news.google.com/rss/articles/CBMijwFBVV95cUxPNVBleHRPOXZ6a0FPaU5kWWVmTmVNREt6QW16VU9xTGNBVHN0c0sxNjRPSjVrR2FZUFpIcEUzYXQ0VXhJSUJRZ0MxekRRNXdkTWhMWVdiRGlOaV9Pa1pHTGpNYlpyVEZCM1JOX1NaMXoxd1RNbkhnRzMzWjJmdy11b2duWGhRX1NqSUJFWk0xOA?oc=5)
 
 ---
 
-### 52. Risks ahead in 2027
+### 23. New York Times Clinches Deal to Acquire Letterboxd For $330 Million - Deadline
 
-**Source:** [Financial Times Markets](https://www.ft.com/content/ec56949f-7365-47e0-bb84-e0f80b5d26d4?syn-25a6b1a6=1) · 2026-12-07
-> From the labour market to shifting political winds, we are in a strange and dynamic environment
+**Source:** [Google News (Business)](https://news.google.com/rss/articles/CBMilAFBVV95cUxNNkNkdW5OQks5WU1yZXQ1Nlhkb3psaFdNZTFlRy1UYUJ6NU1JUVAwem1RUkRpTXlXeHhRY0RYd2xnQXRXczRmdENvcjFFdEdFYjAydkl0SzgxTlZnN21TNkltYVVLQ3pJWDFYcWxZS08tMHN3YnRrbGRUX1E2b3g3VWowX0VESVBsUGFsbFZFM1VJUXhw?oc=5) · 2026-12-07
+> New York Times Clinches Deal to Acquire Letterboxd For $330 Million Deadline Letterboxd has transformed how people watch movies The Economist NYT buys 'film diary' Letterboxd for $330M. What changes? USA Today How young fans and celebrity reviewers made film site Letterboxd a hi…
 
-[Read full article →](https://www.ft.com/content/ec56949f-7365-47e0-bb84-e0f80b5d26d4?syn-25a6b1a6=1)
-
----
-
-### 53. The New York Times is buying Letterboxd for $330 million - The Verge
-
-**Source:** [Google News (Business)](https://news.google.com/rss/articles/CBMijAFBVV95cUxQNVFEdU1rTVgxd0VDd0t2RXlidnJZNGhNNFFvUlFfclZRQWVsSWkySHBlZjlxZHkyVkxLUjZRR2dvQ0hZX3ZxLV9Wd2dYZHk0V2lkVHB3cnFEOWc1MWxqYXVvby10aGQwSDhLX19oc3JVTG9VRVFmTnctS1U1S3BKLWRJUjVmUGNqbTBXVw?oc=5) · 2026-12-07
-> The New York Times is buying Letterboxd for $330 million The Verge New York Times Co. to Buy Letterboxd for $330 Million The New York Times New York Times will buy film website Letterboxd for $330 million The Washington Post Letterboxd has transformed how people watch movies The…
-
-[Read full article →](https://news.google.com/rss/articles/CBMijAFBVV95cUxQNVFEdU1rTVgxd0VDd0t2RXlidnJZNGhNNFFvUlFfclZRQWVsSWkySHBlZjlxZHkyVkxLUjZRR2dvQ0hZX3ZxLV9Wd2dYZHk0V2lkVHB3cnFEOWc1MWxqYXVvby10aGQwSDhLX19oc3JVTG9VRVFmTnctS1U1S3BKLWRJUjVmUGNqbTBXVw?oc=5)
-
----
-
-### 54. Rayman Legends Retold Update Improves Switch 2 Performance, Here Are The Full Patch Notes - Nintendo Life
-
-**Source:** [Google News (Technology)](https://news.google.com/rss/articles/CBMiygFBVV95cUxPWVZwOFZ5SDNTT2NxMERxcEVnUlVOenhjdU1HZGQ5dEstT3R5Uk5VbUowWjVVQkZ2NDFmc2lmT0xuN3YzUlNvbVVLTUQ3UmpCME5tVVVzU0VHRVFJb0lXVkROdFdzZkRkT284X2lXSnFiUnktekppYTVnU3pFT0J4Ni1Dd0hvVWRoNzN6OUJ2MDdHbk93M3JzV3dEWWtPTWRSUTlDZTN2RGMxUHVocTRpWDVrYmJhSG43OUhuYXBxUEdzY2c1WExNeUJR?oc=5) · 2026-12-07
-> Rayman Legends Retold Update Improves Switch 2 Performance, Here Are The Full Patch Notes Nintendo Life Rayman Legends Retold Review: Unjustified Retelling Game Informer UK software sales chart for the week ending December 5, 2026 - Zelda in the top 3, Rayman Legends Retold debu…
-
-[Read full article →](https://news.google.com/rss/articles/CBMiygFBVV95cUxPWVZwOFZ5SDNTT2NxMERxcEVnUlVOenhjdU1HZGQ5dEstT3R5Uk5VbUowWjVVQkZ2NDFmc2lmT0xuN3YzUlNvbVVLTUQ3UmpCME5tVVVzU0VHRVFJb0lXVkROdFdzZkRkT284X2lXSnFiUnktekppYTVnU3pFT0J4Ni1Dd0hvVWRoNzN6OUJ2MDdHbk93M3JzV3dEWWtPTWRSUTlDZTN2RGMxUHVocTRpWDVrYmJhSG43OUhuYXBxUEdzY2c1WExNeUJR?oc=5)
-
----
-
-### 55. 2026 was the make-or-break year for foldable phones - The Verge
-
-**Source:** [Google News (Technology)](https://news.google.com/rss/articles/CBMijwFBVV95cUxQbDE3dGI1bVFiejljMk0tQ3AteWJOZjY0TzRmNk8taVBZc2VqN3RURTFGTWZhdnc1alVMWnJvcER6eF9RbXp3eFhWa2ZBd21OWXRrZE1uYnFELVJ3cXVyZHdpUGRkaEhZcE0zb2dQbTcyTUJhWUYxRjUzazZEenhLb0FJR3QxLXoyckhqQzlLZw?oc=5) · 2026-12-07
-> 2026 was the make-or-break year for foldable phones The Verge Where are all of the iPhone Duos? AppleInsider Apple’s First Folding iPhone Is an “Insane, Imperfect Device,” Says NYT’s Kevin Roose. That’s Upside for Apple’s 4% Growth Forecast TIKR.com iPhone Duo Six Weeks Later: I…
-
-[Read full article →](https://news.google.com/rss/articles/CBMijwFBVV95cUxQbDE3dGI1bVFiejljMk0tQ3AteWJOZjY0TzRmNk8taVBZc2VqN3RURTFGTWZhdnc1alVMWnJvcER6eF9RbXp3eFhWa2ZBd21OWXRrZE1uYnFELVJ3cXVyZHdpUGRkaEhZcE0zb2dQbTcyTUJhWUYxRjUzazZEenhLb0FJR3QxLXoyckhqQzlLZw?oc=5)
-
----
-
-### 56. Why Your Next Set Of Tires Might Have Bluetooth - Engadget
-
-**Source:** [Google News (Technology)](https://news.google.com/rss/articles/CBMickFVX3lxTFB4c3JrSXEzZkhDdERrdkhEUzl3X2haa2dCV25SRDQzN05mcXNJVm9vXy13bWI3b0FoUTZTS0FyYW9TRDJRdXhfQjFfZUZoZDlCakw0U1RMb0YwZzlIQUNoSi1SQ3Z1NEVvRXhrMlFhQl9sUQ?oc=5) · 2026-12-07
-> Why Your Next Set Of Tires Might Have Bluetooth Engadget Pirelli to Make Its Bluetooth Tires in the U.S. Design and Development Today Cyber Tyre Technology Expands to the US With Pirelli The Buzz - Electric Vehicle News Pirelli's Bluetooth Cyber Tyre allows tyres to talk to your…
-
-[Read full article →](https://news.google.com/rss/articles/CBMickFVX3lxTFB4c3JrSXEzZkhDdERrdkhEUzl3X2haa2dCV25SRDQzN05mcXNJVm9vXy13bWI3b0FoUTZTS0FyYW9TRDJRdXhfQjFfZUZoZDlCakw0U1RMb0YwZzlIQUNoSi1SQ3Z1NEVvRXhrMlFhQl9sUQ?oc=5)
+[Read full article →](https://news.google.com/rss/articles/CBMilAFBVV95cUxNNkNkdW5OQks5WU1yZXQ1Nlhkb3psaFdNZTFlRy1UYUJ6NU1JUVAwem1RUkRpTXlXeHhRY0RYd2xnQXRXczRmdENvcjFFdEdFYjAydkl0SzgxTlZnN21TNkltYVVLQ3pJWDFYcWxZS08tMHN3YnRrbGRUX1E2b3g3VWowX0VESVBsUGFsbFZFM1VJUXhw?oc=5)
 
 ---
 

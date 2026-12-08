@@ -4,43 +4,44 @@ title: "Materials Sector Daily Brief: Top Market News for 2026-12-08"
 date: "2026-12-08"
 sector: "Materials"
 etf: "XLB"
-description: "Today's Materials sector headlines: 8 stories covering nintendo, switch, down, state, department. Free daily market intelligence for investors."
+description: "Today's Materials sector headlines: 9 stories covering xbox, blizzard, after, down, news. Free daily market intelligence for investors."
 keywords: "Materials, XLB, stock market news, sector news, 2026-12-08, market intelligence, investing news"
 og_title: "Materials Daily Brief — 2026-12-08"
-og_description: "8 breaking stories in Materials: Australian Business Confidence Deteriorates as Eco..., Ximen Mining announces up to $1.5M in two private ..., Bitcoin is bottoming. Here's how Mike Khouw is pla..."
+og_description: "9 breaking stories in Materials: Xbox is adding new profile badges for Mythic achie..., Former Blizzard CCO announces closure of Bonfire S..., Famed L.A. soul food chain Roscoe’s House of Chick..."
 permalink: /2026-12-08/materials/
 ---
 
 # Materials Sector Daily Brief
-## 2026-12-08 — 8 Stories
+## 2026-12-08 — 9 Stories
 
-**Today's highlights:** nintendo, switch, down, state, department
-
----
-
-### 1. Australian Business Confidence Deteriorates as Economy Weakens
-
-**Source:** [Bloomberg Markets](https://www.bloomberg.com/news/articles/2026-12-08/australian-business-confidence-deteriorates-as-economy-weakens) · 2026-12-08
-> Australian business sentiment declined in November, weighed down by higher borrowing costs, global uncertainty and price pressures against the backdrop of a weakening economy.
-
-[Read full article →](https://www.bloomberg.com/news/articles/2026-12-08/australian-business-confidence-deteriorates-as-economy-weakens)
+**Today's highlights:** xbox, blizzard, after, down, news
 
 ---
 
-### 2. Ximen Mining announces up to $1.5M in two private placements
+### 1. Xbox is adding new profile badges for Mythic achievements - TrueAchievements
 
-**Source:** [Seeking Alpha (Market News)](https://seekingalpha.com/news/4680170-ximen-mining-announces-up-to-1_5m-in-two-private-placements?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) · 2026-12-07
+**Source:** [Google News (Technology)](https://news.google.com/rss/articles/CBMimwFBVV95cUxNRW1iSy1MTXl5akk4LVljY1FLRmNBWjZLR04wR1g0TEhodV96Z3FnQjhmcHItSzc2S2RUeWV6WWE0OTc4dVFON3JmRnNPcFBnNzVVRFdzUm9ab01MSG83LURPcmZmbHlydmJPMVNHR016RXFDam5yV1hsOFY1SWZTTU8wNWZ5VjE2WkQ3b0pBR0N1alZ0Tl9Cb0VjTQ?oc=5) · 2026-12-08
+> Xbox is adding new profile badges for Mythic achievements TrueAchievements Xbox Is Adding 16 Mythic Tier Badges, And Here's What They All Mean Pure Xbox Xbox Reportedly Rolling Out New Profile Badges for Mythic Achievements TwistedVoxel Xbox quietly adds new Mythic Achievement b…
 
-[Read full article →](https://seekingalpha.com/news/4680170-ximen-mining-announces-up-to-1_5m-in-two-private-placements?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+[Read full article →](https://news.google.com/rss/articles/CBMimwFBVV95cUxNRW1iSy1MTXl5akk4LVljY1FLRmNBWjZLR04wR1g0TEhodV96Z3FnQjhmcHItSzc2S2RUeWV6WWE0OTc4dVFON3JmRnNPcFBnNzVVRFdzUm9ab01MSG83LURPcmZmbHlydmJPMVNHR016RXFDam5yV1hsOFY1SWZTTU8wNWZ5VjE2WkQ3b0pBR0N1alZ0Tl9Cb0VjTQ?oc=5)
 
 ---
 
-### 3. Bitcoin is bottoming. Here's how Mike Khouw is playing it
+### 2. Former Blizzard CCO announces closure of Bonfire Studios as developer runs out of money - GamesIndustry.biz
 
-**Source:** [CNBC Top News](https://www.cnbc.com/2026/12/07/bitcoin-is-bottoming-heres-how-mike-khouw-is-playing-it.html) · 2026-12-07
-> Bitcoin is showing signs of bottoming based on previous drawdowns
+**Source:** [Google News (Technology)](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNakY5VGhfRk54U3hwYnpyOVZJOG4tUnBwZXFOUVozdm51QXRpMGc3ampGTmN6eWkwNThvX2FzbmNvc1IxNW1femtBQTdvZG4wM044dHFrWUdwN0hJalJOZ0NZd3RiUDd5M1M4TFFpVzY5RVBaZHBJSGllNHBURk4tSjRGMFFLOEk4a1FJcHlqbU9nTjB5SXg3WkIyVVBNTlBtTjdUYmFFY2pFSklROHFIVHJaRm1qWXpj?oc=5) · 2026-12-08
+> Former Blizzard CCO announces closure of Bonfire Studios as developer runs out of money GamesIndustry.biz 11 Days After The Early Access Launch Of Its First Game, Arkheron, Bonfire Studios Is Shutting Down Game Informer Week-Old PS5 Game Already Shutting Down, Refunds Coming Yah…
 
-[Read full article →](https://www.cnbc.com/2026/12/07/bitcoin-is-bottoming-heres-how-mike-khouw-is-playing-it.html)
+[Read full article →](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNakY5VGhfRk54U3hwYnpyOVZJOG4tUnBwZXFOUVozdm51QXRpMGc3ampGTmN6eWkwNThvX2FzbmNvc1IxNW1femtBQTdvZG4wM044dHFrWUdwN0hJalJOZ0NZd3RiUDd5M1M4TFFpVzY5RVBaZHBJSGllNHBURk4tSjRGMFFLOEk4a1FJcHlqbU9nTjB5SXg3WkIyVVBNTlBtTjdUYmFFY2pFSklROHFIVHJaRm1qWXpj?oc=5)
+
+---
+
+### 3. Famed L.A. soul food chain Roscoe’s House of Chicken ’N Waffles abruptly closes - The Washington Post
+
+**Source:** [Google News (Business)](https://news.google.com/rss/articles/CBMivwFBVV95cUxNSDA2bUlHLWsyU3dSYUd6RjE1U1hXQ2cxNGhTT0xrMWtSUEhsZDlQMnBiWk1YRzhQOUhCVnRIdmpOTVRwb18tUGhlbnBSdEtwTFEwd3kzY0o1X2kxWnFmM250OHh2VFMxNW5CRmRnS3FmTXY3OVdmR0NPQ2lmUEN2WHVidnBxWDdlV2hLeXQ1ek5rSHZ1S182QTg2cFN1TjdlTzBQOVNDS21KTHNKSkNEYjFrdnh2bHFHd1B3QjlhUQ?oc=5) · 2026-12-08
+> Famed L.A. soul food chain Roscoe’s House of Chicken ’N Waffles abruptly closes The Washington Post Roscoe’s shutdown follows years of money woes and wrongful-death lawsuit in killing of rapper LAist Iconic LA restaurant chain Roscoe's House of Chicken 'N Waffles closes abruptly…
+
+[Read full article →](https://news.google.com/rss/articles/CBMivwFBVV95cUxNSDA2bUlHLWsyU3dSYUd6RjE1U1hXQ2cxNGhTT0xrMWtSUEhsZDlQMnBiWk1YRzhQOUhCVnRIdmpOTVRwb18tUGhlbnBSdEtwTFEwd3kzY0o1X2kxWnFmM250OHh2VFMxNW5CRmRnS3FmTXY3OVdmR0NPQ2lmUEN2WHVidnBxWDdlV2hLeXQ1ek5rSHZ1S182QTg2cFN1TjdlTzBQOVNDS21KTHNKSkNEYjFrdnh2bHFHd1B3QjlhUQ?oc=5)
 
 ---
 
@@ -53,39 +54,48 @@ permalink: /2026-12-08/materials/
 
 ---
 
-### 5. State Department payment tool shuts down after hack, sources say - NBC News
+### 5. Trump officials issue a ban on synthetic kratom but spare plant favored by supplement industry - AP News
 
-**Source:** [Google News (Business)](https://news.google.com/rss/articles/CBMitAFBVV95cUxPamhtakJiRWlxbm5LYmRaMzM1NF9OemJqeXN4Q2ZxRGxyd2dMaHoySlVvU09nMmxsbXV0TXRqU1hoUWRBOUhsWW4wcE1rWTRBdGFuYlhES2ttbWhHdkxDbU9UWFh4bWNmczJFNGhhcFpzMmV0cDhqdVFUT2VuQk0yeG1RdFdDSzU4YWxjdTl0MVJOS2hVVVNCWk1UdVVfVGxBcnhFWVU3QzRxc3Jzb1pLZl9BdFA?oc=5) · 2026-12-07
-> State Department payment tool shuts down after hack, sources say NBC News State Department investigating breach of unclassified system Politico US State Department payment tool 'SHIFTS' breached in hack, NBC News reports Reuters State Department global vendor payment system rema…
+**Source:** [Google News (Business)](https://news.google.com/rss/articles/CBMimAFBVV95cUxQXzVLZnVsTFYxRnVuS0dGTmZZTzMtMUQ0OXQ0ZDJxdk44LTFHSFNCN1NQdEUySV9EYWhtMUxEalYxMW9ua0NmRFNoYTI0LU04cjNHNEx2Ujk2Z1AtQ0tNazJpZTZ5d1lfUTRHcmthaFJQWjhnV3hnc1FkZm1KRlJ0Rk5zcmdfQTMzMnRpY09TMHJjbzJEVzYyQw?oc=5) · 2026-12-07
+> Trump officials issue a ban on synthetic kratom but spare plant favored by supplement industry AP News DOJ, HHS Announce Temporary Schedule I Controls for Enhanced 7-OH and Related Opioids HHS.gov Federal crackdown on 7-OH takes effect Wednesday WRAL Many kratom-derived products…
 
-[Read full article →](https://news.google.com/rss/articles/CBMitAFBVV95cUxPamhtakJiRWlxbm5LYmRaMzM1NF9OemJqeXN4Q2ZxRGxyd2dMaHoySlVvU09nMmxsbXV0TXRqU1hoUWRBOUhsWW4wcE1rWTRBdGFuYlhES2ttbWhHdkxDbU9UWFh4bWNmczJFNGhhcFpzMmV0cDhqdVFUT2VuQk0yeG1RdFdDSzU4YWxjdTl0MVJOS2hVVVNCWk1UdVVfVGxBcnhFWVU3QzRxc3Jzb1pLZl9BdFA?oc=5)
-
----
-
-### 6. Nintendo Officially Reveals Major Switch 2 Holiday Sale - Polygon.com
-
-**Source:** [Google News (Technology)](https://news.google.com/rss/articles/CBMicEFVX3lxTE9BOHdBV1RpeW10a0VCd094N3owN3hsZDJCbThadi16YWtXMWNPckRuMVI4Uy1nSEd2dzVYblZMbWdyVFhaREs2UkM1bEZ1dEhwYkxvS05RUjBnY3VsZWFrdmxrcXBWenhGVXQ1R0ZvTVA?oc=5) · 2026-12-07
-> Nintendo Officially Reveals Major Switch 2 Holiday Sale Polygon.com Unwrap the savings with a limited-time offer on Nintendo Switch 2 + Nintendo Switch Sports Resort bundle Nintendo Nintendo Reveals Its Holiday Deals On Switch 2 Games And Hardware Kotaku Nintendo Discounts Anoth…
-
-[Read full article →](https://news.google.com/rss/articles/CBMicEFVX3lxTE9BOHdBV1RpeW10a0VCd094N3owN3hsZDJCbThadi16YWtXMWNPckRuMVI4Uy1nSEd2dzVYblZMbWdyVFhaREs2UkM1bEZ1dEhwYkxvS05RUjBnY3VsZWFrdmxrcXBWenhGVXQ1R0ZvTVA?oc=5)
+[Read full article →](https://news.google.com/rss/articles/CBMimAFBVV95cUxQXzVLZnVsTFYxRnVuS0dGTmZZTzMtMUQ0OXQ0ZDJxdk44LTFHSFNCN1NQdEUySV9EYWhtMUxEalYxMW9ua0NmRFNoYTI0LU04cjNHNEx2Ujk2Z1AtQ0tNazJpZTZ5d1lfUTRHcmthaFJQWjhnV3hnc1FkZm1KRlJ0Rk5zcmdfQTMzMnRpY09TMHJjbzJEVzYyQw?oc=5)
 
 ---
 
-### 7. The Story Behind Bringing Overwatch’s New Detective Hero To Life - Kotaku
+### 6. Overwatch confirms a collaboration with Bethesda's Fallout series, right in time for the shooter's new robot detective hero - Eurogamer.net
 
-**Source:** [Google News (Technology)](https://news.google.com/rss/articles/CBMingFBVV95cUxOZjQ2VnhISDZIcF9LdEVPSUhEZlFLQmhmMWtFTFFjTm1Kd0dkRVV4X0pvcXYyVXR3SGtfamtEY2czall3VU45d0t5ZlZaMmdwSFVpWGE1czVrVFZmSjc5UGJ3ZEVWVWxSOXBpRF96WEh1VWljNU8taXFOTzRldGF4TVJCNkxLQm1nRUJ6eFlHTm9nTHpja1dDTnhFc1VRUQ?oc=5) · 2026-12-07
-> The Story Behind Bringing Overwatch’s New Detective Hero To Life Kotaku Crack the Case in Overwatch Season 6: Chasing Shadows Blizzard Entertainment Overwatch's Daddy Detective Hudson Might Be Its Most Stylish Hero Yet Polygon.com Overwatch Hudson interview: Team 4 on Hudson’s s…
+**Source:** [Google News (Technology)](https://news.google.com/rss/articles/CBMidEFVX3lxTE03S0RxeElRcW1QdS1WWkZEbkhkeTQ0Yy1HWldYc0FPTzVFTlNnYVpVdnN1VS1RZl90RG9kT1VoZmZzWDF0aGEySGJCQTM2WGRZZ1RMQzU5Um9XTGVKR2V0ek9SQVZTZWpraXlJaVhTVVI5Nmtr?oc=5) · 2026-12-07
+> Overwatch confirms a collaboration with Bethesda's Fallout series, right in time for the shooter's new robot detective hero Eurogamer.net Crack the Case in Overwatch Season 6: Chasing Shadows Blizzard Entertainment The Story Behind Bringing Overwatch’s New Detective Hero To Life…
 
-[Read full article →](https://news.google.com/rss/articles/CBMingFBVV95cUxOZjQ2VnhISDZIcF9LdEVPSUhEZlFLQmhmMWtFTFFjTm1Kd0dkRVV4X0pvcXYyVXR3SGtfamtEY2czall3VU45d0t5ZlZaMmdwSFVpWGE1czVrVFZmSjc5UGJ3ZEVWVWxSOXBpRF96WEh1VWljNU8taXFOTzRldGF4TVJCNkxLQm1nRUJ6eFlHTm9nTHpja1dDTnhFc1VRUQ?oc=5)
+[Read full article →](https://news.google.com/rss/articles/CBMidEFVX3lxTE03S0RxeElRcW1QdS1WWkZEbkhkeTQ0Yy1HWldYc0FPTzVFTlNnYVpVdnN1VS1RZl90RG9kT1VoZmZzWDF0aGEySGJCQTM2WGRZZ1RMQzU5Um9XTGVKR2V0ek9SQVZTZWpraXlJaVhTVVI5Nmtr?oc=5)
 
 ---
 
-### 8. Jane Street Invests an Additional $3 Billion in CoreWeave - Bloomberg.com
+### 7. Xbox’s Blizzard Sets Next BlizzCon Fan Convention for 2028 - Variety
 
-**Source:** [Google News (Business)](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcDlmNVdNU3BJM1M3bmZxVVpqMGVoczBxc010em00c1l4Tnd3MU1FcC1RTHRNV1d1dmFENXFVSm9rZmM4eVFRZTBrU29hSEtESmQyWFRacEY0c0JOOWk2QmppdFB0VXE5SGRPdkFPckpxRG5La29iN0pOVXZqWFF5NmliU2V4ZEFCX1hjY19IRUJCbXhYM21HSWRZMkVEVEN3alZtWW5CZ1p2OTQ?oc=5) · 2026-12-07
-> Jane Street Invests an Additional $3 Billion in CoreWeave Bloomberg.com CoreWeave Secures Financing to Fund Backlog Through 2027 WSJ CoreWeave CFO Nitin Agrawal Says ‘We’ve Spent Years Developing and Proving This Model.’ The Stock Is Down 3% After a $3 Billion Share Offering, an…
+**Source:** [Google News (Technology)](https://news.google.com/rss/articles/CBMikwFBVV95cUxNT0g2R21hWW1BYlUtRHVHalg0Q2lsVTJGTGhtalpXenJCSmVROHM4NE5nWTlRWTJEdXMycmxOcHc4ZnhodnhGSmpySWppU0ZCSy15N0pzci1TbE1zclJScGJJc3ZXUTBQd1VfTVU0TkdDbXRzOXhVeE5EMzFTZXItYW83LW1TR0hNUkVOdjBDYW1hY00?oc=5) · 2026-12-07
+> Xbox’s Blizzard Sets Next BlizzCon Fan Convention for 2028 Variety Celebrating 2026: Thank You for an Incredible Year Blizzard News BlizzCon Skipping 2027, Blizzard Announces Insider Gaming Blizzard Announces BlizzCon 2028 XBOX Wire Blizzard skips 2027 as BlizzCon officially loc…
 
-[Read full article →](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcDlmNVdNU3BJM1M3bmZxVVpqMGVoczBxc010em00c1l4Tnd3MU1FcC1RTHRNV1d1dmFENXFVSm9rZmM4eVFRZTBrU29hSEtESmQyWFRacEY0c0JOOWk2QmppdFB0VXE5SGRPdkFPckpxRG5La29iN0pOVXZqWFF5NmliU2V4ZEFCX1hjY19IRUJCbXhYM21HSWRZMkVEVEN3alZtWW5CZ1p2OTQ?oc=5)
+[Read full article →](https://news.google.com/rss/articles/CBMikwFBVV95cUxNT0g2R21hWW1BYlUtRHVHalg0Q2lsVTJGTGhtalpXenJCSmVROHM4NE5nWTlRWTJEdXMycmxOcHc4ZnhodnhGSmpySWppU0ZCSy15N0pzci1TbE1zclJScGJJc3ZXUTBQd1VfTVU0TkdDbXRzOXhVeE5EMzFTZXItYW83LW1TR0hNUkVOdjBDYW1hY00?oc=5)
+
+---
+
+### 8. Popeyes employee shot to death after drive-thru argument - FOX 5 Atlanta
+
+**Source:** [Google News (Business)](https://news.google.com/rss/articles/CBMijwFBVV95cUxQU3hzVmNzOHU5b1lKVUU2dkcyNGdQQVNfTEw1SUd4dVVfdzd5bWNSSHpjdHZfQ3p0UkNQcWZmTC1SMVBqQkNzT2hLN3NMNncxRk1yZHRET1pmeHRFeFpJc1dkSFoxLW5TOXVJeWJFcGdramtrUW1ma2liNWF3ZDduQ1MwbG5kcVB5ZmFTOTdJUdIBlAFBVV95cUxNMlB6Q3JNenlELW83YnFPek5lV2UyNTVYenBJLVJIN3pOV2JkX1kweVR5bU1pWmN0VXlmUWlyRExsdXVnSnl6cmFFQVdvdFNMRnlteWxrbjFsbG9LN3A1WXJtODlUcGRtYmpDbzloWnh1ck0wN0lNOWt0UkV2T3RGOEJoUElxNmhCSkJfRTJCeklnXzcx?oc=5) · 2026-12-07
+> Popeyes employee shot to death after drive-thru argument FOX 5 Atlanta Argument over extra sauce led to deadly DeKalb Popeyes shooting FOX 5 Atlanta Grandmother working Popeyes drive-thru shot, killed by customer 11Alive.com Popeyes employee fatally shot after argument at drive-…
+
+[Read full article →](https://news.google.com/rss/articles/CBMijwFBVV95cUxQU3hzVmNzOHU5b1lKVUU2dkcyNGdQQVNfTEw1SUd4dVVfdzd5bWNSSHpjdHZfQ3p0UkNQcWZmTC1SMVBqQkNzT2hLN3NMNncxRk1yZHRET1pmeHRFeFpJc1dkSFoxLW5TOXVJeWJFcGdramtrUW1ma2liNWF3ZDduQ1MwbG5kcVB5ZmFTOTdJUdIBlAFBVV95cUxNMlB6Q3JNenlELW83YnFPek5lV2UyNTVYenBJLVJIN3pOV2JkX1kweVR5bU1pWmN0VXlmUWlyRExsdXVnSnl6cmFFQVdvdFNMRnlteWxrbjFsbG9LN3A1WXJtODlUcGRtYmpDbzloWnh1ck0wN0lNOWt0UkV2T3RGOEJoUElxNmhCSkJfRTJCeklnXzcx?oc=5)
+
+---
+
+### 9. Fortnite’s Tim Sweeney Doubles Down On AI Amid Player Backlash - Forbes
+
+**Source:** [Google News (Technology)](https://news.google.com/rss/articles/CBMisgFBVV95cUxNdFRpQWpXUkhTb3hsRDcwdGt4WGNsTk52SHVaUlo5ZV9XY056S0lUV3p0cVdCcDFyOXRwMzlacHZqc0lJNTlFY3FKS09YMTBIREpiUkNXeVQ1Wktpbi1hblAwQ2MzS0d5Q0tYWTBQX3VMVVFwZTJucDRIX0FSNGUyMUxYemZmdUNkOHZsVmk4RTFBWmZsQUhwX3U1cVRhZWtGUmYyLW1vNDA4QmtjbzNuX3NR?oc=5) · 2026-12-07
+> Fortnite’s Tim Sweeney Doubles Down On AI Amid Player Backlash Forbes Fortnite Dev Sundays Return as Epic Seeks FPS-Mode and Infinite Feedback from Players Beebom Epic Games Boss Shuts Down Talk of Halting AI Use After Fortnite Infinite Backlash Polygon.com Fortnite Fans Call fo…
+
+[Read full article →](https://news.google.com/rss/articles/CBMisgFBVV95cUxNdFRpQWpXUkhTb3hsRDcwdGt4WGNsTk52SHVaUlo5ZV9XY056S0lUV3p0cVdCcDFyOXRwMzlacHZqc0lJNTlFY3FKS09YMTBIREpiUkNXeVQ1Wktpbi1hblAwQ2MzS0d5Q0tYWTBQX3VMVVFwZTJucDRIX0FSNGUyMUxYemZmdUNkOHZsVmk4RTFBWmZsQUhwX3U1cVRhZWtGUmYyLW1vNDA4QmtjbzNuX3NR?oc=5)
 
 ---
 

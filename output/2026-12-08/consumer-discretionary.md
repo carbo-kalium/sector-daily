@@ -4,44 +4,62 @@ title: "Consumer Discretionary Sector Daily Brief: Top Market News for 2026-12-0
 date: "2026-12-08"
 sector: "Consumer Discretionary"
 etf: "XLY"
-description: "Today's Consumer Discretionary sector headlines: 3 stories covering bezos, blue, origin, stock, introducing. Free daily market intelligence for investors."
+description: "Today's Consumer Discretionary sector headlines: 5 stories covering kindle, justin, bieber, author, books. Free daily market intelligence for investors."
 keywords: "Consumer Discretionary, XLY, stock market news, sector news, 2026-12-08, market intelligence, investing news"
 og_title: "Consumer Discretionary Daily Brief — 2026-12-08"
-og_description: "3 breaking stories in Consumer Discretionary: Bezos' Blue Origin valued at roughly $140 billion ..., Introducing: The Arken Parabellum — A Titanium GMT..., Stock trading is moving toward 24/7. Here are the ..."
+og_description: "5 breaking stories in Consumer Discretionary: M&S to boost non-executive pay to help directors b..., Tesla under pressure to find new growth driver as ..., Lula needs to do much more to save the Brazilian A..."
 permalink: /2026-12-08/consumer-discretionary/
 ---
 
 # Consumer Discretionary Sector Daily Brief
-## 2026-12-08 — 3 Stories
+## 2026-12-08 — 5 Stories
 
-**Today's highlights:** bezos, blue, origin, stock, introducing
-
----
-
-### 1. Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round
-
-**Source:** [CNBC Top News](https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html) · 2026-12-07
-> Jeff Bezos, who founded Blue Origin in 2000, has historically funded the company via sales of his Amazon stock.
-
-[Read full article →](https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html)
+**Today's highlights:** kindle, justin, bieber, author, books
 
 ---
 
-### 2. Introducing: The Arken Parabellum — A Titanium GMT Built To Be Prepared - Fratello Watches
+### 1. M&S to boost non-executive pay to help directors buy more shares
 
-**Source:** [Google News (Technology)](https://news.google.com/rss/articles/CBMiowFBVV95cUxPSXFFMzJ5WnVORjFUU2x1alNRUndyWHVxRWVKazcwZEwtV3plRnVNUGFpZ29CTWlwY3VkVkVGNkRCTEVmNDNaMmFzcW5ncW1zOFpVOGtqSEQ5MGtmdVd1ZUlTQkNQWWZNZDlsWHBmZ2xWMDVNNkNiVVVYNXZPSkM1ZTh2dFBBRzhaSDI2aXhpbXFNZS1SdzJha3o4a2w5MllobXhj?oc=5) · 2026-12-07
-> Introducing: The Arken Parabellum — A Titanium GMT Built To Be Prepared Fratello Watches
+**Source:** [Financial Times Markets](https://www.ft.com/content/9076931b-263b-48d6-9778-e56b5c2f59a9?syn-25a6b1a6=1) · 2026-12-08
+> Retailer’s move comes amid broader debate about boardroom remuneration
 
-[Read full article →](https://news.google.com/rss/articles/CBMiowFBVV95cUxPSXFFMzJ5WnVORjFUU2x1alNRUndyWHVxRWVKazcwZEwtV3plRnVNUGFpZ29CTWlwY3VkVkVGNkRCTEVmNDNaMmFzcW5ncW1zOFpVOGtqSEQ5MGtmdVd1ZUlTQkNQWWZNZDlsWHBmZ2xWMDVNNkNiVVVYNXZPSkM1ZTh2dFBBRzhaSDI2aXhpbXFNZS1SdzJha3o4a2w5MllobXhj?oc=5)
+[Read full article →](https://www.ft.com/content/9076931b-263b-48d6-9778-e56b5c2f59a9?syn-25a6b1a6=1)
 
 ---
 
-### 3. Stock trading is moving toward 24/7. Here are the risks for retail investors
+### 2. Tesla under pressure to find new growth driver as SpaceX merger talks hit wall
 
-**Source:** [CNBC Top News](https://www.cnbc.com/2026/12/07/23-5-stock-trading-risks-retail-investors.html) · 2026-12-07
-> Retail traders who want the option to trade around the clock are a step closer to seeing that become a reality.
+**Source:** [CNBC Top News](https://www.cnbc.com/2026/12/07/tesla-under-pressure-to-find-growth-with-spacex-merger-talks-on-ice.html) · 2026-12-07
+> With a SpaceX merger off the table at least for now, Tesla investors need other reasons to buy Elon Musk's automaker.
 
-[Read full article →](https://www.cnbc.com/2026/12/07/23-5-stock-trading-risks-retail-investors.html)
+[Read full article →](https://www.cnbc.com/2026/12/07/tesla-under-pressure-to-find-growth-with-spacex-merger-talks-on-ice.html)
+
+---
+
+### 3. Lula needs to do much more to save the Brazilian Amazon
+
+**Source:** [Financial Times Markets](https://www.ft.com/content/8ab3d901-fc07-4932-beac-461e5328a607) · 2026-12-07
+> He may have reversed some damage done by Bolsonaro but will need to act more aggressively to face down a hostile Congress
+
+[Read full article →](https://www.ft.com/content/8ab3d901-fc07-4932-beac-461e5328a607)
+
+---
+
+### 4. Kindle books are getting their own version of a director’s commentary with ‘Author Notes’ - TechCrunch
+
+**Source:** [Google News (Technology)](https://news.google.com/rss/articles/CBMivgFBVV95cUxQNFBDS1haWi1jcmQzYzhxcmhOUXhXRmNhWHBrMVdFQVBpUG5Dd0J6b2s4SG5ZV25hVU9RRV9JeVUzaF84aDg0dXpxaVQ4aE5NOXlsNFl5THQ5TzlwSW9XRnBDNE5abUt4VFFUNUZobE5NLU5IYk1JMjJSWVRyeXV0UGZ3U0M3SjdYdWlveHZsWVBpcGY5NHhfY1dPQUNNNl9VSkJybjUtYkJueVhUcjRKaGVQV2N2Smh0V1AzaVdR?oc=5) · 2026-12-07
+> Kindle books are getting their own version of a director’s commentary with ‘Author Notes’ TechCrunch Kindle books are getting author commentaries The Verge Amazon Is Beta Testing Author Notes In The Kindle App Engadget The best new Kindle feature is only available on iOS Pocket-…
+
+[Read full article →](https://news.google.com/rss/articles/CBMivgFBVV95cUxQNFBDS1haWi1jcmQzYzhxcmhOUXhXRmNhWHBrMVdFQVBpUG5Dd0J6b2s4SG5ZV25hVU9RRV9JeVUzaF84aDg0dXpxaVQ4aE5NOXlsNFl5THQ5TzlwSW9XRnBDNE5abUt4VFFUNUZobE5NLU5IYk1JMjJSWVRyeXV0UGZ3U0M3SjdYdWlveHZsWVBpcGY5NHhfY1dPQUNNNl9VSkJybjUtYkJueVhUcjRKaGVQV2N2Smh0V1AzaVdR?oc=5)
+
+---
+
+### 5. Justin Bieber Fans Roasted for Fighting Over SKYLRK Earbuds at Target - TMZ
+
+**Source:** [Google News (Technology)](https://news.google.com/rss/articles/CBMilgFBVV95cUxOUWRTYWJSOWlkSk9MaUUtRWFab0oySHcyeHBJVTNOTWJKell0S19qTGxGVDB1UW1ScDI3TVZZdGlmUnQzV2xFMFU5dzY0dlhteGRtTHo0R2VMTTFnNThWR3pQZ2d1dzRlR05tOFkzWmpmOXplNjAtNTBLNEI0SFoyZ0J5WUt2ZWpOd1VvOU9vdWFmNXJoYUE?oc=5) · 2026-12-07
+> Justin Bieber Fans Roasted for Fighting Over SKYLRK Earbuds at Target TMZ Justin Bieber fans rush San Antonio Target in viral 'stampede' MySA Justin Bieber Previewed Unreleased Music at His SKYLRK Audio Launch Party Hypebeast Grown Adults Are Brawling over Justin Bieber's Headph…
+
+[Read full article →](https://news.google.com/rss/articles/CBMilgFBVV95cUxOUWRTYWJSOWlkSk9MaUUtRWFab0oySHcyeHBJVTNOTWJKell0S19qTGxGVDB1UW1ScDI3TVZZdGlmUnQzV2xFMFU5dzY0dlhteGRtTHo0R2VMTTFnNThWR3pQZ2d1dzRlR05tOFkzWmpmOXplNjAtNTBLNEI0SFoyZ0J5WUt2ZWpOd1VvOU9vdWFmNXJoYUE?oc=5)
 
 ---
 
