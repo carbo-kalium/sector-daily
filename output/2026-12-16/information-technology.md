@@ -4,55 +4,138 @@ title: "Information Technology Sector Daily Brief: Top Market News for 2026-12-1
 date: "2026-12-16"
 sector: "Information Technology"
 etf: "XLK"
-description: "Today's Information Technology sector headlines: 41 stories covering nvidia, stock, huang, year, more. Free daily market intelligence for investors."
+description: "Today's Information Technology sector headlines: 38 stories covering cyera, billion, until, dawn, your. Free daily market intelligence for investors."
 keywords: "Information Technology, XLK, stock market news, sector news, 2026-12-16, market intelligence, investing news"
 og_title: "Information Technology Daily Brief — 2026-12-16"
-og_description: "41 breaking stories in Information Technology: Stock futures fall as S&P 500 teeters on brink of ..., Nvidia CEO Huang acknowledged more affairs with fo..., Taiwan Fund declares $18.2429 dividend"
+og_description: "38 breaking stories in Information Technology: Trump on Nvidia and Jensen Huang: 'I don't want to..., Security Startup Cyera Is Now Worth $20 Billion, M..., Rockstar Releases GTA 6's NSFW Real Dimez Song Wit..."
 permalink: /2026-12-16/information-technology/
 ---
 
 # Information Technology Sector Daily Brief
-## 2026-12-16 — 41 Stories
+## 2026-12-16 — 38 Stories
 
-**Today's highlights:** nvidia, stock, huang, year, more
-
----
-
-### 1. Stock futures fall as S&P 500 teeters on brink of losing gains for 2026: Live updates - CNBC
-
-**Source:** [Google News (Business)](https://news.google.com/rss/articles/CBMid0FVX3lxTE85QmZ5UG5odVdWMHRzb2c4SEJJYXdBRVJoazhpZWtYcmpmLXFHS2pmTm56TExBWW82YzIzZ3lwVHpseFVINktRYXlZWHZ6SjA0LU9ZeXhIdnV6RHZiU2h5dDFUSUYwTEpwYU5uZmo2WmdDSmhjaUx30gF8QVVfeXFMTkJJeW5kS282dU1ZQzFYUVJfdWxjUTNBTE9uVGdfeVFBc0d6Z3Q3VDduMC0xakJSYUp4LU1GNk1aUE1VTVZ1Z1FILUNEWEREelo0Q1FwZXB3cFR6YVZjVVdjVnZyR3ZDX0hlRXVmZGY1T0RNZlhiV1lKXzlZYQ?oc=5) · 2026-12-16
-> Stock futures fall as S&P 500 teeters on brink of losing gains for 2026: Live updates CNBC The Dow just wiped out its 2026 gains CNN Oracle jumps but US stocks close down as energy shares weigh Reuters The S&P 500 is having its fourth-worst start to December since 1950, but hist…
-
-[Read full article →](https://news.google.com/rss/articles/CBMid0FVX3lxTE85QmZ5UG5odVdWMHRzb2c4SEJJYXdBRVJoazhpZWtYcmpmLXFHS2pmTm56TExBWW82YzIzZ3lwVHpseFVINktRYXlZWHZ6SjA0LU9ZeXhIdnV6RHZiU2h5dDFUSUYwTEpwYU5uZmo2WmdDSmhjaUx30gF8QVVfeXFMTkJJeW5kS282dU1ZQzFYUVJfdWxjUTNBTE9uVGdfeVFBc0d6Z3Q3VDduMC0xakJSYUp4LU1GNk1aUE1VTVZ1Z1FILUNEWEREelo0Q1FwZXB3cFR6YVZjVVdjVnZyR3ZDX0hlRXVmZGY1T0RNZlhiV1lKXzlZYQ?oc=5)
+**Today's highlights:** cyera, billion, until, dawn, your
 
 ---
 
-### 2. Nvidia CEO Huang acknowledged more affairs with foreigners, sources say - Reuters
+### 1. Trump on Nvidia and Jensen Huang: 'I don't want to preside over a depression' - Yahoo Finance
 
-**Source:** [Google News (Business)](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeElQTy1xX1c2RFNwR3JmYVZfZDhWSzI5c09mX0RtanNMUGF6R0d1aG1wdmNORzZRa3ZhdFlYcmF3dXhGQlBERmhmQ2VvWm1lRVpyUm1DYi0yZGVLZjRDNmlnbjhEal96MFQxNHd0bl9WaWxaQWpSNFFwRnZuMDd2V0ltWXZjUWN5UXhEZmw2c21TZHpLcGZwcHh2dWFoVko2a20xSU5vNGFIRG90NHJYcFk5UFB4UzNaSUVfZm1JTTlpZw?oc=5) · 2026-12-16
-> Nvidia CEO Huang acknowledged more affairs with foreigners, sources say Reuters Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns The New York Times Capitol Hill Now Has Trump Administration in Its Sights Over Nvidia WSJ Nvidia boss Jensen Huang…
+**Source:** [Google News (Business)](https://news.google.com/rss/articles/CBMiygFBVV95cUxNdkgzMDYwMTRQOHIwS2hMdzRkeVFSRVhpeGZJMVN6dWFTakZNU0RLckc0dlRHV05kMF9YVXB3eFJ4dmpqVVlqNF95Y3QyUE45S3lLOWw4TnNjOFRTd1JXajgwbTJETnNYU05FNzZtTzlkOEJfQVRYRXBndDNJV21QRmpfM2VuMDJSR0pvaWxXa3J3ZzVpaEROYTA4anFTNzBOZWFyeTgxbXpyTnFpN2JPbUJWOWU0ZC16eThzcEhGNTNYNERqVDg4NUtn?oc=5) · 2026-12-16
+> Trump on Nvidia and Jensen Huang: 'I don't want to preside over a depression' Yahoo Finance G20 World Leaders Summit in Florida: Day 2 Live Coverage Bloomberg.com Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang CNBC Trump said Jensen Huang has the rig…
 
-[Read full article →](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeElQTy1xX1c2RFNwR3JmYVZfZDhWSzI5c09mX0RtanNMUGF6R0d1aG1wdmNORzZRa3ZhdFlYcmF3dXhGQlBERmhmQ2VvWm1lRVpyUm1DYi0yZGVLZjRDNmlnbjhEal96MFQxNHd0bl9WaWxaQWpSNFFwRnZuMDd2V0ltWXZjUWN5UXhEZmw2c21TZHpLcGZwcHh2dWFoVko2a20xSU5vNGFIRG90NHJYcFk5UFB4UzNaSUVfZm1JTTlpZw?oc=5)
-
----
-
-### 3. Taiwan Fund declares $18.2429 dividend
-
-**Source:** [Seeking Alpha (Market News)](https://seekingalpha.com/news/4683104-taiwan-fund-declares-18_2429-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) · 2026-12-16
-
-[Read full article →](https://seekingalpha.com/news/4683104-taiwan-fund-declares-18_2429-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+[Read full article →](https://news.google.com/rss/articles/CBMiygFBVV95cUxNdkgzMDYwMTRQOHIwS2hMdzRkeVFSRVhpeGZJMVN6dWFTakZNU0RLckc0dlRHV05kMF9YVXB3eFJ4dmpqVVlqNF95Y3QyUE45S3lLOWw4TnNjOFRTd1JXajgwbTJETnNYU05FNzZtTzlkOEJfQVRYRXBndDNJV21QRmpfM2VuMDJSR0pvaWxXa3J3ZzVpaEROYTA4anFTNzBOZWFyeTgxbXpyTnFpN2JPbUJWOWU0ZC16eThzcEhGNTNYNERqVDg4NUtn?oc=5)
 
 ---
 
-### 4. Trump says Nvidia’s Jensen Huang is 10 years ahead of rivals, warns against pushing him toward China
+### 2. Security Startup Cyera Is Now Worth $20 Billion, Making Its Founders Billionaires - Forbes
 
-**Source:** [Seeking Alpha (Market News)](https://seekingalpha.com/news/4683098-trump-says-nvidias-jensen-huang-is-10-years-ahead-of-rivals-warns-against-pushing-him-toward-china?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) · 2026-12-16
+**Source:** [Google News (Business)](https://news.google.com/rss/articles/CBMiugFBVV95cUxNOTBKcmpueU1DUWhDaXVreDFwZ3BZdXFKdk4teDQ5aFpIOW5DLTYtbDRENlR6SVlna1hPUmdnVlpqazFmUGZzSVNlSXRhaEdSZ2ZVSFVOUlV6ZmxrcVlnbFFENG1hTzNjZzFsNW01bFlySFBSYy1zSkxleXQwSHhHa0R4dVdqQmdnY3ptM2NFZTVtbmVHSUVfLXpRd0Y5d3I0LW9SaWdZaFNfY19TZGFYZi1qMU9ZSVVld3c?oc=5) · 2026-12-16
+> Security Startup Cyera Is Now Worth $20 Billion, Making Its Founders Billionaires Forbes Cyera raises $1 billion at $20 billion valuation, bringing 2026 funding to $2.4 billion CTech Cyera, a cybersecurity startup focused on agent safety, raises $1B TechCrunch Cyera hits $20 bil…
 
-[Read full article →](https://seekingalpha.com/news/4683098-trump-says-nvidias-jensen-huang-is-10-years-ahead-of-rivals-warns-against-pushing-him-toward-china?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+[Read full article →](https://news.google.com/rss/articles/CBMiugFBVV95cUxNOTBKcmpueU1DUWhDaXVreDFwZ3BZdXFKdk4teDQ5aFpIOW5DLTYtbDRENlR6SVlna1hPUmdnVlpqazFmUGZzSVNlSXRhaEdSZ2ZVSFVOUlV6ZmxrcVlnbFFENG1hTzNjZzFsNW01bFlySFBSYy1zSkxleXQwSHhHa0R4dVdqQmdnY3ptM2NFZTVtbmVHSUVfLXpRd0Y5d3I0LW9SaWdZaFNfY19TZGFYZi1qMU9ZSVVld3c?oc=5)
 
 ---
 
-### 5. Investors hunt for bonds poised to benefit from 2027 rate cuts
+### 3. Rockstar Releases GTA 6's NSFW Real Dimez Song With a Fun Easter Egg That Makes One Version of the Lyrics Official Canon - IGN
+
+**Source:** [Google News (Technology)](https://news.google.com/rss/articles/CBMijAFBVV95cUxPeUlZWVJnU2pMbWg4RmZuUjNnQjczd29QLUVqeVlyNllPYjBFazVmdzR2YjZ2a25IdVE5SVBnWW1MMk8zcE1QSXFjQVFXcE4yd052ZTZVbFVfaWtwcEM5UWQ5d2E0ZTNFQlFvTW1sbDlNQXdSRHJvQkRXRGxjWjBjWjZfY0hyQ0staFE3TA?oc=5) · 2026-12-16
+> Rockstar Releases GTA 6's NSFW Real Dimez Song With a Fun Easter Egg That Makes One Version of the Lyrics Official Canon IGN GTA 6’s Real Dimez track lands on Apple Music, and its credits name Jason Duval as lyricist eGamers.io GTA 6 Real Dimez Song Gets Official Release With a…
+
+[Read full article →](https://news.google.com/rss/articles/CBMijAFBVV95cUxPeUlZWVJnU2pMbWg4RmZuUjNnQjczd29QLUVqeVlyNllPYjBFazVmdzR2YjZ2a25IdVE5SVBnWW1MMk8zcE1QSXFjQVFXcE4yd052ZTZVbFVfaWtwcEM5UWQ5d2E0ZTNFQlFvTW1sbDlNQXdSRHJvQkRXRGxjWjBjWjZfY0hyQ0staFE3TA?oc=5)
+
+---
+
+### 4. Until Dawn 2 isn't going to run at 60fps even on PS5 Pro, though it should at least look better - Eurogamer.net
+
+**Source:** [Google News (Technology)](https://news.google.com/rss/articles/CBMifEFVX3lxTE5FamtUeTRUckQ2bUI0dzhSMjc4RXAxSjdvcnNwTlRIUnlVNVdhMDFtLWxDckwzcHNQeUZfMjdjT1Y0N1hLWk9DTFA5VnVzczh4NkFGNm5XdmVLbzRxZjR2dEVBd1Z4NzVwckhBblI5c25nZVpNaXJxVm5JM3k?oc=5) · 2026-12-16
+> Until Dawn 2 isn't going to run at 60fps even on PS5 Pro, though it should at least look better Eurogamer.net Until Dawn 2 Is a 30fps-Only Game on Base PS5 and PS5 Pro Push Square The music of Until Dawn 2: composer revealed, soundtrack detailed PlayStation.Blog Until Dawn 2 dit…
+
+[Read full article →](https://news.google.com/rss/articles/CBMifEFVX3lxTE5FamtUeTRUckQ2bUI0dzhSMjc4RXAxSjdvcnNwTlRIUnlVNVdhMDFtLWxDckwzcHNQeUZfMjdjT1Y0N1hLWk9DTFA5VnVzczh4NkFGNm5XdmVLbzRxZjR2dEVBd1Z4NzVwckhBblI5c25nZVpNaXJxVm5JM3k?oc=5)
+
+---
+
+### 5. Congress let a hemp ban take effect. Now businesses are paying the price - The Hill
+
+**Source:** [Google News (Business)](https://news.google.com/rss/articles/CBMie0FVX3lxTFBiRzNDSFltTHJkMy1BWHZaekJtWktiYUdfamYyLVMzX1hPMTQzT0RwOFp6bmpyMEphNVVkS1g0MTB1YVIxTmpLSmRPQWJjYVBnWUpjbG82c1FrQS1FV2YybC1WNFpjSlk4RVN1WldtdEhEQXFGb3o2NnRfUQ?oc=5) · 2026-12-16
+> Congress let a hemp ban take effect. Now businesses are paying the price The Hill ‘Overnight, you’re a felon.’ Federal hemp THC ban upends small businesses CNN Your favorite THC drink disappeared from Maine shelves. Now what? The Portland Press Herald How the new US hemp ban wil…
+
+[Read full article →](https://news.google.com/rss/articles/CBMie0FVX3lxTFBiRzNDSFltTHJkMy1BWHZaekJtWktiYUdfamYyLVMzX1hPMTQzT0RwOFp6bmpyMEphNVVkS1g0MTB1YVIxTmpLSmRPQWJjYVBnWUpjbG82c1FrQS1FV2YybC1WNFpjSlk4RVN1WldtdEhEQXFGb3o2NnRfUQ?oc=5)
+
+---
+
+### 6. Microsoft fixes Windows Hello issues caused by December updates - BleepingComputer
+
+**Source:** [Google News (Technology)](https://news.google.com/rss/articles/CBMisgFBVV95cUxOZTc2dk8zT240R2p4MmhkeGxEU0NEa01VdkR4TGNqbFNadnRlUDh3MTUzRlpQdEpFT051QWxXbkNtcWl5dExLRHN0TnJjdlRFdS1vajFnTGNZVks0YXNLemkweXZzcy1PREF3N2NLR3FLSm44UjhfSkYyOEpBQlEwODJfOWRPSkhqbXhZWW9JTDBzbFN0WWx5cExQVjJySHhvVC1UcXBqMk80blh0OFBmVW1R0gG3AUFVX3lxTE5tM2owM01MdUo5VlhNbVZxZHp4LUk3b0NnbjJwbEFWZ1F0T0hsay1rek9yNkxyRksxcUhvdE9ick9EczQzdEVTVlR0NlZrb1ZXTVZWbFdTTUs1YVgyYkVZRHRaRC1kODRXM3QyUDF5WnZyR3diUExCMEx5LXZ4eDk1LWtOV3lrZkZfNndyeVRuMjN6d19Eal9ndUZEckJyZTV1RW9BSUx2Yklxd2x6N0NXRmRITXduTQ?oc=5) · 2026-12-16
+> Microsoft fixes Windows Hello issues caused by December updates BleepingComputer If your latest Windows 11 update failed, here’s why – and what to do next ZDNET Microsoft hotpatches a hotpatch again The Register Windows 11 December Security Update May Fail at 99% TechRepublic Wi…
+
+[Read full article →](https://news.google.com/rss/articles/CBMisgFBVV95cUxOZTc2dk8zT240R2p4MmhkeGxEU0NEa01VdkR4TGNqbFNadnRlUDh3MTUzRlpQdEpFT051QWxXbkNtcWl5dExLRHN0TnJjdlRFdS1vajFnTGNZVks0YXNLemkweXZzcy1PREF3N2NLR3FLSm44UjhfSkYyOEpBQlEwODJfOWRPSkhqbXhZWW9JTDBzbFN0WWx5cExQVjJySHhvVC1UcXBqMk80blh0OFBmVW1R0gG3AUFVX3lxTE5tM2owM01MdUo5VlhNbVZxZHp4LUk3b0NnbjJwbEFWZ1F0T0hsay1rek9yNkxyRksxcUhvdE9ick9EczQzdEVTVlR0NlZrb1ZXTVZWbFdTTUs1YVgyYkVZRHRaRC1kODRXM3QyUDF5WnZyR3diUExCMEx5LXZ4eDk1LWtOV3lrZkZfNndyeVRuMjN6d19Eal9ndUZEckJyZTV1RW9BSUx2Yklxd2x6N0NXRmRITXduTQ?oc=5)
+
+---
+
+### 7. Allstate investigates AI-driven cyberattacks, sees no material financial impact - Reuters
+
+**Source:** [Google News (Business)](https://news.google.com/rss/articles/CBMiywFBVV95cUxOaG1IOFpQTmhZS25Nb28zMGJfY24yQ0lFWklZN1A0ZXBxOHVhc05Yem5sSm9iTWhwczlrdFM5MGw0Z2p4cTV0T0ZvNFBYNHJHNTBvb2hhRHlmVjdGa3pIYmdKcHFuR25kOGtvWGlZVjJBSk9PT0F5ZE03cGw3Z1ZtNnpsSmtTeXhFS3J3aFg5bFo4Z3h5QTZjOGF0WG53Um9nVFg0aXp5cWpNV21XT2w4cjhPLTZIM1dEZDFkeDhNd09vUGFGd0lIdHgxbw?oc=5) · 2026-12-16
+> Allstate investigates AI-driven cyberattacks, sees no material financial impact Reuters Allstate Discloses Suspected AI-Driven Cyberattacks Behind Weeks Of Service Outages Forbes Allstate blames technology outage on AI cyberattack Crain's Chicago Business Allstate Says It Suffer…
+
+[Read full article →](https://news.google.com/rss/articles/CBMiywFBVV95cUxOaG1IOFpQTmhZS25Nb28zMGJfY24yQ0lFWklZN1A0ZXBxOHVhc05Yem5sSm9iTWhwczlrdFM5MGw0Z2p4cTV0T0ZvNFBYNHJHNTBvb2hhRHlmVjdGa3pIYmdKcHFuR25kOGtvWGlZVjJBSk9PT0F5ZE03cGw3Z1ZtNnpsSmtTeXhFS3J3aFg5bFo4Z3h5QTZjOGF0WG53Um9nVFg0aXp5cWpNV21XT2w4cjhPLTZIM1dEZDFkeDhNd09vUGFGd0lIdHgxbw?oc=5)
+
+---
+
+### 8. How Hackers Are Stealing Your Deepest Secrets - The New York Times
+
+**Source:** [Google News (Business)](https://news.google.com/rss/articles/CBMihwFBVV95cUxOQzM3UGFweVpsRDRmbUxPY0RzQmZONXdVX0VWZWQ2VEp3OGtTUGt6WEh4aTFFMUlEekc5enVOaGU4US1vWUMtd1pnVU5WY2NYMUVLa0pWUU1wZ1VvM0JiQjY5X0xKNzIwYzVkbVBaY1FVcGRaUkpKWnR5WTd3R29XT3ppaDc0UU0?oc=5) · 2026-12-16
+> How Hackers Are Stealing Your Deepest Secrets The New York Times OPINION: Time to rethink relationship with IT: Data can only leak if it is online Japan Wire by Kyodo News Some Hackers Are Stealing Data Now to Unlock It Later. Companies Are Rethinking How to Keep It Safe Unite.AI
+
+[Read full article →](https://news.google.com/rss/articles/CBMihwFBVV95cUxOQzM3UGFweVpsRDRmbUxPY0RzQmZONXdVX0VWZWQ2VEp3OGtTUGt6WEh4aTFFMUlEekc5enVOaGU4US1vWUMtd1pnVU5WY2NYMUVLa0pWUU1wZ1VvM0JiQjY5X0xKNzIwYzVkbVBaY1FVcGRaUkpKWnR5WTd3R29XT3ppaDc0UU0?oc=5)
+
+---
+
+### 9. Claude found a possible dwarf planet in hours. Can scientists keep up with what AI discovers? - Business Insider
+
+**Source:** [Google News (Technology)](https://news.google.com/rss/articles/CBMimAFBVV95cUxNMWZ1NUlTVUswdm80WVlrd002M2RiRDB4M0RGN1pWc1lJMWZrbHJWU1pwNGxUYVJSVkZTeVZZSHJIR3FiaXRWLXV6ZnFVUGZfcG05ZWhBcDZWdi1VeWxlcnNYMFZlY1EtelE5Z1pLeU8tWVg4cTBrYWxxdnFna0g3emxiRDhUTGZOc01uWEpGRjJLTU5wSmZLeg?oc=5) · 2026-12-16
+> Claude found a possible dwarf planet in hours. Can scientists keep up with what AI discovers? Business Insider Science is pushing artificial intelligence while journals still use typewriters Research Information Viewpoint: AI is changing research. Science must change what it rew…
+
+[Read full article →](https://news.google.com/rss/articles/CBMimAFBVV95cUxNMWZ1NUlTVUswdm80WVlrd002M2RiRDB4M0RGN1pWc1lJMWZrbHJWU1pwNGxUYVJSVkZTeVZZSHJIR3FiaXRWLXV6ZnFVUGZfcG05ZWhBcDZWdi1VeWxlcnNYMFZlY1EtelE5Z1pLeU8tWVg4cTBrYWxxdnFna0g3emxiRDhUTGZOc01uWEpGRjJLTU5wSmZLeg?oc=5)
+
+---
+
+### 10. Viral test claims GPT-6.3 Astra can guess your phone's PIN just by watching you type - Android Authority
+
+**Source:** [Google News (Technology)](https://news.google.com/rss/articles/CBMikAFBVV95cUxNNjJ1MFVYYVhGSmhYandNZHBBQXJveU13SFpiWkthNzQ1V3d0WWVpengtMHdSNzczcXZXNkZLWnhpUndOa1hOa3VodE4tbXhud0phS3Atek1DcGRQVm9sa2lsMFhlQnNYQUlrMWhWb2lXWThfR3hmOWpUcW50RkZaTTc1cEhIQTRBSlVUOF8tVDU?oc=5) · 2026-12-16
+> Viral test claims GPT-6.3 Astra can guess your phone's PIN just by watching you type Android Authority OpenAI’s GPT-6.3 Astra model can guess a smartphone password by watching secret video input — successful guess achieved in four out of five tests filmed from a MacBook webcam T…
+
+[Read full article →](https://news.google.com/rss/articles/CBMikAFBVV95cUxNNjJ1MFVYYVhGSmhYandNZHBBQXJveU13SFpiWkthNzQ1V3d0WWVpengtMHdSNzczcXZXNkZLWnhpUndOa1hOa3VodE4tbXhud0phS3Atek1DcGRQVm9sa2lsMFhlQnNYQUlrMWhWb2lXWThfR3hmOWpUcW50RkZaTTc1cEhIQTRBSlVUOF8tVDU?oc=5)
+
+---
+
+### 11. Amazon doubles down on threat to move delivery operations out of NYC if Mamdani-backed bill passes - Yahoo Finance
+
+**Source:** [Google News (Business)](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQV0xaTlVEYWZHMjN5ZnpkRWZKekU4d0FuZzBLSUFuOWRnbm1Bb0ZRT0FTSVNsUmpVQXZGSDVFam1ZYWQxOFB5LTItVVBPNkZ6b21OODRyTk9rQmFRMm43eXhvT21rX0xnMmh2RGl4SGNkNjZSbXBHRWNLaERyQ3hJU2RNUVBDeFhkRjF5UFJETW0zejZiak5rdTdDcVFILWpHb0ozSlZZX244TlZRUjNvWVFsOHZNRkFlUlNSd3c3UmRRUjdDMmduOGVBR3lWakt1alNHOFBvODdWdTRqUHZEWkJaU2dkZmE0aGlrZ2g4bw?oc=5) · 2026-12-16
+> Amazon doubles down on threat to move delivery operations out of NYC if Mamdani-backed bill passes Yahoo Finance NYC safety bill could disrupt Amazon's low-cost delivery model Reuters Mamdani and NYC Council Agree on Bill Set to Upend Amazon Delivery Business WSJ As Mamdani atta…
+
+[Read full article →](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQV0xaTlVEYWZHMjN5ZnpkRWZKekU4d0FuZzBLSUFuOWRnbm1Bb0ZRT0FTSVNsUmpVQXZGSDVFam1ZYWQxOFB5LTItVVBPNkZ6b21OODRyTk9rQmFRMm43eXhvT21rX0xnMmh2RGl4SGNkNjZSbXBHRWNLaERyQ3hJU2RNUVBDeFhkRjF5UFJETW0zejZiak5rdTdDcVFILWpHb0ozSlZZX244TlZRUjNvWVFsOHZNRkFlUlNSd3c3UmRRUjdDMmduOGVBR3lWakt1alNHOFBvODdWdTRqUHZEWkJaU2dkZmE0aGlrZ2g4bw?oc=5)
+
+---
+
+### 12. Trump tells Xi U.S. is willing to export more chips to China, Xinhua says
+
+**Source:** [CNBC Top News](https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html) · 2026-12-16
+> Trump and Xi agreed to cooperate on chips, without specifying which products or whether U.S. export rules would change, according to Xinhua.
+
+[Read full article →](https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html)
+
+---
+
+### 13. Nvidia Shield TV 2 spotted in code with AV1, Android 16 and 4GB RAM - FlatpanelsHD
+
+**Source:** [Google News (Technology)](https://news.google.com/rss/articles/CBMiekFVX3lxTE9XSENBZUYxSVR5X3hJRDZYeEZGTGV1ZXU5TDd0NlRZQjdkTnFsb29YUUNNNlhJcDAxcFdINDNjNHBRTnhVMVdnN1c0V3o1Z0tMTklET0tGNVRYeDhQVmE0b3A3WW1GOWRwcGt1djJSNml4OEt3bkNVTE5B?oc=5) · 2026-12-16
+> Nvidia Shield TV 2 spotted in code with AV1, Android 16 and 4GB RAM FlatpanelsHD NVIDIA and Google code now points to the next Shield TV with 4GB RAM and Dolby Vision Android Authority Nvidia's Shield TV Streaming Stick Could Finally Get a Long-Awaited Upgrade ExtremeTech Nvidia…
+
+[Read full article →](https://news.google.com/rss/articles/CBMiekFVX3lxTE9XSENBZUYxSVR5X3hJRDZYeEZGTGV1ZXU5TDd0NlRZQjdkTnFsb29YUUNNNlhJcDAxcFdINDNjNHBRTnhVMVdnN1c0V3o1Z0tMTklET0tGNVRYeDhQVmE0b3A3WW1GOWRwcGt1djJSNml4OEt3bkNVTE5B?oc=5)
+
+---
+
+### 14. Investors hunt for bonds poised to benefit from 2027 rate cuts
 
 **Source:** [Financial Times Markets](https://www.ft.com/content/0f3f155a-5055-476a-a3db-350149d33a6c?syn-25a6b1a6=1) · 2026-12-16
 > Australian and Norwegian bonds rally as traders look for economies under strain from this year’s rise in borrowing costs
@@ -61,151 +144,34 @@ permalink: /2026-12-16/information-technology/
 
 ---
 
-### 6. AI-Fueled Deals Drive Wall Street to Brink of $5 Trillion Year
-
-**Source:** [Bloomberg Markets](https://www.bloomberg.com/news/articles/2026-12-16/ai-fueled-deals-drive-wall-street-to-brink-of-5-trillion-year) · 2026-12-16
-> Wall Street came to the cusp of a dealmaking record in 2026, after another year of blockbuster M&A tied to the rapid and still largely unchecked rise of artificial intelligence.
-
-[Read full article →](https://www.bloomberg.com/news/articles/2026-12-16/ai-fueled-deals-drive-wall-street-to-brink-of-5-trillion-year)
-
----
-
-### 7. Nvidia stock halves from October’s record high
-
-**Source:** [Financial Times Markets](https://www.ft.com/content/99631668-7f06-4f27-bd8b-0abb12a5d867?syn-25a6b1a6=1) · 2026-12-16
-> Chip designer loses about $2.9tn of market value amid rising concern about AI hardware trade and US-China competition
-
-[Read full article →](https://www.ft.com/content/99631668-7f06-4f27-bd8b-0abb12a5d867?syn-25a6b1a6=1)
-
----
-
-### 8. Hedge Funds Bet on Deeper Slide in Aussie From 16-Month Low
-
-**Source:** [Bloomberg Markets](https://www.bloomberg.com/news/articles/2026-12-16/hedge-funds-bet-on-deeper-slide-in-aussie-from-16-month-low) · 2026-12-16
-> Hedge funds are ramping up bearish bets on the Australian dollar as diverging central bank policy outlooks and a faltering artificial intelligence trade drive the currency to a 16-month low.
-
-[Read full article →](https://www.bloomberg.com/news/articles/2026-12-16/hedge-funds-bet-on-deeper-slide-in-aussie-from-16-month-low)
-
----
-
-### 9. Nvidia Stock: Hold Your Breath and Sell. The Stock Could Drop to $100. - Barron's
-
-**Source:** [Google News (Business)](https://news.google.com/rss/articles/CBMijAFBVV95cUxPMy1oaUFfZUxRYVN5VWxSNWtwY3l4bnltc2RsRWY4MWRZV1NRX016eEZ5V0NCWFVpdlAwVkpMcm54S21zbHM0YUdkUHJEdzVlaVBCdDYybDNrSklBc3pmMU4tb29IU2xqWUt3T2ZsRC1Fb1JRYTZIZzNmZDhHc2o1am00eHBEYVJtc3ZYSg?oc=5) · 2026-12-16
-> Nvidia Stock: Hold Your Breath and Sell. The Stock Could Drop to $100. Barron's NVDA: Nvidia Stock Hits Fresh 52-Week Low as AI Fears Deepen Yahoo Finance Jensen Huang Has Now Lost $100 Billion In Nvidia’s 50% Plummet From Pre-Scandal High Forbes Nvidia shares fall below $120 ma…
-
-[Read full article →](https://news.google.com/rss/articles/CBMijAFBVV95cUxPMy1oaUFfZUxRYVN5VWxSNWtwY3l4bnltc2RsRWY4MWRZV1NRX016eEZ5V0NCWFVpdlAwVkpMcm54S21zbHM0YUdkUHJEdzVlaVBCdDYybDNrSklBc3pmMU4tb29IU2xqWUt3T2ZsRC1Fb1JRYTZIZzNmZDhHc2o1am00eHBEYVJtc3ZYSg?oc=5)
-
----
-
-### 10. Global Stocks on Brink of Losing 2026 Gains as AI Trade Unravels
-
-**Source:** [Bloomberg Markets](https://www.bloomberg.com/news/articles/2026-12-16/global-stocks-on-brink-of-losing-2026-gains-as-ai-trade-unravels) · 2026-12-16
-> Global stocks are set to end the year with little to show for what was once a blockbuster rally, with the unraveling of the artificial intelligence trade pushing major markets toward grim milestones.
-
-[Read full article →](https://www.bloomberg.com/news/articles/2026-12-16/global-stocks-on-brink-of-losing-2026-gains-as-ai-trade-unravels)
-
----
-
-### 11. Nvidia’s Huang admitted to affairs with more foreign nationals, sources say
-
-**Source:** [CNBC Top News](https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html) · 2026-12-16
-> Nvidia CEO Jensen Huang disclosed sexual relationships with at least two more women, one from Slovenia and at least one from Taiwan, sources said.
-
-[Read full article →](https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html)
-
----
-
-### 12. Asian stocks struggle as worries over AI trade, US rate hikes weigh - Reuters
-
-**Source:** [Google News (Business)](https://news.google.com/rss/articles/CBMigwFBVV95cUxPT09tQVZVeklabWNOaDlDUlYtU0plWW1CWGtYbnoxc1pGY0RvQVNKZElYbVRlVDNMN242V0czdGJ0WENvQWhQeDVDeExuSHMtZ3BKMHBhRF9QdTg4WGoyekdHTUgwM3ZDb3JCWTVOMUFoemxzdDFVMWtkS0xwM01NcFVZTQ?oc=5) · 2026-12-16
-> Asian stocks struggle as worries over AI trade, US rate hikes weigh Reuters Asian Stocks Set to Drop as Fed Hike Bets Firm: Markets Wrap Bloomberg Asian stocks are mixed after losses in major technology stocks deepen on Wall St 10TV Asian Stocks Fall on AI Jitters, Inflation Wor…
-
-[Read full article →](https://news.google.com/rss/articles/CBMigwFBVV95cUxPT09tQVZVeklabWNOaDlDUlYtU0plWW1CWGtYbnoxc1pGY0RvQVNKZElYbVRlVDNMN242V0czdGJ0WENvQWhQeDVDeExuSHMtZ3BKMHBhRF9QdTg4WGoyekdHTUgwM3ZDb3JCWTVOMUFoemxzdDFVMWtkS0xwM01NcFVZTQ?oc=5)
-
----
-
-### 13. Exclusive | New York Attorney General Probes Nvidia Over Huang’s Affairs, Megaspeed Dealings - WSJ
-
-**Source:** [Google News (Business)](https://news.google.com/rss/articles/CBMisgFBVV95cUxNWWZMSG11dkRZbWpvS0t0UnN4XzN3eWJNNVBidHFJSnUxc1BIeF84MmtSM0J2UVBIelVZaWNoMEtjSUd5em96SkpVVlR0SE1yWUpoRzQ2VC1mS1ppR2VoeUhHa1Rrb2ZrWk9ZMlUtV3dOMktxcGxoRnRybjJfR2JrTktPd1NXS1JnZjRxMm5iWEhnNUJIZ29oMFFFd1ZYekJyc2hlWE5hVTdzTS10UHBkYlFn?oc=5) · 2026-12-16
-> Exclusive | New York Attorney General Probes Nvidia Over Huang’s Affairs, Megaspeed Dealings WSJ New York AG probes Nvidia board's knowledge of Huang affairs, customer dealings, WSJ reports Yahoo Nvidia Suits Put D&O Insurance Fraud Exclusions Under Scrutiny Bloomberg Law News L…
-
-[Read full article →](https://news.google.com/rss/articles/CBMisgFBVV95cUxNWWZMSG11dkRZbWpvS0t0UnN4XzN3eWJNNVBidHFJSnUxc1BIeF84MmtSM0J2UVBIelVZaWNoMEtjSUd5em96SkpVVlR0SE1yWUpoRzQ2VC1mS1ppR2VoeUhHa1Rrb2ZrWk9ZMlUtV3dOMktxcGxoRnRybjJfR2JrTktPd1NXS1JnZjRxMm5iWEhnNUJIZ29oMFFFd1ZYekJyc2hlWE5hVTdzTS10UHBkYlFn?oc=5)
-
----
-
-### 14. Copper Rebounds From One-Year Low on Risks to Chinese Imports
+### 15. Copper Rebounds From One-Year Low on Risks to Chinese Imports
 
 **Source:** [Bloomberg Markets](https://www.bloomberg.com/news/articles/2026-12-16/copper-rebounds-from-one-year-low-on-risks-to-chinese-imports) · 2026-12-16
-> Copper rebounded from a one-year low as investors weighed supply disruptions to China, while concerns lingered over artificial intelligence spending and Federal Reserve tightening.
+> Copper rebounded from a one-year low as a rally in technology shares bolstered sentiment and buyers in China weighed disruptions to imported supplies.
 
 [Read full article →](https://www.bloomberg.com/news/articles/2026-12-16/copper-rebounds-from-one-year-low-on-risks-to-chinese-imports)
 
 ---
 
-### 15. EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say - Reuters
+### 16. Google Makes Gemini's Ability To Do 'Repetitive Tasks' On Mac Available To Free Users - Engadget
 
-**Source:** [Google News (Business)](https://news.google.com/rss/articles/CBMixAFBVV95cUxNNmRoMWVWS1JkVGpidHRvV2FVclBnbktER1FTdUJkMXZGNlI0bDdFWExqRkZoSmUxR3RkNEJwaTEzUkNKenZzbEk4eTA1LTNFbUZSYTlLcHZkS2ZoLWhDbG1WSzE2QnVEeXNTb1ltXzdhOEZxRUNJRENkMTZnbGJiZ01icjZlR0dDdmhXeTgwRDUzWmwxc1I0ZjJsTmtZMVhHTm1WWDEzUkRSaTUwcThrME5aSEh1MVFfQlhwVTF0dmNPb3lr?oc=5) · 2026-12-16
-> EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say Reuters Trump says he spoke to China's Xi about Nvidia's Huang Reuters Nvidia stopping shipments of approved AI chips to China: Report Yahoo Finance Chipmaking giant Nvidia turns a…
+**Source:** [Google News (Technology)](https://news.google.com/rss/articles/CBMihgFBVV95cUxPN01lNkV1clBKSWZaLVVPd0ljN29VRHg5TlJ5Zk9aUm81WE0tWHNUNXJzZlhBaWVwdFpPTllsNmZXaC1YM0YxZ1dUNFY0QkFPZm1kVG55Tm52Nk5POTItZ2FOMUhILVRaOHFQMWhRWVZHY3N3MERrcHlTeDcwZHhvRUx3R1k2QQ?oc=5) · 2026-12-16
+> Google Makes Gemini's Ability To Do 'Repetitive Tasks' On Mac Available To Free Users Engadget Gemini’s computer use is now free on Mac The Verge Google Adds Free New Features to Gemini Desktop App for Windows and MacOS CNET Google Gemini for Mac app gains Apple app integrations…
 
-[Read full article →](https://news.google.com/rss/articles/CBMixAFBVV95cUxNNmRoMWVWS1JkVGpidHRvV2FVclBnbktER1FTdUJkMXZGNlI0bDdFWExqRkZoSmUxR3RkNEJwaTEzUkNKenZzbEk4eTA1LTNFbUZSYTlLcHZkS2ZoLWhDbG1WSzE2QnVEeXNTb1ltXzdhOEZxRUNJRENkMTZnbGJiZ01icjZlR0dDdmhXeTgwRDUzWmwxc1I0ZjJsTmtZMVhHTm1WWDEzUkRSaTUwcThrME5aSEh1MVFfQlhwVTF0dmNPb3lr?oc=5)
-
----
-
-### 16. Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang
-
-**Source:** [CNBC Top News](https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html) · 2026-12-16
-> Trump said he discussed the allegations against Nvidia CEO Jensen Huang with Xi Jinping and blamed the controversy for hurting the U.S. economy.
-
-[Read full article →](https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html)
+[Read full article →](https://news.google.com/rss/articles/CBMihgFBVV95cUxPN01lNkV1clBKSWZaLVVPd0ljN29VRHg5TlJ5Zk9aUm81WE0tWHNUNXJzZlhBaWVwdFpPTllsNmZXaC1YM0YxZ1dUNFY0QkFPZm1kVG55Tm52Nk5POTItZ2FOMUhILVRaOHFQMWhRWVZHY3N3MERrcHlTeDcwZHhvRUx3R1k2QQ?oc=5)
 
 ---
 
-### 17. India’s $100 Million-Plus IPOs Shine as Nifty Struggles
+### 17. Anthropic CEO has a warning for Jensen Huang and Mark Zuckerberg - TheStreet
 
-**Source:** [Bloomberg Markets](https://www.bloomberg.com/news/newsletters/2026-12-16/india-s-100-million-plus-ipos-shine-as-nifty-struggles) · 2026-12-16
-> Reasonable valuations and strong earnings will be key to sustaining investor interest.
+**Source:** [Google News (Business)](https://news.google.com/rss/articles/CBMiowFBVV95cUxNdWJpZkpmb244d1VDMTJSdklSdUFmdE9ybjhmdldMYU9uU3dzZlFDMDFRWGZkcEJKMndQZVF2YmVNNjBEazdra2Y1RXdyY1BvX3ItMl94N3F1OHpRSVVraElwRmdRVzBiLVQ2NWQ0T0JuakdmMVV1Y2NxTlE1QUVjSVlSdkx1MFBNSnVwNkxocmpmWklpUjFIUmlpeFhpZ08xRWtn?oc=5) · 2026-12-16
+> Anthropic CEO has a warning for Jensen Huang and Mark Zuckerberg TheStreet 60 Minutes Transcript: Anthropic CEO Dario Amodei on the promises and perils of AI CBS News Dario Amodei says none of Anthropic's AI models are 'too dangerous or too unpredictable' to release Yahoo Tech U…
 
-[Read full article →](https://www.bloomberg.com/news/newsletters/2026-12-16/india-s-100-million-plus-ipos-shine-as-nifty-struggles)
-
----
-
-### 18. 2 LaGuardia controllers were fired for leaving early on night jet struck truck, memo shows - AP News
-
-**Source:** [Google News (Business)](https://news.google.com/rss/articles/CBMioAFBVV95cUxPSXJzVk41YlE3LWc5ZVlXVVFiejJOSXhyOTM4WjlvMnNJN0M5UGtqWGVLanA3dVVlbW5UaTRjdWd3UE1lX21GQVZvYkoyYnFNUF9nX2ZqRUxweEZ2R3ZkX2pVYXFzUkZEOWpxbGZHa1ZmZHpwclBYdDVXRDVGWUlRZGdjRlRzTm5QbEZGSzVOMC1PWXk4eTBtUW1keXUwWjdh?oc=5) · 2026-12-16
-> 2 LaGuardia controllers were fired for leaving early on night jet struck truck, memo shows AP News 2 Air Traffic Controllers Fired for Leaving Early on Night of Deadly LaGuardia Crash The New York Times LaGuardia crash probe: 6 workers fired for timecard fraud ABC7 New York Two…
-
-[Read full article →](https://news.google.com/rss/articles/CBMioAFBVV95cUxPSXJzVk41YlE3LWc5ZVlXVVFiejJOSXhyOTM4WjlvMnNJN0M5UGtqWGVLanA3dVVlbW5UaTRjdWd3UE1lX21GQVZvYkoyYnFNUF9nX2ZqRUxweEZ2R3ZkX2pVYXFzUkZEOWpxbGZHa1ZmZHpwclBYdDVXRDVGWUlRZGdjRlRzTm5QbEZGSzVOMC1PWXk4eTBtUW1keXUwWjdh?oc=5)
+[Read full article →](https://news.google.com/rss/articles/CBMiowFBVV95cUxNdWJpZkpmb244d1VDMTJSdklSdUFmdE9ybjhmdldMYU9uU3dzZlFDMDFRWGZkcEJKMndQZVF2YmVNNjBEazdra2Y1RXdyY1BvX3ItMl94N3F1OHpRSVVraElwRmdRVzBiLVQ2NWQ0T0JuakdmMVV1Y2NxTlE1QUVjSVlSdkx1MFBNSnVwNkxocmpmWklpUjFIUmlpeFhpZ08xRWtn?oc=5)
 
 ---
 
-### 19. China’s 10-Year Bond Yield Drops Below 1.5% on PBOC Easing Bets
-
-**Source:** [Bloomberg Markets](https://www.bloomberg.com/news/articles/2026-12-16/china-s-10-year-bond-yield-drops-below-1-5-on-pboc-easing-bets) · 2026-12-16
-> China’s benchmark 10-year bond yield fell below the key 1.5% level for the first time on record this week, as fresh signs of economic weakness prompted investors to raise bets on monetary easing.
-
-[Read full article →](https://www.bloomberg.com/news/articles/2026-12-16/china-s-10-year-bond-yield-drops-below-1-5-on-pboc-easing-bets)
-
----
-
-### 20. Fire Emblem: Fortune’s Weave 1.2.0 update out now, patch notes - Nintendo Everything
-
-**Source:** [Google News (Technology)](https://news.google.com/rss/articles/CBMilgFBVV95cUxPQmJuYTY5Nm1QbHJDOUlYcXNtOFpGMjM5QVZXUHNJZHFjWXBMSjZNc09vRy1NTWhTNXlwem1FbEhpSWxJRkZXT2VIQnppVzhpSzJuaUl6TV81VDc0c2FFem9MV3RXY1piRmg1enVpNmtkb19tdkdHRENDTFNsWWt3aTRKQXFnOWxiMlFsenFHQ29pbm53emc?oc=5) · 2026-12-16
-> Fire Emblem: Fortune’s Weave 1.2.0 update out now, patch notes Nintendo Everything Wave 2 of the Fire Emblem: Fortune’s Weave Expansion Pass DLC will be available on Wednesday, 16 December. Nintendo Fire Emblem: Fortune's Weave (Version 1.2.0) Now Live, Here Are The Full Patch N…
-
-[Read full article →](https://news.google.com/rss/articles/CBMilgFBVV95cUxPQmJuYTY5Nm1QbHJDOUlYcXNtOFpGMjM5QVZXUHNJZHFjWXBMSjZNc09vRy1NTWhTNXlwem1FbEhpSWxJRkZXT2VIQnppVzhpSzJuaUl6TV81VDc0c2FFem9MV3RXY1piRmg1enVpNmtkb19tdkdHRENDTFNsWWt3aTRKQXFnOWxiMlFsenFHQ29pbm53emc?oc=5)
-
----
-
-### 21. Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang - CNBC
-
-**Source:** [Google News (Business)](https://news.google.com/rss/articles/CBMiakFVX3lxTE9CTVRHeTIyaWFfamZUUGJQcF9jWE81bmdMbVJ6VnN4enlTbmJ2M2szNEVTZUw5aU9ldDR0V2dHQjd4VVEwYkotbTFJRlhaYnF0TUJQcVNPRk5iam5oUWFuVHBRcElZM0VRMlHSAW9BVV95cUxNT3NqYkFYN0ZFV0ZJVHprTHpRVzJJZHkwd1IwUTlvWDg1M2xEel84bVFaZnItSy0teE1LTXFqbzJaZUxjUU1YWXpleWYyeEhTNWwtRmpsZkZSN3lHTnlBdWg5UW44TW5abzlqSlpsX2c?oc=5) · 2026-12-16
-> Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang CNBC See more headlines & perspectives on Google News
-
-[Read full article →](https://news.google.com/rss/articles/CBMiakFVX3lxTE9CTVRHeTIyaWFfamZUUGJQcF9jWE81bmdMbVJ6VnN4enlTbmJ2M2szNEVTZUw5aU9ldDR0V2dHQjd4VVEwYkotbTFJRlhaYnF0TUJQcVNPRk5iam5oUWFuVHBRcElZM0VRMlHSAW9BVV95cUxNT3NqYkFYN0ZFV0ZJVHprTHpRVzJJZHkwd1IwUTlvWDg1M2xEel84bVFaZnItSy0teE1LTXFqbzJaZUxjUU1YWXpleWYyeEhTNWwtRmpsZkZSN3lHTnlBdWg5UW44TW5abzlqSlpsX2c?oc=5)
-
----
-
-### 22. Asia’s capex supercycle lives on
+### 18. Asia’s capex supercycle lives on
 
 **Source:** [Financial Times Markets](https://www.ft.com/content/a03a4ada-a26b-45c3-95d0-6897f04f2c84?syn-25a6b1a6=1) · 2026-12-16
 > Even if spending on AI and infrastructure is softer than expected, countries are stepping up capital spending
@@ -214,61 +180,43 @@ permalink: /2026-12-16/information-technology/
 
 ---
 
-### 23. Chipotle to remove nonstick grill covers after consumer backlash on social media - NBC News
+### 19. Chipotle to remove nonstick grill covers after consumer backlash on social media - NBC News
 
 **Source:** [Google News (Business)](https://news.google.com/rss/articles/CBMinAFBVV95cUxPSldxLTBFcVYtczVTMlk3Y2hqbF9Tc3k5RXliUHNsVzMtVXNYTVFzdTdkR1JzSUlrYVlOWF9GTmxEUFdjMEFNWldLMkRMNjZSbkhFSnVyRXE1dlkwTmFYdzFTcGRndDlSMUxtVDAtc3k1TWFqa0NPOC1Ed2RialJHS0syTWF2MEdwWDFDUVpuM1VETXp4R1loQ3VHRGw?oc=5) · 2026-12-15
-> Chipotle to remove nonstick grill covers after consumer backlash on social media NBC News Chipotle to remove nonstick cooking surface after online backlash CNBC The Internet Turned on Chipotle’s New ‘Teflon’ Grill. Lots of Fast-Food Chains Use It WIRED Chipotle removing non-stic…
+> Chipotle to remove nonstick grill covers after consumer backlash on social media NBC News Chipotle to remove nonstick cooking surface after online backlash CNBC Chipotle to ditch Teflon grills and cookware after social media backlash The Guardian The Internet Turned on Chipotle’…
 
 [Read full article →](https://news.google.com/rss/articles/CBMinAFBVV95cUxPSldxLTBFcVYtczVTMlk3Y2hqbF9Tc3k5RXliUHNsVzMtVXNYTVFzdTdkR1JzSUlrYVlOWF9GTmxEUFdjMEFNWldLMkRMNjZSbkhFSnVyRXE1dlkwTmFYdzFTcGRndDlSMUxtVDAtc3k1TWFqa0NPOC1Ed2RialJHS0syTWF2MEdwWDFDUVpuM1VETXp4R1loQ3VHRGw?oc=5)
 
 ---
 
-### 24. Latest Oil Market News and Analysis for Dec. 16
+### 20. Stock Market News, Dec. 15, 2026: Dow and Nasdaq wipe out 2026 gains, S&P 500 ends sharply lower after early gains fade; bank stocks under pressure; Oracle jumps after earnings - MarketWatch
 
-**Source:** [Bloomberg Markets](https://www.bloomberg.com/news/articles/2026-12-15/latest-oil-market-news-and-analysis-for-dec-16) · 2026-12-15
-> Oil steadied near a four-month low on signs that Persian Gulf exports remain intact despite ongoing attacks on tankers.
+**Source:** [Google News (Business)](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTUZHdkpvbnpxM3Y2ZXRhZHFUcXpaV2ZQSUt1Zk0tLTc2ZlNBZS1vcGtVeEcxaFV2b1QyM0syQ0V4Q3hQU2tMRnlCM2R6eGN6ZjFkekNJcVBMMmpUM1FsNEF1ZE01aEhhZGdCTTh6ajloQ2JocGpEUENtZDNST19xeklZaXkxTzhSQlRmUmtzUmRkMVZSbzFNa2k5TDdLTnpWOFp5X2s2UnJfZw?oc=5) · 2026-12-15
+> Stock Market News, Dec. 15, 2026: Dow and Nasdaq wipe out 2026 gains, S&P 500 ends sharply lower after early gains fade; bank stocks under pressure; Oracle jumps after earnings MarketWatch The Dow just wiped out its 2026 gains CNN The Dow and Nasdaq have erased their 2026 gains.…
 
-[Read full article →](https://www.bloomberg.com/news/articles/2026-12-15/latest-oil-market-news-and-analysis-for-dec-16)
+[Read full article →](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTUZHdkpvbnpxM3Y2ZXRhZHFUcXpaV2ZQSUt1Zk0tLTc2ZlNBZS1vcGtVeEcxaFV2b1QyM0syQ0V4Q3hQU2tMRnlCM2R6eGN6ZjFkekNJcVBMMmpUM1FsNEF1ZE01aEhhZGdCTTh6ajloQ2JocGpEUENtZDNST19xeklZaXkxTzhSQlRmUmtzUmRkMVZSbzFNa2k5TDdLTnpWOFp5X2s2UnJfZw?oc=5)
 
 ---
 
-### 25. Asian Stocks Bounce Off 8-Month Low, US Futures Up: Markets Wrap
+### 21. Kourtney Kardashian Celebrates $1 Billion Career Milestone in a Plunging Office Siren-Coded Look - InStyle
+
+**Source:** [Google News (Business)](https://news.google.com/rss/articles/CBMingFBVV95cUxOaUY5R1NTSm1scVpHdHV6YlhaSGhIMm5TVmowdDFlMU1PUEpraWttUVUySjZsOUdQdWwyMVJudlpHem1Ca19nZmdwSzJEWUc0OEpmTnMwaTRDYXgzTmhPdTVwaFAxTDNMR1V5aXRqRU1sQ2dUZ081TWVwRU4zTk5Xc051VGROY2E5SGdNMXZqaTNnTVBqRTdmT1VubWtmZw?oc=5) · 2026-12-15
+> Kourtney Kardashian Celebrates $1 Billion Career Milestone in a Plunging Office Siren-Coded Look InStyle Kim Kardashian reacts to sister Kourtney selling supplement brand for $1 billion Entertainment Weekly Kim Kardashian eats her words after sister Kourtney’s $1B Lemme deal New…
+
+[Read full article →](https://news.google.com/rss/articles/CBMingFBVV95cUxOaUY5R1NTSm1scVpHdHV6YlhaSGhIMm5TVmowdDFlMU1PUEpraWttUVUySjZsOUdQdWwyMVJudlpHem1Ca19nZmdwSzJEWUc0OEpmTnMwaTRDYXgzTmhPdTVwaFAxTDNMR1V5aXRqRU1sQ2dUZ081TWVwRU4zTk5Xc051VGROY2E5SGdNMXZqaTNnTVBqRTdmT1VubWtmZw?oc=5)
+
+---
+
+### 22. US Stocks Extend Gains; Treasuries Decline: Markets Wrap
 
 **Source:** [Bloomberg Markets](https://www.bloomberg.com/news/articles/2026-12-15/stock-market-today-dow-s-p-live-updates) · 2026-12-15
-> Asian stocks erased losses after touching an eight-month low, helped by a rebound in heavyweight technology shares amid speculation that local authorities stepped in to support markets.
+> Chipmakers propelled US stocks higher on Wednesday, with a spate of updates boosting faith in the artificial intelligence trade after two consecutive gloomy sessions.
 
 [Read full article →](https://www.bloomberg.com/news/articles/2026-12-15/stock-market-today-dow-s-p-live-updates)
 
 ---
 
-### 26. People from all walks of life are using AI more than ever before, CNBC survey finds
-
-**Source:** [CNBC Top News](https://www.cnbc.com/2026/12/15/ai-usage-survey.html) · 2026-12-15
-> Every single demographic has increased its use of artificial intelligence in the past year, a new CNBC survey finds
-
-[Read full article →](https://www.cnbc.com/2026/12/15/ai-usage-survey.html)
-
----
-
-### 27. Rand Paul’s new proposal: No Social Security for the children of rich people
-
-**Source:** [MarketWatch Top Stories](https://www.marketwatch.com/story/rand-pauls-new-proposal-no-social-security-for-the-children-of-rich-people-a6220556?mod=mw_rss_topstories) · 2026-12-15
-> The Kentucky senator said some children, such as those from low-income households or who have disabilities, would be exempt.
-
-[Read full article →](https://www.marketwatch.com/story/rand-pauls-new-proposal-no-social-security-for-the-children-of-rich-people-a6220556?mod=mw_rss_topstories)
-
----
-
-### 28. New York becomes second U.S. city to ban personalized pricing - CNBC
-
-**Source:** [Google News (Business)](https://news.google.com/rss/articles/CBMie0FVX3lxTE42UC00c2pIU21EREtRcnlsWU84X2JqcVJyb3h1OHVoMVlRdkhJU0NhSHdnOUZVTzJZZFR3WHlleG5hdnFZaXpoTWJfaHpVYTZDekRrS0tuRUJLS3JSRFNGR3ljdUduN3ZoZnYwRmdCazBiMGQwTlFXQi1Db9IBgAFBVV95cUxQNlhubmY2Ql9jNjFfX2pmMkdSVGVMMmVobGc4TVUycFJBX1M4T1h4UmZ1b1dSOTN2eE5McGZDN19hSDlnODlyVDA4SzFzUUllV25qYnRDejVSbC1BMnR5Ukc3R2c0Z2hFczd3MkRLM3RQNU1qUm9HMURTN0tkdl80VA?oc=5) · 2026-12-15
-> New York becomes second U.S. city to ban personalized pricing CNBC Mayor Mamdani Celebrates Landmark Law Banning Surveillance Pricing NYC.gov New York City Bans Surveillance Pricing With Penalties of Up to $1,000 Per Violation for Businesses Yahoo NYC’s surveillance pricing ban…
-
-[Read full article →](https://news.google.com/rss/articles/CBMie0FVX3lxTE42UC00c2pIU21EREtRcnlsWU84X2JqcVJyb3h1OHVoMVlRdkhJU0NhSHdnOUZVTzJZZFR3WHlleG5hdnFZaXpoTWJfaHpVYTZDekRrS0tuRUJLS3JSRFNGR3ljdUduN3ZoZnYwRmdCazBiMGQwTlFXQi1Db9IBgAFBVV95cUxQNlhubmY2Ql9jNjFfX2pmMkdSVGVMMmVobGc4TVUycFJBX1M4T1h4UmZ1b1dSOTN2eE5McGZDN19hSDlnODlyVDA4SzFzUUllV25qYnRDejVSbC1BMnR5Ukc3R2c0Z2hFczd3MkRLM3RQNU1qUm9HMURTN0tkdl80VA?oc=5)
-
----
-
-### 29. We wish you a miserable Christmas
+### 23. We wish you a miserable Christmas
 
 **Source:** [Financial Times Markets](https://www.ft.com/content/d4057925-6f9e-44a5-9596-9017963f7dd1?syn-25a6b1a6=1) · 2026-12-15
 > Why markets must feel more pain for the good times to return
@@ -277,88 +225,97 @@ permalink: /2026-12-16/information-technology/
 
 ---
 
-### 30. iOS 27.3 gives Apple Notes a powerful new advantage - 9to5Mac
+### 24. Xbox Will Begin Spin-Off Process In 2027, Analyst Predicts - GameSpot
 
-**Source:** [Google News (Technology)](https://news.google.com/rss/articles/CBMijgFBVV95cUxQd3FxVWtUTXlVOGF3N0xDYXEwZXlQU3dMa003R3A3eU03Z3pQTUZ2aXZMZS00N093RGxWRTdBNDNHbktwLXl2Z0J1SXVvcHRYQkpnX0VRRnZuS29ZUWNkLXhEY3dtQ1VzbElJTDVJZ1NQZjRSVzJxbzNGUnZqTWhpSGlZM0NqbG0zZWQwbzVR?oc=5) · 2026-12-15
-> iOS 27.3 gives Apple Notes a powerful new advantage 9to5Mac Apple’s New Health App Determines How Well We’re Aging. I Gave It a Try. WSJ iOS 27.3 Is Here. 5 Reasons It's a Must-Download Update PCMag Friendly iOS 27.3 Update Reminder: Apple Patched More Than 100 iPhone Bugs Again…
+**Source:** [Google News (Technology)](https://news.google.com/rss/articles/CBMilwFBVV95cUxQaGVpY09QZlBqVEdsZldGbnlZUXFRQUFhSVdUMVhpem1Oc3JtR1c4MWZvWGpmTm5URlJCWU5VV29hNnJsZ0tMRUJiejg2Y0sxdHRzRENzLWRtM2t6bW0xWXEyM0kzdDhnSkpzLXA2R2dYTVdKbi1zQjNJcS1sVGFUc1FRTk5OY3ZtajlvWk5EbmhxTjIyUGM0?oc=5) · 2026-12-15
+> Xbox Will Begin Spin-Off Process In 2027, Analyst Predicts GameSpot Gaming analyst: "Microsoft will kick off plans to spin off Xbox" in 2027 — will he be right? Windows Central Analyst thinks Microsoft could spin off Xbox despite Project Helix console release Notebookcheck Rhys’…
 
-[Read full article →](https://news.google.com/rss/articles/CBMijgFBVV95cUxQd3FxVWtUTXlVOGF3N0xDYXEwZXlQU3dMa003R3A3eU03Z3pQTUZ2aXZMZS00N093RGxWRTdBNDNHbktwLXl2Z0J1SXVvcHRYQkpnX0VRRnZuS29ZUWNkLXhEY3dtQ1VzbElJTDVJZ1NQZjRSVzJxbzNGUnZqTWhpSGlZM0NqbG0zZWQwbzVR?oc=5)
-
----
-
-### 31. As the AI trade cracks, Apple's options are doing something unusual. Here's one way to play it
-
-**Source:** [CNBC Top News](https://www.cnbc.com/2026/12/15/as-the-ai-trade-cracks-apples-options-are-doing-something-unusual-heres-one-way-to-play-it.html) · 2026-12-15
-> Julia Spina compares Apple’s implied and realized volatility with the S&P 500 and explains the payoff and risks of a January iron condor.
-
-[Read full article →](https://www.cnbc.com/2026/12/15/as-the-ai-trade-cracks-apples-options-are-doing-something-unusual-heres-one-way-to-play-it.html)
+[Read full article →](https://news.google.com/rss/articles/CBMilwFBVV95cUxQaGVpY09QZlBqVEdsZldGbnlZUXFRQUFhSVdUMVhpem1Oc3JtR1c4MWZvWGpmTm5URlJCWU5VV29hNnJsZ0tMRUJiejg2Y0sxdHRzRENzLWRtM2t6bW0xWXEyM0kzdDhnSkpzLXA2R2dYTVdKbi1zQjNJcS1sVGFUc1FRTk5OY3ZtajlvWk5EbmhxTjIyUGM0?oc=5)
 
 ---
 
-### 32. The Nasdaq-100 Flashes The 'Death Cross' Signal. Is It Time To Flee The Stock Market? - Investor's Business Daily
+### 25. After 91 years and an eviction scare, S.F. North Beach’s oldest restaurant is actually closing - San Francisco Chronicle
 
-**Source:** [Google News (Business)](https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3MHVlbjNoaU1PQ3lDeDdhcXcxTWZXX1JCb3FnYmpsNnFINUlPZkY0QnVQVjEyN29vblJ1eXFqVWxDUGY2X2otejJaN2tjcHdza0NRaU11Wm5zQWRxa2hKbUdVUEY?oc=5) · 2026-12-15
-> The Nasdaq-100 Flashes The 'Death Cross' Signal. Is It Time To Flee The Stock Market? Investor's Business Daily Preparing for an Onslaught of Death Cross Chatter RealMoney Pro A rare Nasdaq-100 pattern has only flashed in four bear markets since 1990 — and now even Apple is show…
+**Source:** [Google News (Technology)](https://news.google.com/rss/articles/CBMimgFBVV95cUxQLTFvSmRaelNvSXN4T2l1dkpQWW5JbnJ1dDhfOXplTmdiSEpQaFNvcEZlLTZqbnFpbURvOFpnVzNVYWJ6dUNWeEtJNGF5Z2FVUVJETGppMHF1WUhoWk1jMU5hSzdBWXQ0YTFUVldrTTlyUlpoRHROQkhJTVBDdU9EcFl2b3dLY1NmVzVNWDdlQlNsMjBxWVkwSi1B?oc=5) · 2026-12-15
+> After 91 years and an eviction scare, S.F. North Beach’s oldest restaurant is actually closing San Francisco Chronicle
 
-[Read full article →](https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3MHVlbjNoaU1PQ3lDeDdhcXcxTWZXX1JCb3FnYmpsNnFINUlPZkY0QnVQVjEyN29vblJ1eXFqVWxDUGY2X2otejJaN2tjcHdza0NRaU11Wm5zQWRxa2hKbUdVUEY?oc=5)
-
----
-
-### 33. Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant
-
-**Source:** [CNBC Top News](https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html) · 2026-12-15
-> The Trump administration’s fight with Anthropic escalated after Pete Hegseth blacklisted the AI company over restrictions on military use of its technology.
-
-[Read full article →](https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html)
+[Read full article →](https://news.google.com/rss/articles/CBMimgFBVV95cUxQLTFvSmRaelNvSXN4T2l1dkpQWW5JbnJ1dDhfOXplTmdiSEpQaFNvcEZlLTZqbnFpbURvOFpnVzNVYWJ6dUNWeEtJNGF5Z2FVUVJETGppMHF1WUhoWk1jMU5hSzdBWXQ0YTFUVldrTTlyUlpoRHROQkhJTVBDdU9EcFl2b3dLY1NmVzVNWDdlQlNsMjBxWVkwSi1B?oc=5)
 
 ---
 
-### 34. Gas prices fall to the lowest since early March but are stubbornly high for mid-December
+### 26. iOS 27.4 expands Siri AI voice customization to more users - 9to5Mac
 
-**Source:** [CNBC Top News](https://www.cnbc.com/2026/12/15/gas-diesel-oil-price-iran-strait-hormuz-ukraine-war.html) · 2026-12-15
-> Fuel prices have eased lately, but the supply situation in the Middle East remains fragile as Iran continues to attack tankers.
+**Source:** [Google News (Technology)](https://news.google.com/rss/articles/CBMilAFBVV95cUxQckwyd2w4anpRR0l4dGhmVjlJQmtid3MwNDYwYmJ3U18tOWFhanZpcFVfZnRoLS1ycWMtMjZnLWY5WUVzdTlIeUNvcmZVUzFpaXlMSTF0UzM3M3NzLVBTc2tuR1VwUm1MNjhEbnFrRVZfTHdTRnFrMTFXUl9iQlFNUG9oNlN5NEM3TkZwYmtaZlNWSDZE?oc=5) · 2026-12-15
+> iOS 27.4 expands Siri AI voice customization to more users 9to5Mac Four New Features and Changes Coming to iOS 27.4 Lifehacker First iOS 27.4 beta arrives with new features and tweaks Macworld Apple Music and App Store May Get Conversational AI Search MacRumors New in iOS 27.4 b…
 
-[Read full article →](https://www.cnbc.com/2026/12/15/gas-diesel-oil-price-iran-strait-hormuz-ukraine-war.html)
-
----
-
-### 35. I tried Apple’s new indoor security camera - The Verge
-
-**Source:** [Google News (Technology)](https://news.google.com/rss/articles/CBMijgFBVV95cUxQRWM1U29JOTh5dDJ5REY4YmdJRjdwZTgzQjl1b0ViaGxLUkx3Ym5Fb0pjWUJEUVVKcllKY2JhQ3hkbV9pT1c4cHMzcnFzMXBUdmlKMFB5LTNpOFZjZ2pZSUtBUVNVMWxDNDBSOTNoQnhPd0h4X2xCd2ROVFZmT1lSdHVGckRQS0E4dUhPaTd3?oc=5) · 2026-12-15
-> I tried Apple’s new indoor security camera The Verge Hands on: LG's Apple Home Collection hardware are promising starts AppleInsider The Apple Home Collection Will Be Available On December 16 Engadget Apple Home Collection: First impressions of LG’s thermostat and indoor camera…
-
-[Read full article →](https://news.google.com/rss/articles/CBMijgFBVV95cUxQRWM1U29JOTh5dDJ5REY4YmdJRjdwZTgzQjl1b0ViaGxLUkx3Ym5Fb0pjWUJEUVVKcllKY2JhQ3hkbV9pT1c4cHMzcnFzMXBUdmlKMFB5LTNpOFZjZ2pZSUtBUVNVMWxDNDBSOTNoQnhPd0h4X2xCd2ROVFZmT1lSdHVGckRQS0E4dUhPaTd3?oc=5)
+[Read full article →](https://news.google.com/rss/articles/CBMilAFBVV95cUxQckwyd2w4anpRR0l4dGhmVjlJQmtid3MwNDYwYmJ3U18tOWFhanZpcFVfZnRoLS1ycWMtMjZnLWY5WUVzdTlIeUNvcmZVUzFpaXlMSTF0UzM3M3NzLVBTc2tuR1VwUm1MNjhEbnFrRVZfTHdTRnFrMTFXUl9iQlFNUG9oNlN5NEM3TkZwYmtaZlNWSDZE?oc=5)
 
 ---
 
-### 36. A new NVIDIA Shield TV could be coming soon - 9to5Google
+### 27. Exodus Is Up for Preorder: Here's What Comes in Each Edition of This Mass Effect-Looking Game - IGN
 
-**Source:** [Google News (Technology)](https://news.google.com/rss/articles/CBMihAFBVV95cUxPMVNJdmxwLTlJNF83YUVsYTZrZGNTczhpeDI3ZEhFc0k4R0piV291dW5vbkh1U01BZHRXdDZqUGRiNWJTclg0UlJjN3loSXFydWc5WFpwZjFsVmxiSEpTbUhRbEdsSFVremxtZnRnRFFITk81SmFvZzBDanhXdkk1a0hXMzg?oc=5) · 2026-12-15
-> A new NVIDIA Shield TV could be coming soon 9to5Google NVIDIA's long-awaited Shield TV successor appears in YouTube code with Android 16 Android Authority Nvidia's Shield TV Streaming Stick Could Finally Get a Long-Awaited Upgrade ExtremeTech Nvidia could be testing a new Shield…
+**Source:** [Google News (Technology)](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9DZVA0dDRQQWhTMC1fUktjRmJsdWV0anJiZmh4Vnl6cjBFXy1yOHR6cEpGVDJlNEdybnpXTDRpcEo2ektTeC02a0l5T1JTRWNYaVVtTk0xd0Q5aWNuOUZIM3AtVQ?oc=5) · 2026-12-15
+> Exodus Is Up for Preorder: Here's What Comes in Each Edition of This Mass Effect-Looking Game IGN Exodus Dev Says Demo Feedback Will 'Inform Our Work' in the Final Months Before Launch IGN EXODUS Debuts All-New "Who Lives Forever" Trailer at The Game Awards, Free Demo and Pre-Or…
 
-[Read full article →](https://news.google.com/rss/articles/CBMihAFBVV95cUxPMVNJdmxwLTlJNF83YUVsYTZrZGNTczhpeDI3ZEhFc0k4R0piV291dW5vbkh1U01BZHRXdDZqUGRiNWJTclg0UlJjN3loSXFydWc5WFpwZjFsVmxiSEpTbUhRbEdsSFVremxtZnRnRFFITk81SmFvZzBDanhXdkk1a0hXMzg?oc=5)
-
----
-
-### 37. Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%
-
-**Source:** [CNBC Top News](https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html) · 2026-12-15
-> Wholesale inflation eased slightly in November, providing some potential relief for consumers, though underlying pressures remained.
-
-[Read full article →](https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html)
+[Read full article →](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9DZVA0dDRQQWhTMC1fUktjRmJsdWV0anJiZmh4Vnl6cjBFXy1yOHR6cEpGVDJlNEdybnpXTDRpcEo2ektTeC02a0l5T1JTRWNYaVVtTk0xd0Q5aWNuOUZIM3AtVQ?oc=5)
 
 ---
 
-### 38. Oracle (ORCL) Q2 2027 Earnings Call Transcript - The Motley Fool
+### 28. Halo: Campaign Evolved's Firefight update adds 850G across 57 Xbox achievements - TrueAchievements
+
+**Source:** [Google News (Technology)](https://news.google.com/rss/articles/CBMiigFBVV95cUxPcEdEQlFSU3UzeFRrVXVSM2NiUVh6U3JQQnlndHYzUGhNZmtCR3B0NDhMSnJ2eUlnZXlpbWdZWC1TWEFPWlpnQ3VqRlZHSUlfOGFrNlZNN0RCZG91QnlqTkI5cFRsUkhZUFZETVBhdmkzNWdoX1Z3NHlUak9GWHZFYng5ZHlId2F5SVE?oc=5) · 2026-12-15
+> Halo: Campaign Evolved's Firefight update adds 850G across 57 Xbox achievements TrueAchievements Firefight Winter Update: OUT NOW! Halo Waypoint Grab Your Fireteam – Firefight Is Back in Halo: Campaign Evolved on December 15 XBOX Wire Halo PS5’s Massive Free Content Update Out T…
+
+[Read full article →](https://news.google.com/rss/articles/CBMiigFBVV95cUxPcEdEQlFSU3UzeFRrVXVSM2NiUVh6U3JQQnlndHYzUGhNZmtCR3B0NDhMSnJ2eUlnZXlpbWdZWC1TWEFPWlpnQ3VqRlZHSUlfOGFrNlZNN0RCZG91QnlqTkI5cFRsUkhZUFZETVBhdmkzNWdoX1Z3NHlUak9GWHZFYng5ZHlId2F5SVE?oc=5)
+
+---
+
+### 29. Apple Already Testing 20th-Anniversary iPhone With Ceramic Parts - MacRumors
+
+**Source:** [Google News (Technology)](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTWJkYW1YVlBMWXhRZ2NKZURfcjlEd1dCLVRvNlJmalVhUVpoNDh1eDNBVG9RYmY2N1E5cjhlel8wdFlxM1RqdG9ZeF9Dd0k4ZXI4OHNmTGhfZnNlaUhfSXFfYmFzam4yZFlnc2tFc2pSQldaVjZRYzcxN0s5RFMtcmhicWVXLUhKYlJN?oc=5) · 2026-12-15
+> Apple Already Testing 20th-Anniversary iPhone With Ceramic Parts MacRumors Apple Plans Its Biggest Product Frenzy Ever for the iPhone’s 20th Birthday Bloomberg.com In 2027, Apple could launch smart glasses and so many iPhones TechCrunch Apple is reportedly making a big mistake w…
+
+[Read full article →](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTWJkYW1YVlBMWXhRZ2NKZURfcjlEd1dCLVRvNlJmalVhUVpoNDh1eDNBVG9RYmY2N1E5cjhlel8wdFlxM1RqdG9ZeF9Dd0k4ZXI4OHNmTGhfZnNlaUhfSXFfYmFzam4yZFlnc2tFc2pSQldaVjZRYzcxN0s5RFMtcmhicWVXLUhKYlJN?oc=5)
+
+---
+
+### 30. Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks - BleepingComputer
+
+**Source:** [Google News (Technology)](https://news.google.com/rss/articles/CBMiugFBVV95cUxObGdjd2pKbEhDUFlqYU1Icjh0SnNUNy13N2REVlFHeS1iaGtQaFJfSnR4bHNqTXVKR0xzandaT0NlVDNZS29ySHhJMk5saEFraEhQTmZjeW9FdWE5ZE16bTF5Q0dWanBnNEM0VldpT1ZaVThPc3RoYjB5ZkJ5N290OW9ELUFxT21YMS02MDVJOXYxbmowWHQ1MUtDWmNYMndWc2tDMjFhZEk1T2tBUjZPbDN5djJHQ1MyNUE?oc=5) · 2026-12-15
+> Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks BleepingComputer Hostile Harbor Phishing Kit Launches a Scripted Account Takeover in Seconds Huntress Microsoft 365 Phishing Kit Evades MFA In Seconds, Survives Password Resets HotHardware Approve one MFA pro…
+
+[Read full article →](https://news.google.com/rss/articles/CBMiugFBVV95cUxObGdjd2pKbEhDUFlqYU1Icjh0SnNUNy13N2REVlFHeS1iaGtQaFJfSnR4bHNqTXVKR0xzandaT0NlVDNZS29ySHhJMk5saEFraEhQTmZjeW9FdWE5ZE16bTF5Q0dWanBnNEM0VldpT1ZaVThPc3RoYjB5ZkJ5N290OW9ELUFxT21YMS02MDVJOXYxbmowWHQ1MUtDWmNYMndWc2tDMjFhZEk1T2tBUjZPbDN5djJHQ1MyNUE?oc=5)
+
+---
+
+### 31. Apple Music’s latest feature in iOS 27.3 requires newer iPhone model - 9to5Mac
+
+**Source:** [Google News (Technology)](https://news.google.com/rss/articles/CBMioAFBVV95cUxPb24taWlqd3RWZnB5SnJuOU4zNFpkYWNjMzNmQzVGd212WFZ4Y0NIUDdXN1pfWFM4MnoxTzZzUjRFendRZU1hMmg3WnB1dXZPSFZwQlhqZk9RbXRNOXhER0dPQzJjMGVJblFEb1JuOThxeWxpcjlxT2xNU21Xa01xZDBwbDJacHM0ZVZQVks1TFRYRlg3dmNJd3VZZVZ0VVVv?oc=5) · 2026-12-15
+> Apple Music’s latest feature in iOS 27.3 requires newer iPhone model 9to5Mac Apple Music introduces Selfie Sing Apple How to use Apple Music Selfie Sing and record videos on iPhone AppleInsider iOS 27.3 Just Added A Cool New Feature For Your Next Party BGR Apple Music Selfie Sin…
+
+[Read full article →](https://news.google.com/rss/articles/CBMioAFBVV95cUxPb24taWlqd3RWZnB5SnJuOU4zNFpkYWNjMzNmQzVGd212WFZ4Y0NIUDdXN1pfWFM4MnoxTzZzUjRFendRZU1hMmg3WnB1dXZPSFZwQlhqZk9RbXRNOXhER0dPQzJjMGVJblFEb1JuOThxeWxpcjlxT2xNU21Xa01xZDBwbDJacHM0ZVZQVks1TFRYRlg3dmNJd3VZZVZ0VVVv?oc=5)
+
+---
+
+### 32. Apple delays Watch features that overheard more than wearers bargained for - The Register
+
+**Source:** [Google News (Technology)](https://news.google.com/rss/articles/CBMiygFBVV95cUxQQmRQQ2Q0aWQ1U2dGcmhrcVNLdG5hUjh1eTY2cnVqZXFlZ29vSmFwNVdUMm11eS1CM1pwTzR0WjNKVWIxUmE5bXk3UzJHSXQtLUxoN1E3Q1YwQ2xEZ2hxNTBzd3M0a3llWk15aUhOdVkxdExDc1VNdTFnY09RUFkwR0k2cWVnNE9UcS1lc2prYzN5cDFyb1NqLUlOeV9hdWRUeE9VZDJtdXJ3dmxXMTZFd29ndEhJYVV2MnRTMm45VjhCZUVaNGhodGJn?oc=5) · 2026-12-15
+> Apple delays Watch features that overheard more than wearers bargained for The Register Apple just delayed two controversial Watch Series 12 audio features Yahoo Tech Apple delays some AI smartwatch features over privacy concerns, Bloomberg News reports Reuters Apple delays Watc…
+
+[Read full article →](https://news.google.com/rss/articles/CBMiygFBVV95cUxQQmRQQ2Q0aWQ1U2dGcmhrcVNLdG5hUjh1eTY2cnVqZXFlZ29vSmFwNVdUMm11eS1CM1pwTzR0WjNKVWIxUmE5bXk3UzJHSXQtLUxoN1E3Q1YwQ2xEZ2hxNTBzd3M0a3llWk15aUhOdVkxdExDc1VNdTFnY09RUFkwR0k2cWVnNE9UcS1lc2prYzN5cDFyb1NqLUlOeV9hdWRUeE9VZDJtdXJ3dmxXMTZFd29ndEhJYVV2MnRTMm45VjhCZUVaNGhodGJn?oc=5)
+
+---
+
+### 33. Oracle (ORCL) Q2 2027 Earnings Call Transcript - The Motley Fool
 
 **Source:** [Google News (Business)](https://news.google.com/rss/articles/CBMipgFBVV95cUxOREtxbTdaSjM1NE5GaFhUS0FCa1ZpemE5SzFiQVhLVlIwMXQzSzNQSGdITmZvWkZTYWkyNmFQTFMxSFhwWEt4VnY1a2FNRUlEOUZLdVFabVNMa0stZlpnamV2U3M5Z2ZkRmhhbW53RnBYUGZ2T1otMDFIbXVMMVhlNUtPS3Awdk1xVThJMEpyTElOa3BjTHRzTGt4QTUxVFNOYUljYUtB?oc=5) · 2026-12-15
-> Oracle (ORCL) Q2 2027 Earnings Call Transcript The Motley Fool Oracle Sits on an AI Knife-Edge WSJ Oracle stock jumps after beat on earnings and revenue Yahoo Finance Oracle shares jump as cloud growth, funding plans calm AI payoff concerns Reuters EX-99.1 SEC.gov
+> Oracle (ORCL) Q2 2027 Earnings Call Transcript The Motley Fool Oracle Sits on an AI Knife-Edge WSJ Oracle announces Strong Q2 Results, beating revenue guidance by nearly $1 billion Oracle - Investor Relations What Will the AI Trade Look Like in 2027? Oracle Offers Clues. Barron'…
 
 [Read full article →](https://news.google.com/rss/articles/CBMipgFBVV95cUxOREtxbTdaSjM1NE5GaFhUS0FCa1ZpemE5SzFiQVhLVlIwMXQzSzNQSGdITmZvWkZTYWkyNmFQTFMxSFhwWEt4VnY1a2FNRUlEOUZLdVFabVNMa0stZlpnamV2U3M5Z2ZkRmhhbW53RnBYUGZ2T1otMDFIbXVMMVhlNUtPS3Awdk1xVThJMEpyTElOa3BjTHRzTGt4QTUxVFNOYUljYUtB?oc=5)
 
 ---
 
-### 39. Astartes II ready to make its debut on Warhammer TV - Warhammer Community
+### 34. Astartes II ready to make its debut on Warhammer TV - Warhammer Community
 
 **Source:** [Google News (Technology)](https://news.google.com/rss/articles/CBMisgFBVV95cUxONGhsWWhFZ2dzWks3ZEJUaV9nbWhfX1JHNnNCeXhEbmxJX1prRXpwWTVaaWZLcVRrWkFJMDg0WW43UWdicTRWLXQ2TUphWnRyeE4tOVZDNGhzV3dnLTFxOF90T3BkUzJvd0I2VTlMZ3l0Q3ZoY01iVFFrNHV2UEE3U2QtTC1VX1lvSmVCZmV0aUxvUHhkb3FpRGVxVWhNdjE0bkhhbEtHN1JkUkhaSjF4bVNB?oc=5) · 2026-12-15
 > Astartes II ready to make its debut on Warhammer TV Warhammer Community Astartes II – Meet the squad: day 1 Warhammer Community 'Astartes II' Hits Warhammer TV December 18 Animation World Network Warhammer Next Week: Astartes II Coming This Friday Bell of Lost Souls Astartes II…
@@ -367,21 +324,39 @@ permalink: /2026-12-16/information-technology/
 
 ---
 
-### 40. Until Dawn 2 Is a 30fps-Only Game on Base PS5 and PS5 Pro - Push Square
+### 35. Hotter-than-expected wholesale inflation keeps Fed rate hike in play for January - Yahoo Finance
 
-**Source:** [Google News (Technology)](https://news.google.com/rss/articles/CBMingFBVV95cUxPMFExV1B2N1c5eXRvU3RsZHI1MU0tQjRYMTZoUnIzUHROdW1xQTlHbHdhbFF1alR4OE9SbXNrVXdUdWZUeG40aF91WG54SWl0VXp3QmRtZ1oteU1nbjlJdFQwUl9RalRBSno3XzJwWUdjbUh5MmhSbGJfc193TVBEV0tjSUlqVkNSRXl3M25xcTZjTEFnd2N5VDhKQkl2Zw?oc=5) · 2026-12-15
-> Until Dawn 2 Is a 30fps-Only Game on Base PS5 and PS5 Pro Push Square Until Dawn 2 Doesn't Have Graphics Options, Runs at 30fps on Base PS5 and PS5 Pro IGN The music of Until Dawn 2: composer revealed, soundtrack detailed PlayStation.Blog Firesprite Unveils New ‘Until Dawn 2’ Ga…
+**Source:** [Google News (Business)](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTjJyUGR3S3RXQ1VmaDByenVwelpMeERBQ1lEMnA5TWlzZGdqWWYybHgwX2xtUHlWa2I2ZWxnc1p5T2ZvVWJWM2xuUE9DYy1Nb0FqcTk2MjdQZlRGdkdyNUJjYWZPTDRwTmxOSHBKV3dLZ1kyT192N2pRQ25UX0dmdnUyeTAwX0FjZFFRckpXZWVTclBwWllhbFVxejgyOV9BRHBKNF8zbWtFUUhORE9Eb01Mb2RmUWNsM0U4ZzZBUWJvZHJGdTlYTHFJT1kzdWJqODROal8zVXNUWkND?oc=5) · 2026-12-15
+> Hotter-than-expected wholesale inflation keeps Fed rate hike in play for January Yahoo Finance Wholesale Prices Eased in November WSJ Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4% CNBC Core producer prices rise 4.9%, spurred by tariffs, AI…
 
-[Read full article →](https://news.google.com/rss/articles/CBMingFBVV95cUxPMFExV1B2N1c5eXRvU3RsZHI1MU0tQjRYMTZoUnIzUHROdW1xQTlHbHdhbFF1alR4OE9SbXNrVXdUdWZUeG40aF91WG54SWl0VXp3QmRtZ1oteU1nbjlJdFQwUl9RalRBSno3XzJwWUdjbUh5MmhSbGJfc193TVBEV0tjSUlqVkNSRXl3M25xcTZjTEFnd2N5VDhKQkl2Zw?oc=5)
+[Read full article →](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTjJyUGR3S3RXQ1VmaDByenVwelpMeERBQ1lEMnA5TWlzZGdqWWYybHgwX2xtUHlWa2I2ZWxnc1p5T2ZvVWJWM2xuUE9DYy1Nb0FqcTk2MjdQZlRGdkdyNUJjYWZPTDRwTmxOSHBKV3dLZ1kyT192N2pRQ25UX0dmdnUyeTAwX0FjZFFRckpXZWVTclBwWllhbFVxejgyOV9BRHBKNF8zbWtFUUhORE9Eb01Mb2RmUWNsM0U4ZzZBUWJvZHJGdTlYTHFJT1kzdWJqODROal8zVXNUWkND?oc=5)
 
 ---
 
-### 41. You Can Play FromSoftware's The Duskbloods' Network Test on PC at 4K/60 FPS with NVIDIA DLSS - DSOGaming
+### 36. The Apple Home Collection Will Be Available On December 16 - Engadget
 
-**Source:** [Google News (Technology)](https://news.google.com/rss/articles/CBMivwFBVV95cUxQV1MzWm53QjR5M0FBSllYTk1FYkNkMGoxeHQzbUlUZ05PUVpGZHZCeVpDSHFpN25rRnhBSG81bmtNdzhoSV9FbVpKMTcyWmNaTzRnM1NWN2xTeVFCUElramRZek53SjVlZVhmT3hwY0tPaGhJZUYxdm9Zd3dYb2Q2MlFBU1dyRTg1ME13QU5sR2VPMldBOElfZVUxY3NvWE9ac2Fob3VEMnNtV0hDLXZRcVlnMThScHQxWTAwN3drQQ?oc=5) · 2026-12-15
-> You Can Play FromSoftware's The Duskbloods' Network Test on PC at 4K/60 FPS with NVIDIA DLSS DSOGaming FromSoftware’s The Duskbloods launch date announced at The Game Awards 2026, coming exclusively for Nintendo Switch 2 on March 18, 2027 - News - Nintendo Official Site Nintendo…
+**Source:** [Google News (Technology)](https://news.google.com/rss/articles/CBMic0FVX3lxTFB5Zk9Wa3NDNWJDNWZHajRncE5aVzlkb0Jsa1NOa2tYYk9XcHJONWRiQWRMZzFvRkdaeV9ZdFZ5M3lsN2Z4MXdvek1EdmdRR1lxdlFZRThFbGxOOWE4RlBFY3VnbG5QM2NYT1BzdGJKZGYwVTA?oc=5) · 2026-12-15
+> The Apple Home Collection Will Be Available On December 16 Engadget Hands on: LG's Apple Home Collection hardware are promising starts AppleInsider I tried Apple’s new indoor security camera The Verge Apple Home Collection available starting today Apple Apple Home Collection Han…
 
-[Read full article →](https://news.google.com/rss/articles/CBMivwFBVV95cUxQV1MzWm53QjR5M0FBSllYTk1FYkNkMGoxeHQzbUlUZ05PUVpGZHZCeVpDSHFpN25rRnhBSG81bmtNdzhoSV9FbVpKMTcyWmNaTzRnM1NWN2xTeVFCUElramRZek53SjVlZVhmT3hwY0tPaGhJZUYxdm9Zd3dYb2Q2MlFBU1dyRTg1ME13QU5sR2VPMldBOElfZVUxY3NvWE9ac2Fob3VEMnNtV0hDLXZRcVlnMThScHQxWTAwN3drQQ?oc=5)
+[Read full article →](https://news.google.com/rss/articles/CBMic0FVX3lxTFB5Zk9Wa3NDNWJDNWZHajRncE5aVzlkb0Jsa1NOa2tYYk9XcHJONWRiQWRMZzFvRkdaeV9ZdFZ5M3lsN2Z4MXdvek1EdmdRR1lxdlFZRThFbGxOOWE4RlBFY3VnbG5QM2NYT1BzdGJKZGYwVTA?oc=5)
+
+---
+
+### 37. The iPhone Duo is now available for immediate in-store pickup - GSMArena.com news - GSMArena.com
+
+**Source:** [Google News (Technology)](https://news.google.com/rss/articles/CBMiogFBVV95cUxNUmg4SE5xMnhsWVRzMS14UDUxMFV6ZE5NTEkySG9FTXp3M3htZnJlckhCUXl5bzV5NHdOc01HTDlpOGVlMHlQalZvWGIyRUhKQ0pOWTBKaV90bGNuNW8weHR4eF9PUTJ2aHc2VHlYbFVsdEhuUGoxU21NWnJyZ3BjOGZlOG9ENGs1SU1kNzR1SzFtY09SVVNjVWhzYnlFbDRoU2fSAZ4BQVVfeXFMTTNLeW5kQkRVUXNPTzBEMktiR0hNblhLaUlybHpRcmZtbkVaZFpzVHY1ZjcxMGl5WVRjZURMbEZxbjl6ckhIVjE0bFVMWVdFcDFPRXFUc1NuX293TkFpVS1VSEF4cmN3a2NIcVZJREpVY2tJMlZIZHlMUFI0TkZzRzljUmZwUnFSMDlURXhhelhBem5OS0RHdlk3TnE4ZUE?oc=5) · 2026-12-15
+> The iPhone Duo is now available for immediate in-store pickup - GSMArena.com news GSMArena.com iPhone Duo review: An unusual fit Six Colors Apple's iPhone Duo Priced Above ¥360,000 as Tri-Fold Competition Reshapes Foldable Market BigGo Finance Moving Forward With the iPhone Duo…
+
+[Read full article →](https://news.google.com/rss/articles/CBMiogFBVV95cUxNUmg4SE5xMnhsWVRzMS14UDUxMFV6ZE5NTEkySG9FTXp3M3htZnJlckhCUXl5bzV5NHdOc01HTDlpOGVlMHlQalZvWGIyRUhKQ0pOWTBKaV90bGNuNW8weHR4eF9PUTJ2aHc2VHlYbFVsdEhuUGoxU21NWnJyZ3BjOGZlOG9ENGs1SU1kNzR1SzFtY09SVVNjVWhzYnlFbDRoU2fSAZ4BQVVfeXFMTTNLeW5kQkRVUXNPTzBEMktiR0hNblhLaUlybHpRcmZtbkVaZFpzVHY1ZjcxMGl5WVRjZURMbEZxbjl6ckhIVjE0bFVMWVdFcDFPRXFUc1NuX293TkFpVS1VSEF4cmN3a2NIcVZJREpVY2tJMlZIZHlMUFI0TkZzRzljUmZwUnFSMDlURXhhelhBem5OS0RHdlk3TnE4ZUE?oc=5)
+
+---
+
+### 38. The Singularity Is Near. Do You Live Accordingly? - Uncharted Territories | Tomas Pueyo
+
+**Source:** [Google News (Technology)](https://news.google.com/rss/articles/CBMieEFVX3lxTE02Ti00RmtnaFcxMW1Pb3g3V3ZCZkpZelEwVF9GRTVpLXI3dVJpMUx3dlhPckM5ak15TEsyUFBNNy03cGRIV1VPRGNPbEx2bE9udWVacHpuRUlzc084NUNhVzgwelVFRWNIekRQMFhpcHpObHNaQTJ4OA?oc=5) · 2026-12-15
+> The Singularity Is Near. Do You Live Accordingly? Uncharted Territories | Tomas Pueyo Are We Really Approaching The Singularity? Separating Science, Speculation And Salesmanship TechRound Should We Expect a Singularity from LLMs? Хабр The mathematical question that could tell us…
+
+[Read full article →](https://news.google.com/rss/articles/CBMieEFVX3lxTE02Ti00RmtnaFcxMW1Pb3g3V3ZCZkpZelEwVF9GRTVpLXI3dVJpMUx3dlhPckM5ak15TEsyUFBNNy03cGRIV1VPRGNPbEx2bE9udWVacHpuRUlzc084NUNhVzgwelVFRWNIekRQMFhpcHpObHNaQTJ4OA?oc=5)
 
 ---
 
